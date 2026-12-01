@@ -227,7 +227,7 @@ nothing installed on any of them. In the Proxmox list this container carries an
 ** Automation: =automation-lxc=
 
 This container runs n8n, a workflow automation tool. You build a workflow out of
-steps, such as "when this happens, fetch that, then do the other thing", and n8n
+steps, such as 'when this happens, fetch that, then do the other thing', and n8n
 runs it for you. It sits in a container of its own, so a runaway workflow cannot
 take anything else down with it.
 
