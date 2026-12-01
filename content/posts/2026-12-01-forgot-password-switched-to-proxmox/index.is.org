@@ -1,0 +1,335 @@
+#+TITLE: Ég gleymdi Windows-lykilorðinu og endaði á Proxmox
+#+SUBTITLE: Frá Windows 11 Pro og Admin Center yfir í sýndarvélar og gáma
+#+DATE: <2026-12-01 09:00>
+#+TIMEZONE: America/Port_of_Spain
+#+LANGUAGE: is
+#+OPTIONS: toc:nil num:nil
+#+FILETAGS: :homelab:proxmox:virtualization:
+#+HERO: banner.is.svg
+#+HERO_ALT: Dökkur borði með textanum „Gleymdi lykilorðinu, endaði á Proxmox“. Við hliðina er hengilás með ör sem vísar á þrjá kassa merkta VM, VM og LXC
+#+DESCRIPTION: Lykilorð sem var vistað í fjarskjáborðsforriti og ég gat aldrei lesið úr því varð til þess að ég setti Windows 11 Pro-tölvuna mína upp á nýtt, núna með Proxmox VE. Hvað pirraði mig áður, hvað ég keyri núna og hvað er enn ógert.
+
+Ég ætlaði aldrei að skipta yfir í Proxmox. Tölvan keyrði Windows 11 Pro, hún virkaði, og
+ég var búinn að venjast litlu pirringsatriðunum. Svo gleymdi ég lykilorðinu, komst ekki
+inn, og þá skipti allt hitt engu máli. Ég þurfti hvort sem er að byrja upp á nýtt.
+
+Hér segi ég frá því hvernig þetta gerðist og hvernig tölvan lítur út nokkrum vikum
+síðar. Sagan snýst mest um lykilorð sem ég notaði á hverjum degi í marga mánuði án þess
+að kunna það í raun og veru. Það var hinn raunverulegi vandi.
+
+* Hvernig þetta var áður
+
+Í tölvunni er Ryzen 2700, 32 GB af vinnsluminni og GTX 1070. Ekkert sérstakt, sem sagt:
+venjuleg borðtölva sem ég nota sem netþjón.
+
+Windows 11 Pro er með Hyper-V innbyggt, svo sýndarvélarnar mínar keyrðu þar og ég þurfti
+ekki að kaupa neitt. Skrárnar mínar og margmiðlunarefni voru líka á tölvunni, og hún sá
+um að gera þetta aðgengilegt á netinu.
+
+Sjálfur sat ég nánast alltaf við fartölvuna. Sýndarvélunum stjórnaði ég með Windows
+Admin Center, ókeypis tóli frá Microsoft sem gefur þér vefsíðu til að stjórna
+Windows-tölvum, líka Hyper-V-vélum. Allt annað gerði ég í gegnum Remote
+Desktop-forritið frá Microsoft, sem sýnir skjáborð tölvunnar í glugga á fartölvunni.
+Mundu eftir því forriti, því það skiptir máli rétt strax.
+
+* Þrennt sem pirraði mig áður
+
+Ekkert af þessu var næg ástæða til að hætta. En þegar ég lít til baka benda þau öll í
+sömu átt.
+
+Fyrst var það Emacs. Ég vinn mikið í því og á Windows var það stundum bara leiðinlegt.
+Emacs kemur úr Unix-heiminum og margt sem það treystir á er þar sjálfsagt, svo ég var
+alltaf að vinna í kringum eitthvað.
+
+Næst var það Home Assistant. Ég keyrði það í Hyper-V-sýndarvél, og í hvert skipti sem
+ég endurræsti hana virtist Hyper-V Manager frjósa. Einmitt þá vill maður fylgjast með
+því hvort allt kemur upp aftur, og þá brást tólið.
+
+Svo var það NAS-tækið. Ég afrita mikið þangað og frá Windows var það mjög hægt. Þegar ég
+gerði það sama í gegnum WSL, Linux innan í Windows, gekk það hraðar. Sama tölva og sama
+net, en Linux-hliðin skilaði betri árangri. Þetta sat í mér.
+
+Ég gat lifað með öllum þremur, og við hverju var til einhver krókaleið. En krókaleiðir
+kosta tíma í hvert sinn. Ég var þegar byrjaður að velta fyrir mér hvort Windows-skrifborð
+væri rétti grunnurinn fyrir tölvu sem á aðallega að keyra aðra hluti.
+
+* Lykilorðið sem ég kunni aldrei utan að
+
+Í upphafi var tölvan skráð inn með Microsoft-aðgangi. Ég vildi það ekki, svo ég skipti
+yfir í staðbundinn aðgang. Þá fékk tölvan sitt eigið lykilorð.
+
+Næstu mánuði skráði ég mig alltaf inn úr fartölvunni með Remote Desktop-forritinu. Það
+vistar innskráningarupplýsingarnar og fyllir þær út fyrir mann. Maður smellir á tölvuna og
+er kominn inn, án þess að þurfa að muna lykilorðið eða slá það inn. Þannig var það hjá
+mér. Með tímanum mundi ég það einfaldlega ekki lengur.
+
+Dag einn ætlaði ég að skrá mig inn með RustDesk, öðru fjarstýringartóli, og þá þurfti ég
+lykilorðið. Ég átti það ekki. RustDesk er opinn hugbúnaður og gerir í grunninn það sama og
+Remote Desktop: sýnir skjá tölvunnar á annarri vél. En forritin vita ekkert um vistaðar
+innskráningar hvort annars.
+
+Ég giskaði í dálitla stund. Upplýsingarnar voru í Remote Desktop-forritinu, en það er ekki
+hægt að skoða þær þar. Það er viljandi: lykilorð sem forrit getur sýnt aftur getur hver
+sem kemst í forritið lesið. Þess vegna nota vel gerð forrit vistuð lykilorð fyrir mann án
+þess að sýna þau nokkurn tíma.
+
+Út frá öryggi er þetta rétt. Fyrir mig varð það gildra. Forritið hafði séð um að muna í
+marga mánuði og ég hafði hljóðlega hætt því sjálfur. Þegar það eina sem ég vildi fá frá
+því var einmitt það sem það lætur ekki af hendi, hafði ég ekkert til að treysta á.
+
+Svo ég ákvað að setja tölvuna upp frá grunni.
+
+* Á krossgötum
+
+Það er leiðinlegt að setja allt upp aftur, en þá stendur maður frammi fyrir tómum
+uppsetningarskjá og verður að velja. Ég gat sett Windows aftur upp, sem var einfaldast.
+Eða ég gat sett eitthvað allt annað á diskinn.
+
+Ég vildi í raun þegar losna við Windows á þessari tölvu. Það var ekki útilokunin sem
+breytti því. Hún tók bara burt það sem hélt aftur af mér. Þegar skipt er um grunn á
+netþjóni þarf venjulega að flytja allt sem er á honum, og það sem ég hefði þurft að
+flytja var einmitt horfið.
+
+Það sem ég vildi var alvöru hypervisor, kerfi sem er sjálft stýrikerfi tölvunnar í stað
+eiginleika sem maður kveikir á inni í skrifborðskerfi. Ég leitaði, las hvað fólk notar og
+hvað því finnst, og kom aftur og aftur að Proxmox. Það leit út eins og nákvæmlega það sem
+ég hafði reynt að búa til ofan á Windows.
+
+Diskurinn yrði hvort sem er tómur, svo ég hafði engu að tapa.
+
+* Hvað er Proxmox?
+
+Proxmox VE er sett upp beint á tóma tölvu af ISO-skrá, í stað venjulegs stýrikerfis. Það
+byggir á Debian Linux og er opinn hugbúnaður. Vefviðmótið er hluti af hýslinum sjálfum og
+er á gátt 8006, svo ekkert sérstakt stjórnforrit þarf. Hægt er að kaupa áskrift fyrir
+stuðning og uppfærslugeymslu fyrir fyrirtæki, en kerfið virkar án hennar. Þá birtist
+áminning um áskriftina þegar maður skráir sig inn, og auðvelt er að loka henni.
+
+Munurinn frá því sem ég hafði snýst um það hvernig hlutirnir raðast. Á Windows 11 Pro er
+Hyper-V eiginleiki sem maður kveikir á inni í skrifborðskerfi, og sýndarvélarnar fylgja
+innskráningu, uppfærslum og duttlungum þess kerfis. Í Proxmox er hypervisorinn sjálft
+kerfið. Ekkert skrifborð er á milli.
+
+Gestir eru tvenns konar og ég nota báða:
+
+- *Sýndarvélar* (KVM). Hver og ein hefur sinn eigin kjarna og sitt eigið stýrikerfi, svo
+  hægt er að keyra Windows, Linux eða hvað sem vélbúnaðurinn ræður við. Þetta er rétta
+  leiðin þegar maður vill fá heila tölvu út af fyrir sig.
+- *LXC-gámar.* Gámur deilir Linux-kjarna hýsilsins í stað þess að hafa sinn eigin. Hann
+  ræsist hratt, notar miklu minna minni en sýndarvél og hentar fyrir staka þjónustu á
+  Linux.
+
+Þumalputtareglan verður því: sé þetta Linux-þjónusta, prófaðu gám fyrst. Þurfir þú
+stýrikerfi út af fyrir sig, notaðu sýndarvél.
+
+Viðmótið er byggt upp eftir sömu hugsun. Til vinstri er tré með hýslinum og öllum
+gestunum, og þegar smellt er á gest sést yfirlit, stjórnborð, stillingar og
+afritunarvalkostir á einum stað. Sú síða sér um það sem Windows Admin Center gerði áður.
+
+* Allt byggt upp á nýtt
+
+Ég endurheimti ekkert, heldur byrjaði frá grunni á sama vélbúnaði.
+
+Uppsetningin var auðveldari en ég átti von á. Maður ræsir af USB-lykli, svarar nokkrum
+skjám og opnar svo vefsíðuna úr annarri tölvu þegar því er lokið. Vefviðmótið virkaði
+bara. Ég hafði búið mig undir bratta lærdómskúrfu en fékk í raun skýrt
+uppsetningarforrit og síðu sem svaraði.
+
+Gámarnir ræsast líka nánast samstundis, sem hjálpaði. Ein þjónusta til viðbótar kostar
+varla neitt.
+
+Fyrir forritin sjálf fór ég tvær leiðir. Suma gáma bjó ég til með hjálparskriftum frá
+samfélaginu, sem búa til tilbúinn gám fyrir vinsælt forrit með einni skipun. Í öðrum
+keyrði ég Docker inni í gáminum. Ég valdi það sem var einfaldara fyrir hvert forrit.
+
+Það fyrsta sem ég setti upp aftur var NAS-tengingin og Jellyfin. Þegar NAS er tengt inn í
+gám sér gámurinn möppurnar þar eins og þær væru á staðnum, og þjónninn les þær yfir
+netið. Þegar NAS var tengt og Jellyfin fann safnið sitt var miðlahluti gömlu uppsetningarinnar
+kominn aftur.
+
+Ein viðvörun um hjálparskriftir: þær keyra með miklum réttindum á hýslinum, svo lestu
+hvað skrifta gerir áður en þú keyrir hana. Það á við um allt sem maður límir inn í
+root-skel, ekki bara hér.
+
+Svona lítur þetta út í vefviðmótinu:
+
+#+CAPTION: Gestirnir á vélinni, eins og vefviðmót Proxmox listar þá.
+| Auðkenni | Nafn           | Tegund | Staða     |
+|----------+----------------+--------+-----------|
+| 100      | netbird-lxc    | LXC    | í gangi   |
+| 101      | ubuntu-desktop | VM     | slökkt    |
+| 102      | media-lxc      | LXC    | í gangi   |
+| 103      | automation-lxc | LXC    | í gangi   |
+| 104      | ai             | LXC    | í gangi   |
+| 105      | homeassistant  | VM     | í gangi   |
+| 106      | adguard        | LXC    | í gangi   |
+
+Fimm af sjö eru LXC-gámar og tvær eru sýndarvélar. Svona eru þær notaðar.
+
+** Fjaraðgangur: =netbird-lxc=
+
+Með NetBird kemst ég í netið mitt þegar ég er ekki heima. Það er mesh-VPN, sem tengir
+tækin beint saman í stað þess að senda alla umferð gegnum miðlægan þjón, svo þau geta
+talað saman eins og þau væru á sama neti, hvar sem þau eru. Þar sem það er í eigin
+gámi get ég endurræst það eða byggt upp á nýtt án þess að það hafi áhrif á neitt annað.
+
+** Miðlar: =media-lxc=
+
+Hér keyri ég Jellyfin, ókeypis og opinn miðlaþjón sem heldur utan um safn af
+kvikmyndum, þáttum og tónlist og spilar það á tækjunum manns. Hafir þú lesið
+[[file:../2026-11-24-everything-i-watch-read-and-play/index.org][færsluna mína um hvernig ég held utan um miðlana mína í Org-glósum]] er það þessi þjónn
+sem glósurnar samstillast við. Skrárnar sjálfar eru ekki í gámnum. Þær eru á NAS-tækinu
+mínu, sem er tengt inn í gáminn, svo þjónninn les þær yfir netið.
+
+** Staðbundin líkön: =ai=
+
+Þessi gámur keyrir staðbundin gervigreindarlíkön og notar GTX 1070-kortið mitt, sem ég
+sendi í gegn til hans. Hvernig gesti er gefið skjákort fer eftir gerð gestsins.
+Sýndarvél getur fengið allt kortið með PCI-passthrough, en þá þarf að kveikja á
+sýndarvæðingu og IOMMU í fastbúnaðinum. Gámur fær kortið ekki þannig, heldur deilir
+hann rekli og tækjaskrám hýsilsins. Hvort sem er má nota kortið innan úr gestinum, og
+fyrir staðbundin líkön er það einmitt tilgangurinn.
+
+** Auglýsingasía: =adguard=
+
+AdGuard lokar á auglýsingar á öllu netinu og virkar sem DNS-sía. DNS er uppflettingin
+sem breytir nafni, til dæmis vefslóð, í töluna sem tölvan tengist við. Ef DNS-þjónn netsins
+svarar ekki fyrir þekkt auglýsinga- og rakningarnöfn hlaðast auglýsingar og rekjarar
+aldrei, í neinu tæki, án þess að neitt þurfi að setja upp. Í Proxmox-listanum er gámurinn
+með merkið =adblock=, svo maður sér strax til hvers hann er.
+
+** Sjálfvirkni: =automation-lxc=
+
+Hér keyri ég n8n, tól fyrir sjálfvirk vinnuflæði. Maður setur saman skref, til dæmis „þegar
+þetta gerist, náðu í hitt og gerðu svo þriðja hlutinn“, og n8n keyrir þau. Það er í eigin
+gámi, svo vinnuflæði sem fer úr böndunum getur ekki dregið neitt annað með sér.
+
+** Home Assistant: =homeassistant=
+
+Home Assistant er önnur sýndarvélanna tveggja, sú sem frysti Hyper-V Manager í hvert
+skipti sem ég endurræsti hana. Í Proxmox eru endurræsingar í lagi. Það er ein
+skýrasta framförin í öllum flutningnum.
+
+** Hin vélin: =ubuntu-desktop=
+
+Seinni sýndarvélin er Ubuntu-skrifborð. Þegar ég skoðaði listann fyrir þessa færslu var
+slökkt á henni, svo hún er í töflunni en ekki með þeim sem eru í gangi.
+
+* Hvað vefsíðan getur
+
+Það sem kom mér mest á óvart við Proxmox var hversu mikið vefviðmótið gerir. Ég hafði búist
+við síðu til að búa til gesti og ekki miklu meira. En þar er flest það sem ég þarf til að
+sjá um tölvuna:
+
+- *Stjórnborð fyrir hvern gest, beint í vafranum.* Hægt er að opna skjá sýndarvélar eða skel
+  í gámi án þess að setja neitt upp. Hýsillinn er með skel þar líka.
+- *Línurit í rauntíma og verkaskrá.* Hver gestur sýnir hversu mikið hann notar af örgjörva,
+  minni, diski og neti yfir tíma. Allt sem maður gerir, til dæmis að ræsa gest, er skráð sem
+  verk með úttaki, svo þegar eitthvað fer úrskeiðis má lesa hvers vegna.
+- *Geymsla og net.* Að bæta við diski, benda tölvunni á sameign eða breyta því hvernig gestur
+  tengist netinu er gert á sömu síðu.
+- *Skyndimyndir og afrit.* Hægt er að taka skyndimynd af gesti áður en maður breytir
+  einhverju og fara til baka ef það misheppnast, og hægt er að tímasetja afrit.
+- *Notendur, heimildir og uppfærslur.* Aðgangsstýring og pakkauppfærslur hýsilsins eru þar
+  líka.
+
+Þetta er algjör andstæða þess sem var á Windows. Þar var stjórntólið sérstakur hlutur sem gat
+frosið, og innskráning tölvunnar sat fyrir framan allt. Hér er síðan sem stjórnar tölvunni
+hluti af tölvunni sjálfri.
+
+* Nokkrum vikum síðar
+
+Tölvan hefur verið í gangi í nokkrar vikur. Þegar ég skoðaði listann fyrir þessa færslu hafði
+hýsillinn verið uppi í 18 daga, notaði um 35% af minninu og langt innan við 1% af
+örgjörvanum, sem eru 16 þræðir á Ryzen 2700. Nóg svigrúm er eftir.
+
+Sumt er betra og annað svipað:
+
+- *Að endurræsa Home Assistant er ekki lengur vesen.* Það virkar bara.
+- *Afritun á NAS gengur aðeins hraðar.* Ekki stórkostlega. Það er betra en frá Windows, en
+  það væri ofmælt að kalla það stóran sigur.
+- *Emacs er áfram á fartölvunni.* Þar vinn ég í því og kemst í heimalabbið þaðan. Það þarf
+  ekki lengur að búa á Windows-tölvu.
+- *Stjórnsíðan er hluti af kerfinu.* Ég þarf ekkert aukatól í gangi bara til að sjá
+  sýndarvélarnar mínar, og síðan gerir meira en ég átti von á.
+
+Á heildina litið var þetta auðveldara en ég bjóst við, og ég sakna einskis úr
+Windows-tímanum.
+
+* Það sem er ógert
+
+Það væri villandi að láta eins og allt væri frágengið. Þrennt er það ekki.
+
+Fyrst eru það afritin, og það er sárt. Proxmox getur tímasett afrit af sýndarvélum og gámum
+af vefsíðunni, ég veit það, og samt hef ég ekki gert það. Ég var nýbúinn að segja frá því
+að ég setti eina tölvu upp frá grunni og byggði allt upp á nýtt, og nú keyri ég þá nýju án
+afrits. Ég veit hvernig það hljómar.
+
+Ég veit þó hvert þau eiga að fara. Þegar ég set þetta upp fara afritin á Proxmox Backup
+Server, sérstaka Proxmox-vöru sem er smíðuð fyrir einmitt þetta. Hún geymir afrit á
+hagkvæman hátt með því að vista aðeins það sem breyttist frá síðasta afriti, og athugar að
+þau séu óskemmd. Mælt er með því að keyra hana á annarri tölvu en þeirri sem hún ver, því
+afrit á sama diski og frumritið glatast í sama óhappi. Þetta er áætlunin, og áætlun er ekki
+afrit.
+
+Í öðru lagi eru það lykilorð og aðgangur. Öll sagan byrjaði á lykilorði, svo maður gæti
+haldið að ég hefði þetta á hreinu. Það hef ég ekki. Lærdómurinn af útilokuninni er að vistað
+lykilorð er ekki það sama og lykilorð sem maður kann, og ég þarf enn leið inn í tölvuna sem
+er ekki háð einu forriti á einni fartölvu.
+
+Í þriðja lagi er það skjölun. Ég hef ekki skrifað niður hvernig allt er sett upp. Það er
+vandamál fyrir mig í framtíðinni, og sá er sami maðurinn og gleymdi lykilorðinu í upphafi.
+
+Ef ég reyni að segja hvað varaleið þarf, verða það þrjú atriði. Það ættu að vera tvær leiðir
+inn í tölvuna, svo ég lokist ekki úti ef önnur hverfur. Innskráningarupplýsingar seinni
+leiðarinnar ættu að vera einhvers staðar þar sem ég get í raun lesið þær, til dæmis í
+lykilorðastjóra, og ekki bara í forriti sem notar þær fyrir mig. Og ég ætti að prófa hana,
+með því að skrá mig inn löngu leiðina áður en ég þarf á henni að halda. Varaleið sem maður
+hefur aldrei notað er bara ágiskun.
+
+Öll þrjú atriðin snúast um að geta náð sér aftur á strik, og það er engin tilviljun. Að smíða
+hlutinn var auðveldi hlutinn. Að tryggja að hann verði aldrei næsti hluturinn sem ég þarf að
+setja upp aftur er það sem er eftir.
+
+* Ef þú ert að spá í það sama
+
+Sumt á við alla sem gera þetta, og ég segi það heldur hreint út.
+
+- *Uppsetningarforritið eyðir öllu af diskinum sem þú vísar því á.* Taktu afrit af því sem þú
+  vilt halda áður en þú byrjar, ekki eftir á. Ég byggði allt upp á nýtt því ég átti engan
+  annan kost. Eigir þú kost, nýttu hann. Sýndardisk úr Hyper-V (=.vhdx=-skrá) er hægt að
+  flytja inn í Proxmox, sem er gott að vita ef þínir eru heilir.
+- *Settu upp afrit á fyrsta degi.* Þau eru hluti af sama viðmóti og hægt er að tímasetja þau
+  fyrir bæði sýndarvélar og gáma. Ég veit hvernig þetta hljómar frá mér, og einmitt þess
+  vegna segi ég það.
+- *Windows-gestur þarf VirtIO-rekla.* Windows er ekki með rekla fyrir hröðu sýndardiskana og
+  netkortin í Proxmox, svo þá þarf að bæta við til að hlutirnir gangi vel.
+- *Að gefa gesti skjákort er dálítil vinna.* Lestu skjölin fyrir þinn vélbúnað áður en þú
+  treystir á það. Fyrir sýndarvél þarf að kveikja á sýndarvæðingu og IOMMU í fastbúnaðinum.
+- *Að tengja NAS inn í gám krefst umhugsunar.* Notendur og skráaheimildir í gámnum eru ekki
+  sjálfkrafa þær sömu og á NAS, svo reiknaðu með að lesa þér til um hvernig Proxmox varpar
+  þeim.
+- *Kunnu lykilorðin þín.* Sjálfgefin innskráning á Proxmox-vefsíðuna er Linux-notandinn
+  =root=. Treystu ekki á forrit sem man hana fyrir þig. Settu hana í lykilorðastjóra og
+  gakktu úr skugga um að þú getir lesið hana aftur.
+
+* Það sem ég tek með mér
+
+Lykilorðið var bara kveikjan. Allt hvíldi á einni tölvu með einni innskráningu, og ég
+uppgötvaði það ekki fyrr en hún hætti að virka. Remote Desktop-forritið lét allt virðast
+traust, því það opnaðist án vandræða á hverjum degi, og það var einmitt það sem faldi vandann.
+Vistað lykilorð er lán frá forritinu en ekki eitthvað sem maður á.
+
+Annar og minni lærdómur: þegar maður er læstur úti úr svona tölvu er það pirrandi, en það er
+líka eina stundin þegar það kostar ekkert aukalega að skipta um grunn, því maður ætlar hvort
+sem er að setja allt upp aftur. Ég vildi þegar losna við Windows fyrir þetta verkefni.
+Útilokunin gaf mér ekki hugmyndina. Hún gaf mér leyfi.
+
+Bæði tólin sem ég notaði til að komast í tölvuna unnu sitt verk. Remote Desktop mundi
+lykilorðið svo ég þyrfti þess ekki, og RustDesk þurfti það þegar ég reyndi. Það sem hafði
+hljóðlega verið sent á eftirlaun var mitt eigið minni, og ég tók ekki eftir því fyrr en
+ég þurfti á því að halda.
+
+Nokkrum vikum síðar eru endurræsingar leiðinlegar, hver gámur gerir eitt, og stjórnsíðan er
+hluti af tölvunni. Afritin og varaleiðin eru enn eftir. En nú veit ég nákvæmlega hvers vegna
+ég þarf á þeim að halda.

@@ -1,0 +1,363 @@
+#+TITLE: Ich habe mein Windows-Passwort vergessen und bin bei Proxmox gelandet
+#+SUBTITLE: Von Windows 11 Pro und Admin Center zu virtuellen Maschinen und Containern
+#+DATE: <2026-12-01 09:00>
+#+TIMEZONE: America/Port_of_Spain
+#+LANGUAGE: de
+#+OPTIONS: toc:nil num:nil
+#+FILETAGS: :homelab:proxmox:virtualization:
+#+HERO: banner.de.svg
+#+HERO_ALT: Dunkles Banner mit dem Text „Passwort vergessen, bei Proxmox gelandet“, daneben ein Vorhängeschloss mit einem Pfeil auf drei Kästen mit den Beschriftungen VM, VM und LXC
+#+DESCRIPTION: Ein Passwort, das in einer Remote-Desktop-App gespeichert war und das ich nie wieder auslesen konnte, hat dazu geführt, dass ich meinen Windows-11-Pro-Rechner neu aufgesetzt habe, diesmal mit Proxmox VE. Was mich vorher schon nervte, was jetzt läuft und was noch fehlt.
+
+Eigentlich wollte ich nie zu Proxmox wechseln. Auf meinem Rechner lief Windows 11 Pro,
+das hat funktioniert, und mit den kleinen Nervigkeiten hatte ich mich arrangiert. Dann
+habe ich das Passwort vergessen, kam nicht mehr rein, und von da an war alles andere
+egal: Ich musste ohnehin neu anfangen.
+
+In diesem Beitrag geht es darum, wie es dazu kam und wie der Rechner ein paar Wochen
+später aussieht. Im Kern dreht er sich um ein Passwort, das ich monatelang jeden Tag
+benutzt und trotzdem nie wirklich gekannt habe. Das war das eigentliche Problem.
+
+* Womit ich vorher gearbeitet habe
+
+Der Rechner hat einen Ryzen 2700, 32 GB RAM und eine GTX 1070. Nichts Besonderes also:
+ein ganz normaler Desktop, den ich als Server missbrauche.
+
+Windows 11 Pro bringt Hyper-V gleich mit, deshalb liefen meine virtuellen Maschinen
+dort, ohne dass ich etwas dazukaufen musste. Außerdem lagen meine Dateien und Medien
+auf dem Rechner, und er hat sie im Netzwerk bereitgestellt.
+
+Ich saß dabei fast immer am Laptop. Die virtuellen Maschinen habe ich über Windows
+Admin Center verwaltet, ein kostenloses Microsoft-Tool, das eine Webseite zur
+Verwaltung von Windows-Rechnern bietet, Hyper-V inklusive. Für alles andere habe ich
+die Remote-Desktop-App von Microsoft benutzt, die den Desktop des Rechners in einem
+Fenster auf dem Laptop zeigt. Merk dir diese App, sie wird gleich wichtig.
+
+* Drei Sachen, die mich schon vorher genervt haben
+
+Jede für sich war kein Grund zu gehen. Im Rückblick zeigten sie aber alle in dieselbe
+Richtung.
+
+Erstens Emacs. Ich arbeite viel damit, und unter Windows fühlte sich das manchmal
+einfach falsch an. Emacs kommt aus der Unix-Welt, und vieles, womit es rechnet, gibt es
+dort selbstverständlich. Unter Windows war ich ständig am Drumherumbasteln.
+
+Zweitens Home Assistant. Das lief bei mir in einer Hyper-V-VM, und jedes Mal, wenn ich
+sie neu startete, schien der Hyper-V-Manager einzufrieren. Ausgerechnet beim Neustart
+möchte man zusehen, ob alles wieder hochkommt, und genau dann ließ mich das Werkzeug
+hängen.
+
+Drittens mein NAS. Ich kopiere viel dorthin, und von Windows aus war das richtig
+zäh. Über WSL, also Linux innerhalb von Windows, ging dieselbe Kopie schneller. Gleicher
+Rechner, gleiches Netzwerk, aber die Linux-Seite machte den Job besser. Das ist mir
+hängengeblieben.
+
+Mit allen dreien ließ sich leben, und für alle gab es einen Workaround. Nur kosten
+Workarounds jedes Mal Zeit. Ich fragte mich schon länger, ob ein Windows-Desktop das
+richtige Fundament für einen Rechner ist, der hauptsächlich andere Dinge betreiben soll.
+
+* Das Passwort, das ich nie auswendig kannte
+
+Anfangs war der Rechner mit einem Microsoft-Konto angemeldet. Das wollte ich nicht,
+also bin ich auf ein lokales Konto umgestiegen. Damit bekam der Rechner ein eigenes
+Passwort.
+
+Danach vergingen Monate, in denen ich mich immer über die Remote-Desktop-App am Laptop
+angemeldet habe. Die App speichert die Zugangsdaten und trägt sie für einen ein. Man
+klickt auf den Rechner und ist drin, ohne das Passwort im Kopf zu haben oder es
+einzutippen. Genau so war es bei mir. Irgendwann konnte ich es einfach nicht mehr.
+
+Eines Tages wollte ich mich mit RustDesk anmelden, einem anderen Fernzugriffs-Tool,
+und brauchte das Passwort. Ich hatte es nicht. RustDesk ist Open Source und tut im
+Grunde dasselbe wie Remote Desktop: Es zeigt den Bildschirm des Rechners auf einem
+anderen Gerät. Aber die gespeicherte Anmeldung aus dem einen Programm kennt das
+andere nicht.
+
+Ich habe eine Weile geraten. Die Zugangsdaten standen ja in der Remote-Desktop-App,
+nur ließen sie sich dort nicht anzeigen. Das ist Absicht: Ein Passwort, das eine App
+wieder anzeigen kann, kann jeder auslesen, der Zugriff auf die App hat. Deshalb
+benutzen gut gemachte Apps gespeicherte Passwörter nur stellvertretend und zeigen sie
+nie her.
+
+Sicherheitstechnisch ist das richtig. Für mich war es eine Falle. Die App hatte
+monatelang das Merken übernommen, und ich hatte es stillschweigend verlernt. Als ich
+ausgerechnet das brauchte, was sie nicht herausgibt, hatte ich nichts in der Hinterhand.
+
+Also habe ich beschlossen, den Rechner neu aufzusetzen.
+
+* Die Weggabelung
+
+Neu aufsetzen nervt, aber man steht danach vor einem leeren Installationsbildschirm,
+und dann muss man sich entscheiden. Ich hätte Windows wieder installieren können, das
+wäre am wenigsten Arbeit gewesen. Oder ich legte etwas ganz anderes auf die Platte.
+
+Ich wollte für diesen Rechner ohnehin von Windows weg. Der Rauswurf hat daran nichts
+geändert. Er hat nur das beseitigt, was mich bisher gebremst hat. Wer bei einem Server
+das Fundament tauscht, muss normalerweise alles mitnehmen, was darauf liegt, und
+genau das, was ich hätte mitnehmen müssen, war weg.
+
+Was ich wollte, war ein richtiger Hypervisor: ein System, das selbst das Betriebssystem
+des Rechners ist, statt einer Funktion in einem Desktop-System. Ich habe gesucht,
+gelesen, was andere dafür benutzen und was sie darüber sagen, und bin immer wieder bei
+Proxmox gelandet. Es sah aus wie genau das, was ich auf Windows nachzubauen versucht
+hatte.
+
+Die Platte wäre sowieso leer gewesen, also gab es nichts zu verlieren.
+
+* Was Proxmox ist
+
+Proxmox VE installiert man von einem ISO-Image direkt auf einem leeren Rechner, anstelle
+eines normalen Betriebssystems. Es basiert auf Debian Linux und ist Open Source. Die
+Weboberfläche gehört zum Host selbst und läuft auf Port 8006, man braucht also kein
+zusätzliches Verwaltungstool. Für Support und das Enterprise-Update-Repository gibt es
+ein kostenpflichtiges Abo, aber es geht auch ohne. Dann blendet die Webseite beim
+Anmelden einen Hinweis auf das fehlende Abo ein, den man leicht wegklickt.
+
+Der Unterschied zu vorher liegt in der Schichtung. Unter Windows 11 Pro ist Hyper-V
+eine Funktion, die man innerhalb eines Desktop-Systems einschaltet, und die virtuellen
+Maschinen hängen an dessen Anmeldung, Updates und Macken. Bei Proxmox ist der
+Hypervisor das System. Es ist kein Desktop dazwischen.
+
+Es gibt zwei Arten von Gästen, und ich nutze beide:
+
+- *Virtuelle Maschinen* (KVM). Jede hat einen eigenen Kernel und ein eigenes
+  Betriebssystem, also läuft darauf Windows, Linux oder sonst etwas, was die Hardware
+  hergibt. Das ist die richtige Wahl, wenn man einen kompletten eigenen Rechner will.
+- *LXC-Container.* Ein Container teilt sich den Linux-Kernel des Hosts, statt einen
+  eigenen mitzubringen. Er startet schnell, braucht deutlich weniger Arbeitsspeicher
+  als eine VM und eignet sich für einzelne Linux-Dienste.
+
+Daraus ergibt sich die Faustregel: Bei einem Linux-Dienst zuerst einen Container
+versuchen, und eine VM nehmen, wenn man ein eigenes Betriebssystem braucht.
+
+Die Oberfläche ist genauso aufgebaut. Links steht ein Baum mit dem Host und allen
+Gästen, und ein Klick auf einen Gast zeigt Übersicht, Konsole, Einstellungen und
+Backup-Optionen an einer Stelle. Diese Seite übernimmt das, was früher Windows Admin
+Center gemacht hat.
+
+* Alles von null aufbauen
+
+Ich habe nichts wiederhergestellt, sondern auf derselben Hardware komplett neu
+angefangen.
+
+Die Installation war einfacher als gedacht. Man bootet von einem USB-Stick, klickt sich
+durch ein paar Dialoge und öffnet danach die Webseite von einem anderen Rechner. Die
+Oberfläche hat einfach funktioniert. Ich hatte mich auf eine steile Lernkurve
+eingestellt, bekommen habe ich im Wesentlichen einen verständlichen Installer und eine
+Seite, die antwortet.
+
+Hilfreich war auch, dass Container fast sofort starten. Ein weiterer Dienst kostet
+dadurch kaum etwas.
+
+Für die Apps habe ich zwei Wege genutzt. Manche Container habe ich mit
+Community-Hilfsskripten angelegt, die per Einzeiler einen fertigen Container für eine
+beliebte App erzeugen. Bei anderen lief Docker in einem Container, und die Apps kamen
+darüber hoch. Ich habe jeweils genommen, was für die App einfacher war.
+
+Als Erstes habe ich die NAS-Einbindung und Jellyfin neu aufgebaut. Bindet man ein NAS in
+einen Container ein, sieht der Container dessen Ordner, als lägen sie lokal, und der
+Server liest sie übers Netzwerk. Als das NAS eingebunden war und Jellyfin seine
+Bibliothek fand, war die Medienseite des alten Setups wieder da.
+
+Eine Warnung zu den Hilfsskripten: Sie laufen mit sehr weitreichenden Rechten auf dem
+Host. Lies also, was ein Skript tut, bevor du es startest. Das gilt für alles, was man
+in eine Root-Shell einfügt, nicht nur hier.
+
+So sieht das Ergebnis in der Weboberfläche aus:
+
+#+CAPTION: Die Gäste auf dem Host, so wie die Proxmox-Weboberfläche sie auflistet.
+| ID  | Name           | Typ  | Status |
+|-----+----------------+------+--------|
+| 100 | netbird-lxc    | LXC  | läuft  |
+| 101 | ubuntu-desktop | VM   | aus    |
+| 102 | media-lxc      | LXC  | läuft  |
+| 103 | automation-lxc | LXC  | läuft  |
+| 104 | ai             | LXC  | läuft  |
+| 105 | homeassistant  | VM   | läuft  |
+| 106 | adguard        | LXC  | läuft  |
+
+Fünf der sieben sind LXC-Container, zwei sind virtuelle Maschinen. Wofür sie da sind:
+
+** Fernzugriff: =netbird-lxc=
+
+Mit NetBird komme ich von außen in mein Netzwerk. Es ist ein Mesh-VPN: Statt den
+gesamten Verkehr über einen zentralen Server zu schicken, verbindet es die Geräte
+direkt miteinander, sodass sie sich verhalten, als hingen sie im selben Netz, egal wo
+sie gerade sind. Weil es in einem eigenen Container läuft, kann ich es neu starten
+oder neu bauen, ohne dass etwas anderes betroffen ist.
+
+** Medien: =media-lxc=
+
+Hier läuft Jellyfin, ein kostenloser Open-Source-Medienserver, der eine Bibliothek aus
+Filmen, Serien und Musik verwaltet und auf den eigenen Geräten abspielt. Wenn du
+[[file:../2026-11-24-everything-i-watch-read-and-play/index.org][meinen Beitrag über meine Medien in Org-Notizen]] gelesen hast: Mit diesem Server
+werden die Notizen synchronisiert. Die Dateien selbst liegen nicht im
+Container, sondern auf meinem NAS, das in den Container eingebunden ist, der Server
+liest sie also übers Netzwerk.
+
+** Lokale Modelle: =ai=
+
+Dieser Container betreibt lokale KI-Modelle und nutzt meine GTX 1070, die ich an ihn
+durchgereicht habe. Wie man einem Gast eine GPU gibt, hängt von der Art des Gasts ab.
+Eine virtuelle Maschine kann die ganze Karte per PCI-Passthrough bekommen, dafür müssen
+Virtualisierung und IOMMU in der Firmware aktiviert sein. Ein Container bekommt die
+Karte nicht so, er teilt sich stattdessen Treiber und Gerätedateien des Hosts. In beiden
+Fällen lässt sich die Karte aus dem Gast heraus nutzen, und bei lokalen Modellen ist
+genau das der Sinn.
+
+** Werbeblocker: =adguard=
+
+AdGuard blockt Werbung im ganzen Netzwerk und arbeitet als DNS-Filter. DNS ist die
+Auflösung, die einen Namen wie eine Webadresse in die Nummer umsetzt, mit der sich ein
+Rechner verbindet. Antwortet der DNS-Server des Netzwerks nicht auf bekannte Werbe- und
+Tracking-Namen, werden Werbung und Tracker auf keinem Gerät geladen, ohne dass darauf
+etwas installiert sein muss. In der Proxmox-Liste trägt der Container das Tag =adblock=,
+man sieht also sofort, wofür er gedacht ist.
+
+** Automatisierung: =automation-lxc=
+
+Hier läuft n8n, ein Werkzeug für Workflow-Automatisierung. Man setzt Abläufe aus
+Schritten zusammen, etwa „wenn das passiert, hole jenes und mache dann das Dritte“, und
+n8n führt sie aus. Es hat einen eigenen Container, damit ein außer Kontrolle geratener
+Workflow nichts anderes mit herunterzieht.
+
+** Home Assistant: =homeassistant=
+
+Home Assistant ist eine der beiden virtuellen Maschinen, und zwar die, die früher bei
+jedem Neustart den Hyper-V-Manager einfrieren ließ. Unter Proxmox sind Neustarts kein
+Problem mehr. Das ist eine der deutlichsten Verbesserungen des ganzen Umzugs.
+
+** Die andere VM: =ubuntu-desktop=
+
+Die zweite virtuelle Maschine ist ein Ubuntu-Desktop. Als ich für diesen Beitrag auf die
+Liste geschaut habe, war sie ausgeschaltet, sie steht also in der Tabelle, aber nicht
+bei den laufenden.
+
+* Was die Webseite alles kann
+
+Am meisten überrascht hat mich an Proxmox, wie viel die Weboberfläche kann. Ich hatte
+mit einer Seite zum Anlegen von Gästen gerechnet und nicht viel mehr. Tatsächlich ist
+dort das meiste vorhanden, was ich für den Betrieb brauche:
+
+- *Eine Konsole für jeden Gast, direkt im Browser.* Man kann den Bildschirm einer VM
+  oder eine Shell im Container öffnen, ohne etwas zu installieren. Der Host hat dort
+  ebenfalls eine Shell.
+- *Live-Diagramme und ein Aufgabenprotokoll.* Jeder Gast zeigt CPU-, Speicher-,
+  Platten- und Netzwerkauslastung im Zeitverlauf. Alles, was man anstößt, etwa einen
+  Gast zu starten, wird als Aufgabe samt Ausgabe protokolliert, sodass man bei einem
+  Fehler nachlesen kann, was passiert ist.
+- *Speicher und Netzwerk.* Eine Platte hinzufügen, den Rechner auf eine Freigabe
+  zeigen lassen oder ändern, wie ein Gast ins Netz kommt, geht auf derselben Seite.
+- *Snapshots und Backups.* Vor einer Änderung kann man einen Snapshot machen und
+  zurückgehen, wenn etwas schiefläuft, und Backups lassen sich planen.
+- *Benutzer, Rechte und Updates.* Zugriffsverwaltung und die Paketupdates des Hosts
+  sind ebenfalls dabei.
+
+Das ist das Gegenteil von dem, was ich unter Windows hatte. Dort war das
+Verwaltungswerkzeug eine eigene Sache, die einfrieren konnte, und die Anmeldung des
+Rechners saß vor allem anderen. Hier gehört die Seite, die den Rechner verwaltet, zum
+Rechner.
+
+* Ein paar Wochen später
+
+Der Rechner läuft seit einigen Wochen. Als ich für diesen Beitrag in die Liste geschaut
+habe, war der Host seit 18 Tagen oben, nutzte rund 35 % des Arbeitsspeichers und weit
+unter 1 % des Prozessors, das sind 16 Threads bei einem Ryzen 2700. Es ist reichlich
+Luft.
+
+Manches ist besser geworden, anderes ist ungefähr gleich:
+
+- *Home Assistant neu zu starten ist kein Thema mehr.* Es funktioniert einfach.
+- *Kopieren aufs NAS geht etwas schneller.* Nicht dramatisch. Besser als von Windows aus,
+  aber von einem großen Gewinn zu sprechen, wäre übertrieben.
+- *Emacs bleibt auf dem Laptop.* Dort arbeite ich, und von dort komme ich ans Homelab.
+  Es muss nicht mehr auf einem Windows-Rechner wohnen.
+- *Die Verwaltungsseite gehört zum System.* Ich muss kein extra Werkzeug am Laufen
+  halten, nur um meine VMs zu sehen, und die Seite kann mehr, als ich dachte.
+
+Insgesamt war es einfacher als erwartet, und aus der Windows-Zeit vermisse ich nichts.
+
+* Was noch fehlt
+
+Es wäre irreführend, so zu tun, als wäre alles fertig. Drei Dinge sind es nicht.
+
+Das erste sind Backups, und das tut weh. Proxmox kann Backups von virtuellen Maschinen
+und Containern direkt auf der Webseite planen, das weiß ich, und trotzdem habe ich es
+noch nicht gemacht. Ich habe gerade erzählt, dass ich einen Rechner neu aufgesetzt und
+alles von null aufgebaut habe, und jetzt läuft der neue ohne Backup. Ich weiß, wie das
+klingt.
+
+Immerhin weiß ich, wohin sie gehen sollen. Wenn ich es einrichte, kommen die Backups auf
+einen Proxmox Backup Server, ein eigenes Proxmox-Produkt, das genau dafür gebaut ist. Es
+speichert Backups platzsparend, indem es nur das ablegt, was sich seit dem letzten Mal
+geändert hat, und prüft sie auf Beschädigung. Üblicherweise empfiehlt man, ihn auf einem
+anderen Rechner zu betreiben als dem, den er schützt, denn ein Backup auf derselben
+Platte wie das Original geht beim selben Unglück mit verloren. Das ist der Plan, und ein
+Plan ist kein Backup.
+
+Das zweite sind Passwörter und Zugang. Die ganze Geschichte begann mit einem Passwort,
+da könnte man annehmen, dass ich das im Griff habe. Habe ich nicht. Die Lehre aus dem
+Rauswurf lautet: Ein gespeichertes Passwort ist nicht dasselbe wie ein bekanntes. Ich
+brauche noch einen Weg zurück in den Rechner, der nicht an einer einzigen App auf einem
+einzigen Laptop hängt.
+
+Das dritte ist Dokumentation. Ich habe nicht aufgeschrieben, wie alles konfiguriert ist.
+Das ist ein Problem für mein künftiges Ich, und das ist dieselbe Person, die damals das
+Passwort vergessen hat.
+
+Wenn ich versuche zu sagen, was ein Notzugang können muss, komme ich auf drei Dinge. Es
+sollte zwei Wege in den Rechner geben, damit ich nicht gleich ausgesperrt bin, wenn einer
+wegfällt. Die Zugangsdaten für den zweiten Weg sollten irgendwo liegen, wo ich sie
+tatsächlich lesen kann, etwa in einem Passwortmanager und nicht nur in einer App, die sie
+für mich benutzt. Und ich sollte ihn testen und mich den langen Weg anmelden, bevor ich
+ihn brauche. Ein Notzugang, den man nie ausprobiert hat, ist nur eine Vermutung.
+
+Alle drei offenen Punkte drehen sich darum, wieder an die Daten zu kommen, und das ist
+kein Zufall. Das Ding aufzubauen war der leichte Teil. Dafür zu sorgen, dass es nie das
+Nächste wird, was ich neu aufsetzen muss, steht noch aus.
+
+* Falls du dasselbe vorhast
+
+Einiges gilt für jeden, der so einen Wechsel macht, und das sage ich lieber gleich.
+
+- *Der Installer löscht die Platte, auf die du ihn richtest.* Sichere vorher, was du
+  behalten willst, nicht hinterher. Ich habe alles neu gebaut, weil ich keine Wahl hatte.
+  Wenn du eine hast, nutze sie. Eine virtuelle Festplatte aus Hyper-V (eine =.vhdx=-Datei)
+  lässt sich in Proxmox importieren, falls deine noch heil sind.
+- *Richte Backups am ersten Tag ein.* Sie gehören zur selben Oberfläche und lassen sich
+  für VMs und Container planen. Ich weiß, wie das aus meinem Mund klingt, und genau
+  deshalb sage ich es.
+- *Ein Windows-Gast braucht VirtIO-Treiber.* Windows bringt keine Treiber für die
+  schnellen virtuellen Platten und Netzwerkkarten von Proxmox mit, sie müssen nachträglich
+  rein, damit es gut läuft.
+- *Einem Gast eine GPU zu geben, macht Arbeit.* Lies die Dokumentation zu deiner Hardware,
+  bevor du fest damit rechnest. Für eine VM müssen Virtualisierung und IOMMU in der
+  Firmware eingeschaltet sein.
+- *Ein NAS in einen Container einzubinden, will überlegt sein.* Benutzer und
+  Dateirechte im Container sind nicht automatisch dieselben wie auf dem NAS, plane also
+  Lesezeit dafür ein, wie Proxmox sie zuordnet.
+- *Kenne deine Passwörter.* Die Standardanmeldung der Proxmox-Webseite ist das
+  Linux-Konto =root=. Verlass dich nicht auf eine App, die es sich für dich merkt. Leg es in
+  einem Passwortmanager ab und prüfe, dass du es wieder auslesen kannst.
+
+* Was ich mitnehme
+
+Das Passwort war nur der Auslöser. Mein ganzes Setup hing an einem Rechner mit einer
+einzigen Anmeldung, und das habe ich erst gemerkt, als sie nicht mehr ging. Die
+Remote-Desktop-App hat alles stabil wirken lassen, weil sie sich jeden Tag problemlos
+öffnete, und genau das hat das Problem versteckt. Ein gespeichertes Passwort ist nur
+geliehen, es gehört einem nicht.
+
+Eine kleinere Lehre: Wer aus so einem Rechner ausgesperrt ist, ärgert sich, aber das ist
+auch der einzige Moment, in dem ein Wechsel des Fundaments nichts extra kostet, weil man
+ohnehin neu installiert. Ich wollte für diese Aufgabe schon vorher weg von Windows. Der
+Rauswurf hat mir die Idee nicht gegeben, aber die Erlaubnis.
+
+Beide Werkzeuge, mit denen ich an den Rechner kam, haben ihren Job gemacht. Remote
+Desktop hat sich das Passwort gemerkt, damit ich es nicht musste, und RustDesk wollte es
+von mir, als ich es versuchte. Still in Rente geschickt wurde mein eigenes Gedächtnis, und
+das habe ich erst bemerkt, als ich es brauchte.
+
+Ein paar Wochen später sind die Neustarts langweilig, jeder Container macht eine Sache,
+und die Verwaltungsseite gehört zum Rechner. Backups und der Notzugang stehen noch aus.
+Aber ich weiß jetzt genau, warum ich sie brauche.

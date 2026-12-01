@@ -1,0 +1,350 @@
+#+TITLE: Jag glömde mitt Windows-lösenord och hamnade på Proxmox
+#+SUBTITLE: Från Windows 11 Pro och Admin Center till virtuella maskiner och containrar
+#+DATE: <2026-12-01 09:00>
+#+TIMEZONE: America/Port_of_Spain
+#+LANGUAGE: sv
+#+OPTIONS: toc:nil num:nil
+#+FILETAGS: :homelab:proxmox:virtualization:
+#+HERO: banner.sv.svg
+#+HERO_ALT: En mörk banner med texten Glömde lösenordet, hamnade på Proxmox, bredvid ett hänglås med en pil som pekar mot tre rutor märkta VM, VM och LXC
+#+DESCRIPTION: Ett lösenord som låg sparat i en fjärrskrivbordsapp, och som jag aldrig fick fram igen, ledde till att jag installerade om min Windows 11 Pro-dator med Proxmox VE. Här är vad som redan skavde, vad jag kör nu och vad som fortfarande är oklart.
+
+Jag hade egentligen aldrig tänkt byta till Proxmox. Datorn körde Windows 11 Pro,
+den fungerade, och de småsaker som skavde hade jag vant mig vid. Sedan glömde jag
+lösenordet, kom inte in, och då spelade inget av det någon roll. Jag fick börja om
+ändå.
+
+Det här är historien om hur det gick till, och om hur det ser ut några veckor
+senare. Den handlar mest om ett lösenord som jag använde varje dag i månader utan
+att egentligen kunna det. Det var det verkliga problemet.
+
+* Vad jag hade
+
+Datorn har en Ryzen 2700, 32 GB RAM och ett GTX 1070. Inget märkvärdigt, alltså:
+en vanlig stationär dator som jag använder som server.
+
+Windows 11 Pro har Hyper-V inbyggt, så de virtuella maskinerna körde jag där utan
+att behöva köpa något. Dessutom låg mina filer och min media på datorn, och det var
+den som delade ut dem på nätverket.
+
+Själv satt jag nästan alltid vid laptopen. De virtuella maskinerna skötte jag med
+Windows Admin Center, ett gratisverktyg från Microsoft som ger dig en webbsida för
+att hantera Windows-datorer, med Hyper-V-maskiner inräknade. Resten gjorde jag via
+Microsofts Remote Desktop-app, som visar serverns skrivbord i ett fönster på
+laptopen. Kom ihåg den appen. Den får stor betydelse längre ner.
+
+* Tre saker som redan skavde
+
+Ingen av dem var skäl nog att ge sig av. Men om jag tittar tillbaka pekade de åt
+samma håll.
+
+Det första var Emacs. Jag jobbar mycket i Emacs, och på Windows kändes det ibland
+bara fel. Emacs kommer från Unix-världen, och mycket av det programmet räknar med
+finns just där, så jag höll hela tiden på att kringgå något.
+
+Det andra var Home Assistant. Jag körde det i en virtuell maskin under Hyper-V, och
+varje gång jag startade om den verkade Hyper-V Manager hänga sig. Det är ju just
+då man vill se att allt kommer upp igen, och just då svek verktyget.
+
+Det tredje var min NAS. Jag kopierar mycket dit, och från Windows gick det riktigt
+långsamt. Gjorde jag samma sak via WSL, alltså Linux inuti Windows, gick det
+snabbare. Det är samma dator och samma nätverk, men Linux-sidan klarade jobbet
+bättre. Den detaljen blev jag sittande med.
+
+Alla tre gick att leva med, och för varje problem fanns en genväg. Men genvägar
+kostar tid varje gång. Jag hade redan börjat undra om
+ett Windows-skrivbord verkligen var rätt grund för en dator som mest ska köra andra
+saker.
+
+* Lösenordet jag aldrig kunde utantill
+
+Från början var datorn inloggad med ett Microsoft-konto. Det ville jag inte ha, så
+jag bytte till ett lokalt konto. Då fick datorn ett eget lösenord.
+
+I månader efter det loggade jag in från laptopen via Remote Desktop-appen. Appen
+sparar inloggningsuppgifterna och fyller i dem åt en. Man klickar på datorn och är
+inne, och man behöver varken komma ihåg eller skriva lösenordet. Det gjorde jag
+inte heller. Efter en tid mindes jag det helt enkelt inte längre.
+
+En dag skulle jag logga in med RustDesk, ett annat program för fjärrstyrning, och
+då behövde jag lösenordet. Jag hade det inte. RustDesk är öppen källkod och gör i
+grunden samma sak som Remote Desktop, nämligen visar datorns skärm på en annan
+maskin. Men programmen vet ingenting om varandras sparade inloggningar.
+
+Jag gissade en stund. Uppgifterna fanns ju i Remote Desktop-appen, men man kan inte
+få se dem där. Det är så det ska vara: ett lösenord som en app kan visa upp igen
+kan lika gärna läsas av vem som helst som kommer åt appen. Därför använder bra
+appar sparade lösenord åt dig utan att någonsin avslöja dem.
+
+Rent säkerhetsmässigt är det rätt. För mig blev det en fälla. Appen hade i månader
+tagit hand om att minnas, och jag hade tyst slutat göra det själv. När det enda jag
+ville ha av den var precis det den inte lämnar ut hade jag inget att falla tillbaka
+på.
+
+Så jag bestämde mig för att installera om datorn.
+
+* Vägskälet
+
+Att installera om är trist, men man hamnar framför en tom installationsskärm, och
+då måste man välja. Jag kunde lägga tillbaka Windows, vilket var det enklaste. Eller
+så kunde jag lägga något helt annat på disken.
+
+Jag ville egentligen redan ifrån Windows på den här datorn. Det var inte låsningen
+som fick mig att ändra mig. Den tog bara bort det som hållit mig tillbaka. Att byta
+grund på en server innebär normalt att man måste flytta över allt som ligger på den,
+och det jag skulle ha flyttat hade jag precis förlorat.
+
+Det jag ville ha var en riktig hypervisor, ett system som är själva operativsystemet
+på maskinen i stället för en funktion man slår på i ett skrivbordssystem. Jag
+googlade runt, läste hur folk gör och vad de tycker, och kom hela tiden tillbaka till
+Proxmox. Det såg ut som precis det jag försökt bygga ovanpå Windows.
+
+Disken skulle ändå bli tom, så det fanns inget att förlora.
+
+* Vad Proxmox är
+
+Proxmox VE installerar man direkt på en tom dator från en ISO-fil, i stället för ett
+vanligt operativsystem. Det bygger på Debian Linux och är öppen källkod. Webbgränssnittet
+är en del av själva värden och nås på port 8006, så man behöver inget separat
+hanteringsprogram. Man kan köpa en prenumeration för support och företagsförrådet med
+uppdateringar, men det går att köra utan. Gör man det visas en påminnelse om saknad
+prenumeration vid inloggning, och den är lätt att stänga.
+
+Skillnaden mot det jag hade handlar om hur sakerna ligger i lager. På Windows 11 Pro
+är hypervisorn något man aktiverar inuti ett skrivbordssystem, och de virtuella
+maskinerna får leva med det systemets inloggning, uppdateringar och egenheter. I
+Proxmox är hypervisorn själva systemet. Inget skrivbord står i vägen.
+
+Det finns två sorters gäster, och jag använder båda:
+
+- *Virtuella maskiner* (KVM). Varje maskin har egen kärna och eget operativsystem,
+  så man kan köra Windows, Linux eller vad hårdvaran klarar. Det är rätt val när man
+  vill ha en hel dator för sig själv.
+- *LXC-containrar.* En container delar värdens Linux-kärna i stället för att ta med en
+  egen. Den startar snabbt, drar mycket mindre minne än en virtuell maskin och passar
+  för en enskild Linux-tjänst.
+
+Tumregeln blir därför: är det en Linux-tjänst, prova en container först. Behöver du
+ett eget operativsystem tar du en virtuell maskin.
+
+Gränssnittet följer samma tanke. Till vänster finns ett träd med värden och alla
+gäster, och klickar man på en gäst får man sammanfattning, konsol, inställningar och
+backupalternativ på samma ställe. Den sidan gör det jobb som Windows Admin Center
+gjorde förut.
+
+* Bygga upp allt på nytt
+
+Jag återställde ingenting utan började från noll, på samma hårdvara.
+
+Installationen gick enklare än jag trott. Man startar från ett USB-minne, svarar på
+några skärmbilder och öppnar sedan webbsidan från en annan dator när det är klart.
+Webbgränssnittet fungerade direkt. Jag hade förberett mig på en brant inlärningskurva
+men fick i stort sett ett tydligt installationsprogram och en sida som svarade.
+
+Containrarna startar dessutom nästan på en gång, vilket gjorde det enkelt att bygga
+vidare. En tjänst till kostar knappt något.
+
+För själva apparna använde jag två vägar. En del containrar skapade jag med
+hjälpskript från communityn, som med ett enda kommando ger en färdig container för en
+populär app. För andra körde jag Docker inuti en container. Jag tog det som var
+enklast för varje app.
+
+Det första jag byggde upp var NAS-monteringen och Jellyfin. När man monterar NAS:en i
+en container ser containern NAS:ens mappar som om de låg lokalt, och servern läser
+dem över nätverket. När NAS:en var monterad och Jellyfin hittade sitt bibliotek var
+mediadelen av den gamla lösningen på plats igen.
+
+En varning om hjälpskripten: de körs med mycket stora rättigheter på värden, så läs
+vad ett skript gör innan du kör det. Det gäller allt man klistrar in i ett root-skal,
+inte bara här.
+
+Så här ser det ut i webbgränssnittet:
+
+#+CAPTION: Gästerna på värden, så som Proxmox webbgränssnitt listar dem.
+| ID  | Namn           | Typ  | Status    |
+|-----+----------------+------+-----------|
+| 100 | netbird-lxc    | LXC  | igång     |
+| 101 | ubuntu-desktop | VM   | avstängd  |
+| 102 | media-lxc      | LXC  | igång     |
+| 103 | automation-lxc | LXC  | igång     |
+| 104 | ai             | LXC  | igång     |
+| 105 | homeassistant  | VM   | igång     |
+| 106 | adguard        | LXC  | igång     |
+
+Fem av sju är LXC-containrar och två är virtuella maskiner. Så här används de.
+
+** Fjärråtkomst: =netbird-lxc=
+
+Med NetBird kommer jag åt mitt nätverk när jag inte är hemma. Det är ett mesh-VPN, som
+i stället för att skicka all trafik via en central server kopplar ihop enheterna
+direkt, så att de kan prata med varandra som om de satt på samma nät, var de än är.
+Eftersom det ligger i en egen container kan jag starta om eller bygga om det utan att
+något annat påverkas.
+
+** Media: =media-lxc=
+
+Här kör jag Jellyfin, en gratis mediaserver med öppen källkod som sköter ett bibliotek
+med film, serier och musik och spelar upp det på dina enheter. Har du läst
+[[file:../2026-11-24-everything-i-watch-read-and-play/index.org][mitt inlägg om hur jag håller koll på min media i Org-anteckningar]] är det den här servern
+som anteckningarna synkas mot. Själva filerna ligger inte i containern. De ligger på min
+NAS, som är monterad i containern, så servern läser dem över nätverket.
+
+** Lokala modeller: =ai=
+
+Den här containern kör lokala AI-modeller och använder mitt GTX 1070, som jag skickade
+igenom till den. Hur man ger en gäst ett grafikkort beror på typen. En virtuell maskin
+kan få hela kortet via PCI-passthrough, men då måste virtualisering och IOMMU vara
+påslaget i firmware. En container får inte kortet på det sättet utan delar i stället
+värdens drivrutin och enhetsfiler. Hur som helst kan kortet användas inifrån gästen,
+och för lokala modeller är det ju hela poängen.
+
+** Reklamfilter: =adguard=
+
+AdGuard blockerar reklam för hela nätverket och fungerar som DNS-filter. DNS är
+uppslagningen som översätter ett namn, som en webbadress, till det nummer en dator
+ansluter till. Om nätverkets DNS-server inte svarar på kända reklam- och spårningsnamn
+laddas aldrig reklamen eller spårarna, på någon enhet, utan att något behöver
+installeras. I Proxmox-listan har containern taggen =adblock=, så man ser direkt vad
+den är till för.
+
+** Automation: =automation-lxc=
+
+Här kör jag n8n, ett verktyg för arbetsflöden. Man bygger ihop steg, till exempel "när
+det här händer, hämta det där och gör sedan det tredje", och n8n kör dem åt en. Det
+ligger i en egen container, så ett arbetsflöde som skenar kan inte dra ner något annat.
+
+** Home Assistant: =homeassistant=
+
+Home Assistant är den ena av de två virtuella maskinerna, den som fick Hyper-V Manager
+att hänga sig varje gång jag startade om den. I Proxmox går omstarterna bra. Det är
+en av de tydligaste förbättringarna i hela bytet.
+
+** Den andra maskinen: =ubuntu-desktop=
+
+Den andra virtuella maskinen är ett Ubuntu-skrivbord. När jag tittade på listan till
+det här inlägget var den avstängd, så den finns med i tabellen men inte bland dem som
+körs.
+
+* Så mycket klarar webbsidan
+
+Det som överraskade mig mest med Proxmox var hur mycket webbgränssnittet gör. Jag
+hade nog väntat mig en sida för att skapa gäster och inte så mycket mer. Men det mesta
+jag behöver för att sköta datorn finns där:
+
+- *Konsol för varje gäst, direkt i webbläsaren.* Man kan öppna en virtuell maskins
+  skärm eller ett skal i en container utan att installera något. Värden har också ett
+  skal där.
+- *Grafer i realtid och en uppgiftslogg.* Varje gäst visar hur mycket processor,
+  minne, disk och nätverk den använder över tid. Allt man gör, till exempel att
+  starta en gäst, loggas som en uppgift med utskrift, så när något går fel kan man
+  läsa varför.
+- *Lagring och nätverk.* Att lägga till en disk, peka datorn mot en delning eller
+  ändra hur en gäst når nätverket görs på samma sida.
+- *Ögonblicksbilder och backup.* Man kan ta en ögonblicksbild av en gäst innan man
+  ändrar något och gå tillbaka om det går snett, och man kan schemalägga backuper.
+- *Användare, behörigheter och uppdateringar.* Åtkomstkontroll och värdens
+  paketuppdateringar finns också där.
+
+Det är raka motsatsen till hur det var på Windows. Där var hanteringsverktyget en
+sak för sig som kunde hänga sig, och datorns inloggning satt framför allting. Här är
+sidan som styr datorn en del av datorn.
+
+* Några veckor senare
+
+Datorn har nu gått i några veckor. När jag tittade på listan till det här inlägget
+hade värden varit uppe i 18 dagar, använde ungefär 35 % av minnet och långt under
+1 % av processorn, som är 16 trådar på en Ryzen 2700. Det finns gott om marginal.
+
+Vissa saker är bättre, andra ungefär som förut:
+
+- *Att starta om Home Assistant är inget problem längre.* Det bara fungerar.
+- *Kopiering till NAS:en går lite snabbare.* Inte dramatiskt. Det är bättre än från
+  Windows, men det vore att överdriva att kalla det en stor vinst.
+- *Emacs ligger kvar på laptopen.* Det är där jag jobbar, och därifrån når jag
+  homelabbet. Det behöver inte längre bo på en Windows-maskin.
+- *Hanteringssidan är en del av systemet.* Jag behöver inget separat verktyg som måste
+  vara igång bara för att jag ska kunna se mina virtuella maskiner, och sidan gör mer
+  än jag trodde.
+
+Sammantaget gick det enklare än jag räknat med, och det finns inget jag saknar från
+Windows-tiden.
+
+* Det som inte är gjort
+
+Det vore missvisande att låta som att allt är klart. Tre saker är det inte.
+
+Det första är backup, och det är det som svider. Proxmox kan schemalägga backuper av
+virtuella maskiner och containrar från webbsidan, det vet jag, och ändå har jag inte
+gjort det. Jag har precis berättat att jag installerade om en dator och byggde upp
+allt från noll, och nu kör jag den nya utan backup. Jag förstår hur det låter.
+
+Jag vet i alla fall vart de ska gå. När jag sätter upp det blir det Proxmox Backup
+Server, en egen Proxmox-produkt som är byggd för just det här. Den sparar backuper
+effektivt, genom att bara lagra det som ändrats sedan sist, och kontrollerar att de
+inte är skadade. Det brukar rekommenderas att köra den på en annan maskin än den som
+ska skyddas, eftersom en backup på samma disk som originalet försvinner i samma
+olycka. Det är planen, och en plan är ingen backup.
+
+Det andra är lösenord och åtkomst. Hela historien började med ett lösenord, så man kan
+tycka att jag borde ha reda på det här. Det har jag inte. Lärdomen från låsningen är
+att ett sparat lösenord inte är detsamma som ett man kan, och jag behöver fortfarande
+en väg tillbaka in i datorn som inte hänger på en enda app på en enda laptop.
+
+Det tredje är dokumentation. Jag har inte skrivit ner hur allt är uppsatt. Det blir ett
+problem för framtida jag, och det är samme person som glömde lösenordet från början.
+
+Ska jag försöka säga vad en reservväg kräver blir det tre saker. Det ska finnas två
+sätt att ta sig in i datorn, så att jag inte låser ute mig om det ena försvinner.
+Inloggningen till det andra sättet ska ligga någonstans där jag faktiskt kan läsa den,
+till exempel i en lösenordshanterare, och inte bara i en app som använder den åt mig.
+Och jag ska testa den, genom att logga in den långa vägen innan jag behöver den. En
+reservväg man aldrig provat är bara en gissning.
+
+Alla tre sakerna handlar om att kunna återhämta sig, och det är ingen slump. Att bygga
+själva grejen var den enkla delen. Att se till att den aldrig blir nästa sak jag måste
+installera om är det som återstår.
+
+* Om du funderar på samma byte
+
+Några saker gäller alla som gör det här, och jag säger hellre det rakt ut.
+
+- *Installationsprogrammet rensar den disk du pekar ut.* Ta backup på det du vill
+  behålla innan du börjar, inte efteråt. Jag byggde om allt eftersom jag inte hade
+  något val. Har du det, använd det. En virtuell disk från Hyper-V (en =.vhdx=-fil) går
+  att importera i Proxmox, vilket är bra att veta om dina är hela.
+- *Sätt upp backup redan första dagen.* Den ingår i samma gränssnitt och går att
+  schemalägga för både virtuella maskiner och containrar. Jag vet hur det låter från
+  mig, och det är just därför jag säger det.
+- *En Windows-gäst behöver VirtIO-drivrutiner.* Windows har inga drivrutiner för
+  Proxmox snabba virtuella diskar och nätverkskort, så de måste läggas till för att
+  det ska gå bra.
+- *Att ge en gäst ett grafikkort tar lite jobb.* Läs dokumentationen för din hårdvara
+  innan du räknar med det. För en virtuell maskin måste virtualisering och IOMMU vara
+  påslaget i firmware.
+- *Att montera en NAS i en container kräver eftertanke.* Containerns användare och
+  filrättigheter är inte automatiskt desamma som NAS:ens, så räkna med att läsa på om
+  hur Proxmox mappar dem.
+- *Kunna dina lösenord.* Standardinloggningen till Proxmox webbsida är Linux-kontot
+  =root=. Lita inte på en app som minns det åt dig. Lägg det i en lösenordshanterare och
+  se till att du kan läsa ut det.
+
+* Vad jag tar med mig
+
+Lösenordet var bara det som satte igång det hela. Allt hade vilat på en dator med en
+inloggning, och det upptäckte jag först när inloggningen slutade fungera. Remote
+Desktop-appen fick allt att kännas stabilt, eftersom den öppnades utan krångel varje
+dag, och det var just det som gömde problemet. Ett sparat lösenord är ett lån från
+appen och inget man äger.
+
+En mindre lärdom är att en utelåsning från en sådan här dator förvisso är irriterande,
+men också det enda tillfälle då det inte kostar något extra att byta grund, eftersom
+man ändå skulle installera om. Jag ville redan lämna Windows för den här uppgiften.
+Låsningen gav mig inte idén. Den gav mig tillåtelse.
+
+Båda verktygen jag nådde datorn med gjorde sitt jobb. Remote Desktop kom ihåg
+lösenordet så att jag slapp, och RustDesk behövde det när jag försökte. Det som tyst
+hade pensionerats var mitt eget minne, och det upptäckte jag först när jag behövde det.
+
+Nu, några veckor senare, är omstarterna ointressanta, containrarna gör var sin sak
+och hanteringssidan är en del av maskinen. Backuperna och reservvägen återstår. Men
+jag vet precis varför jag behöver dem.
