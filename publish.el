@@ -487,7 +487,8 @@ Returns (ORG-FILES-REGEXP . FOLDERS-REGEXP); either is nil when there is nothing
   "Does the page REL (e.g. \"about.org\") exist in language CODE?"
   (if (equal rel "posts/index.org")
       (blog-has-posts-p code)                  ; generated, so look for posts instead
-    (file-exists-p (blog-source-file code rel))))
+    (let ((file (blog-source-file code rel)))
+      (and (file-exists-p file) (blog-file-published-p file)))))
 
 (defun blog-page-url (code rel)
   "The URL of the page REL in language CODE (index pages get a trailing slash)."
