@@ -5,60 +5,85 @@
 
 #+begin_export html
 <header class="list-head"><h1 class="title">Tags</h1><p class="lede">Browse posts by topic.</p></header>
-<section><h2 id="rust" data-count="2">rust</h2><ul class="archive-list">
-<li><a href="/posts/sudoku-variants/sudoku-variants.html"><span class="t">Sudoku Isn't One Game: Discovering Variants and Teaching Code to Play Them</span><time>26 October 2026 &middot; 6 min read</time></a></li>
+<section><h2 id="org-mode" data-count="4">org-mode</h2><ul class="archive-list">
+<li><a href="/posts/2026-11-24-everything-i-watch-read-and-play/"><span class="t">Everything I watch, read and play, in Org</span><time>24 November 2026 &middot; 14 min read</time></a></li>
+<li><a href="/posts/2026-11-10-how-this-blog-is-built/"><span class="t">How this blog is built</span><time>10 November 2026 &middot; 9 min read</time></a></li>
+<li><a href="/posts/2026-11-03-why-org-is-where-all-my-notes-live/"><span class="t">Why Org is where all my notes live</span><time>3 November 2026 &middot; 13 min read</time></a></li>
+<li><a href="/posts/2026-09-30-from-icelandic-notes-to-a-published-book/"><span class="t">From Icelandic Notes to a Published Book: Icelandic Vocabulary 🇮🇸📚</span><time>30 September 2026 &middot; 8 min read</time></a></li>
+</ul></section>
+<section><h2 id="emacs" data-count="4">emacs</h2><ul class="archive-list">
+<li><a href="/posts/2026-11-24-everything-i-watch-read-and-play/"><span class="t">Everything I watch, read and play, in Org</span><time>24 November 2026 &middot; 14 min read</time></a></li>
+<li><a href="/posts/2026-11-10-how-this-blog-is-built/"><span class="t">How this blog is built</span><time>10 November 2026 &middot; 9 min read</time></a></li>
+<li><a href="/posts/2026-11-03-why-org-is-where-all-my-notes-live/"><span class="t">Why Org is where all my notes live</span><time>3 November 2026 &middot; 13 min read</time></a></li>
+<li><a href="/posts/2026-09-30-from-icelandic-notes-to-a-published-book/"><span class="t">From Icelandic Notes to a Published Book: Icelandic Vocabulary 🇮🇸📚</span><time>30 September 2026 &middot; 8 min read</time></a></li>
+</ul></section>
+<section><h2 id="language-learning" data-count="3">language-learning</h2><ul class="archive-list">
+<li><a href="/posts/2026-11-03-why-org-is-where-all-my-notes-live/"><span class="t">Why Org is where all my notes live</span><time>3 November 2026 &middot; 13 min read</time></a></li>
+<li><a href="/posts/2026-10-20-flashcards-and-quizzes/"><span class="t">Flashcards, quizzes, and why I stopped choosing between them</span><time>20 October 2026 &middot; 12 min read</time></a></li>
+<li><a href="/posts/2026-09-30-from-icelandic-notes-to-a-published-book/"><span class="t">From Icelandic Notes to a Published Book: Icelandic Vocabulary 🇮🇸📚</span><time>30 September 2026 &middot; 8 min read</time></a></li>
+</ul></section>
+<section><h2 id="music" data-count="2">music</h2><ul class="archive-list">
+<li><a href="/posts/2026-12-08-first-week-with-reaper/"><span class="t">Trying Reaper for the first time</span><time>8 December 2026 &middot; 12 min read</time></a></li>
 <li><a href="/posts/2026-10-13-teaching-a-piano-to-ring/"><span class="t">Teaching a piano to ring without samples</span><time>13 October 2026 &middot; 15 min read</time></a></li>
 </ul></section>
-<section><h2 id="sudoku" data-count="1">sudoku</h2><ul class="archive-list">
-<li><a href="/posts/sudoku-variants/sudoku-variants.html"><span class="t">Sudoku Isn't One Game: Discovering Variants and Teaching Code to Play Them</span><time>26 October 2026 &middot; 6 min read</time></a></li>
+<section><h2 id="audio" data-count="2">audio</h2><ul class="archive-list">
+<li><a href="/posts/2026-12-08-first-week-with-reaper/"><span class="t">Trying Reaper for the first time</span><time>8 December 2026 &middot; 12 min read</time></a></li>
+<li><a href="/posts/2026-10-13-teaching-a-piano-to-ring/"><span class="t">Teaching a piano to ring without samples</span><time>13 October 2026 &middot; 15 min read</time></a></li>
 </ul></section>
-<section><h2 id="puzzles" data-count="1">puzzles</h2><ul class="archive-list">
-<li><a href="/posts/sudoku-variants/sudoku-variants.html"><span class="t">Sudoku Isn't One Game: Discovering Variants and Teaching Code to Play Them</span><time>26 October 2026 &middot; 6 min read</time></a></li>
+<section><h2 id="notes" data-count="2">notes</h2><ul class="archive-list">
+<li><a href="/posts/2026-11-24-everything-i-watch-read-and-play/"><span class="t">Everything I watch, read and play, in Org</span><time>24 November 2026 &middot; 14 min read</time></a></li>
+<li><a href="/posts/2026-11-03-why-org-is-where-all-my-notes-live/"><span class="t">Why Org is where all my notes live</span><time>3 November 2026 &middot; 13 min read</time></a></li>
 </ul></section>
-<section><h2 id="gamedev" data-count="1">gamedev</h2><ul class="archive-list">
-<li><a href="/posts/sudoku-variants/sudoku-variants.html"><span class="t">Sudoku Isn't One Game: Discovering Variants and Teaching Code to Play Them</span><time>26 October 2026 &middot; 6 min read</time></a></li>
+<section><h2 id="puzzles" data-count="2">puzzles</h2><ul class="archive-list">
+<li><a href="/posts/2026-11-17-sudoku-variants-part-two/"><span class="t">Sudoku Isn't One Game, Part Two</span><time>17 November 2026 &middot; 20 min read</time></a></li>
+<li><a href="/posts/2026-10-27-sudoku-variants/"><span class="t">Sudoku Isn't One Game</span><time>27 October 2026 &middot; 6 min read</time></a></li>
 </ul></section>
-<section><h2 id="programming" data-count="1">programming</h2><ul class="archive-list">
-<li><a href="/posts/sudoku-variants/sudoku-variants.html"><span class="t">Sudoku Isn't One Game: Discovering Variants and Teaching Code to Play Them</span><time>26 October 2026 &middot; 6 min read</time></a></li>
+<section><h2 id="sudoku" data-count="2">sudoku</h2><ul class="archive-list">
+<li><a href="/posts/2026-11-17-sudoku-variants-part-two/"><span class="t">Sudoku Isn't One Game, Part Two</span><time>17 November 2026 &middot; 20 min read</time></a></li>
+<li><a href="/posts/2026-10-27-sudoku-variants/"><span class="t">Sudoku Isn't One Game</span><time>27 October 2026 &middot; 6 min read</time></a></li>
 </ul></section>
-<section><h2 id="blog" data-count="1">blog</h2><ul class="archive-list">
-<li><a href="/posts/sudoku-variants/sudoku-variants.html"><span class="t">Sudoku Isn't One Game: Discovering Variants and Teaching Code to Play Them</span><time>26 October 2026 &middot; 6 min read</time></a></li>
+<section><h2 id="gamedev" data-count="2">gamedev</h2><ul class="archive-list">
+<li><a href="/posts/2026-11-17-sudoku-variants-part-two/"><span class="t">Sudoku Isn't One Game, Part Two</span><time>17 November 2026 &middot; 20 min read</time></a></li>
+<li><a href="/posts/2026-10-27-sudoku-variants/"><span class="t">Sudoku Isn't One Game</span><time>27 October 2026 &middot; 6 min read</time></a></li>
 </ul></section>
-<section><h2 id="languages" data-count="1">languages</h2><ul class="archive-list">
-<li><a href="/posts/2026-10-20-flashcards-and-quizzes/"><span class="t">Flashcards, quizzes, and why I stopped choosing between them</span><time>20 October 2026 &middot; 12 min read</time></a></li>
+<section><h2 id="reaper" data-count="1">reaper</h2><ul class="archive-list">
+<li><a href="/posts/2026-12-08-first-week-with-reaper/"><span class="t">Trying Reaper for the first time</span><time>8 December 2026 &middot; 12 min read</time></a></li>
 </ul></section>
-<section><h2 id="learning" data-count="1">learning</h2><ul class="archive-list">
-<li><a href="/posts/2026-10-20-flashcards-and-quizzes/"><span class="t">Flashcards, quizzes, and why I stopped choosing between them</span><time>20 October 2026 &middot; 12 min read</time></a></li>
+<section><h2 id="daw" data-count="1">daw</h2><ul class="archive-list">
+<li><a href="/posts/2026-12-08-first-week-with-reaper/"><span class="t">Trying Reaper for the first time</span><time>8 December 2026 &middot; 12 min read</time></a></li>
+</ul></section>
+<section><h2 id="homelab" data-count="1">homelab</h2><ul class="archive-list">
+<li><a href="/posts/2026-12-01-forgot-password-switched-to-proxmox/"><span class="t">I forgot my Windows password and ended up on Proxmox</span><time>1 December 2026 &middot; 16 min read</time></a></li>
+</ul></section>
+<section><h2 id="proxmox" data-count="1">proxmox</h2><ul class="archive-list">
+<li><a href="/posts/2026-12-01-forgot-password-switched-to-proxmox/"><span class="t">I forgot my Windows password and ended up on Proxmox</span><time>1 December 2026 &middot; 16 min read</time></a></li>
+</ul></section>
+<section><h2 id="virtualization" data-count="1">virtualization</h2><ul class="archive-list">
+<li><a href="/posts/2026-12-01-forgot-password-switched-to-proxmox/"><span class="t">I forgot my Windows password and ended up on Proxmox</span><time>1 December 2026 &middot; 16 min read</time></a></li>
+</ul></section>
+<section><h2 id="media" data-count="1">media</h2><ul class="archive-list">
+<li><a href="/posts/2026-11-24-everything-i-watch-read-and-play/"><span class="t">Everything I watch, read and play, in Org</span><time>24 November 2026 &middot; 14 min read</time></a></li>
+</ul></section>
+<section><h2 id="rust" data-count="1">rust</h2><ul class="archive-list">
+<li><a href="/posts/2026-11-17-sudoku-variants-part-two/"><span class="t">Sudoku Isn't One Game, Part Two</span><time>17 November 2026 &middot; 20 min read</time></a></li>
+</ul></section>
+<section><h2 id="blogging" data-count="1">blogging</h2><ul class="archive-list">
+<li><a href="/posts/2026-11-10-how-this-blog-is-built/"><span class="t">How this blog is built</span><time>10 November 2026 &middot; 9 min read</time></a></li>
+</ul></section>
+<section><h2 id="web" data-count="1">web</h2><ul class="archive-list">
+<li><a href="/posts/2026-11-10-how-this-blog-is-built/"><span class="t">How this blog is built</span><time>10 November 2026 &middot; 9 min read</time></a></li>
+</ul></section>
+<section><h2 id="planning" data-count="1">planning</h2><ul class="archive-list">
+<li><a href="/posts/2026-11-03-why-org-is-where-all-my-notes-live/"><span class="t">Why Org is where all my notes live</span><time>3 November 2026 &middot; 13 min read</time></a></li>
 </ul></section>
 <section><h2 id="flashcards" data-count="1">flashcards</h2><ul class="archive-list">
 <li><a href="/posts/2026-10-20-flashcards-and-quizzes/"><span class="t">Flashcards, quizzes, and why I stopped choosing between them</span><time>20 October 2026 &middot; 12 min read</time></a></li>
 </ul></section>
-<section><h2 id="spaced-repetition" data-count="1">spaced_repetition</h2><ul class="archive-list">
-<li><a href="/posts/2026-10-20-flashcards-and-quizzes/"><span class="t">Flashcards, quizzes, and why I stopped choosing between them</span><time>20 October 2026 &middot; 12 min read</time></a></li>
-</ul></section>
-<section><h2 id="cloze" data-count="1">cloze</h2><ul class="archive-list">
+<section><h2 id="spaced-repetition" data-count="1">spaced-repetition</h2><ul class="archive-list">
 <li><a href="/posts/2026-10-20-flashcards-and-quizzes/"><span class="t">Flashcards, quizzes, and why I stopped choosing between them</span><time>20 October 2026 &middot; 12 min read</time></a></li>
 </ul></section>
 <section><h2 id="quizzes" data-count="1">quizzes</h2><ul class="archive-list">
 <li><a href="/posts/2026-10-20-flashcards-and-quizzes/"><span class="t">Flashcards, quizzes, and why I stopped choosing between them</span><time>20 October 2026 &middot; 12 min read</time></a></li>
-</ul></section>
-<section><h2 id="multiple-choice" data-count="1">multiple_choice</h2><ul class="archive-list">
-<li><a href="/posts/2026-10-20-flashcards-and-quizzes/"><span class="t">Flashcards, quizzes, and why I stopped choosing between them</span><time>20 October 2026 &middot; 12 min read</time></a></li>
-</ul></section>
-<section><h2 id="matching" data-count="1">matching</h2><ul class="archive-list">
-<li><a href="/posts/2026-10-20-flashcards-and-quizzes/"><span class="t">Flashcards, quizzes, and why I stopped choosing between them</span><time>20 October 2026 &middot; 12 min read</time></a></li>
-</ul></section>
-<section><h2 id="writing" data-count="1">writing</h2><ul class="archive-list">
-<li><a href="/posts/2026-10-20-flashcards-and-quizzes/"><span class="t">Flashcards, quizzes, and why I stopped choosing between them</span><time>20 October 2026 &middot; 12 min read</time></a></li>
-</ul></section>
-<section><h2 id="speaking" data-count="1">speaking</h2><ul class="archive-list">
-<li><a href="/posts/2026-10-20-flashcards-and-quizzes/"><span class="t">Flashcards, quizzes, and why I stopped choosing between them</span><time>20 October 2026 &middot; 12 min read</time></a></li>
-</ul></section>
-<section><h2 id="music" data-count="1">music</h2><ul class="archive-list">
-<li><a href="/posts/2026-10-13-teaching-a-piano-to-ring/"><span class="t">Teaching a piano to ring without samples</span><time>13 October 2026 &middot; 15 min read</time></a></li>
-</ul></section>
-<section><h2 id="audio" data-count="1">audio</h2><ul class="archive-list">
-<li><a href="/posts/2026-10-13-teaching-a-piano-to-ring/"><span class="t">Teaching a piano to ring without samples</span><time>13 October 2026 &middot; 15 min read</time></a></li>
 </ul></section>
 <section><h2 id="dsp" data-count="1">dsp</h2><ul class="archive-list">
 <li><a href="/posts/2026-10-13-teaching-a-piano-to-ring/"><span class="t">Teaching a piano to ring without samples</span><time>13 October 2026 &middot; 15 min read</time></a></li>
@@ -69,13 +94,7 @@
 <section><h2 id="icelandic" data-count="1">icelandic</h2><ul class="archive-list">
 <li><a href="/posts/2026-09-30-from-icelandic-notes-to-a-published-book/"><span class="t">From Icelandic Notes to a Published Book: Icelandic Vocabulary 🇮🇸📚</span><time>30 September 2026 &middot; 8 min read</time></a></li>
 </ul></section>
-<section><h2 id="emacs" data-count="1">emacs</h2><ul class="archive-list">
-<li><a href="/posts/2026-09-30-from-icelandic-notes-to-a-published-book/"><span class="t">From Icelandic Notes to a Published Book: Icelandic Vocabulary 🇮🇸📚</span><time>30 September 2026 &middot; 8 min read</time></a></li>
-</ul></section>
-<section><h2 id="org-mode" data-count="1">org-mode</h2><ul class="archive-list">
-<li><a href="/posts/2026-09-30-from-icelandic-notes-to-a-published-book/"><span class="t">From Icelandic Notes to a Published Book: Icelandic Vocabulary 🇮🇸📚</span><time>30 September 2026 &middot; 8 min read</time></a></li>
-</ul></section>
-<section><h2 id="books" data-count="1">books</h2><ul class="archive-list">
+<section><h2 id="publishing" data-count="1">publishing</h2><ul class="archive-list">
 <li><a href="/posts/2026-09-30-from-icelandic-notes-to-a-published-book/"><span class="t">From Icelandic Notes to a Published Book: Icelandic Vocabulary 🇮🇸📚</span><time>30 September 2026 &middot; 8 min read</time></a></li>
 </ul></section>
 #+end_export

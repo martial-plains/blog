@@ -5,34 +5,70 @@
 
 #+begin_export html
 <header class="list-head"><h1 class="title">Efnisorð</h1><p class="lede">Skoðaðu færslur eftir efni.</p></header>
-<section><h2 id="languages" data-count="1">languages</h2><ul class="archive-list">
-<li><a href="/is/posts/2026-10-20-flashcards-and-quizzes/"><span class="t">Minnisspjöld, spurningaleikir og hvers vegna ég hætti að velja á milli</span><time>20. október 2026 &middot; 17 mín. lestur</time></a></li>
+<section><h2 id="org-mode" data-count="4">org-mode</h2><ul class="archive-list">
+<li><a href="/is/posts/2026-11-24-everything-i-watch-read-and-play/"><span class="t">Allt sem ég horfi á, les og spila, í Org</span><time>24. nóvember 2026 &middot; 19 mín. lestur</time></a></li>
+<li><a href="/is/posts/2026-11-10-how-this-blog-is-built/"><span class="t">Hvernig þetta blogg er smíðað</span><time>10. nóvember 2026 &middot; 11 mín. lestur</time></a></li>
+<li><a href="/is/posts/2026-11-03-why-org-is-where-all-my-notes-live/"><span class="t">Hvers vegna allar glósurnar mínar búa í Org</span><time>3. nóvember 2026 &middot; 18 mín. lestur</time></a></li>
+<li><a href="/is/posts/2026-09-30-from-icelandic-notes-to-a-published-book/"><span class="t">Frá íslenskum glósum til útgefinnar bókar: Icelandic Vocabulary 🇮🇸📚</span><time>30. september 2026 &middot; 12 mín. lestur</time></a></li>
 </ul></section>
-<section><h2 id="learning" data-count="1">learning</h2><ul class="archive-list">
+<section><h2 id="emacs" data-count="4">emacs</h2><ul class="archive-list">
+<li><a href="/is/posts/2026-11-24-everything-i-watch-read-and-play/"><span class="t">Allt sem ég horfi á, les og spila, í Org</span><time>24. nóvember 2026 &middot; 19 mín. lestur</time></a></li>
+<li><a href="/is/posts/2026-11-10-how-this-blog-is-built/"><span class="t">Hvernig þetta blogg er smíðað</span><time>10. nóvember 2026 &middot; 11 mín. lestur</time></a></li>
+<li><a href="/is/posts/2026-11-03-why-org-is-where-all-my-notes-live/"><span class="t">Hvers vegna allar glósurnar mínar búa í Org</span><time>3. nóvember 2026 &middot; 18 mín. lestur</time></a></li>
+<li><a href="/is/posts/2026-09-30-from-icelandic-notes-to-a-published-book/"><span class="t">Frá íslenskum glósum til útgefinnar bókar: Icelandic Vocabulary 🇮🇸📚</span><time>30. september 2026 &middot; 12 mín. lestur</time></a></li>
+</ul></section>
+<section><h2 id="language-learning" data-count="3">language-learning</h2><ul class="archive-list">
+<li><a href="/is/posts/2026-11-03-why-org-is-where-all-my-notes-live/"><span class="t">Hvers vegna allar glósurnar mínar búa í Org</span><time>3. nóvember 2026 &middot; 18 mín. lestur</time></a></li>
 <li><a href="/is/posts/2026-10-20-flashcards-and-quizzes/"><span class="t">Minnisspjöld, spurningaleikir og hvers vegna ég hætti að velja á milli</span><time>20. október 2026 &middot; 17 mín. lestur</time></a></li>
+<li><a href="/is/posts/2026-09-30-from-icelandic-notes-to-a-published-book/"><span class="t">Frá íslenskum glósum til útgefinnar bókar: Icelandic Vocabulary 🇮🇸📚</span><time>30. september 2026 &middot; 12 mín. lestur</time></a></li>
+</ul></section>
+<section><h2 id="notes" data-count="2">notes</h2><ul class="archive-list">
+<li><a href="/is/posts/2026-11-24-everything-i-watch-read-and-play/"><span class="t">Allt sem ég horfi á, les og spila, í Org</span><time>24. nóvember 2026 &middot; 19 mín. lestur</time></a></li>
+<li><a href="/is/posts/2026-11-03-why-org-is-where-all-my-notes-live/"><span class="t">Hvers vegna allar glósurnar mínar búa í Org</span><time>3. nóvember 2026 &middot; 18 mín. lestur</time></a></li>
+</ul></section>
+<section><h2 id="puzzles" data-count="2">puzzles</h2><ul class="archive-list">
+<li><a href="/is/posts/2026-11-17-sudoku-variants-part-two/"><span class="t">Sudoku er ekki einn leikur, annar hluti</span><time>17. nóvember 2026 &middot; 27 mín. lestur</time></a></li>
+<li><a href="/is/posts/2026-10-27-sudoku-variants/"><span class="t">Sudoku er ekki einn leikur</span><time>27. október 2026 &middot; 9 mín. lestur</time></a></li>
+</ul></section>
+<section><h2 id="sudoku" data-count="2">sudoku</h2><ul class="archive-list">
+<li><a href="/is/posts/2026-11-17-sudoku-variants-part-two/"><span class="t">Sudoku er ekki einn leikur, annar hluti</span><time>17. nóvember 2026 &middot; 27 mín. lestur</time></a></li>
+<li><a href="/is/posts/2026-10-27-sudoku-variants/"><span class="t">Sudoku er ekki einn leikur</span><time>27. október 2026 &middot; 9 mín. lestur</time></a></li>
+</ul></section>
+<section><h2 id="gamedev" data-count="2">gamedev</h2><ul class="archive-list">
+<li><a href="/is/posts/2026-11-17-sudoku-variants-part-two/"><span class="t">Sudoku er ekki einn leikur, annar hluti</span><time>17. nóvember 2026 &middot; 27 mín. lestur</time></a></li>
+<li><a href="/is/posts/2026-10-27-sudoku-variants/"><span class="t">Sudoku er ekki einn leikur</span><time>27. október 2026 &middot; 9 mín. lestur</time></a></li>
+</ul></section>
+<section><h2 id="homelab" data-count="1">homelab</h2><ul class="archive-list">
+<li><a href="/is/posts/2026-12-01-forgot-password-switched-to-proxmox/"><span class="t">Ég gleymdi Windows-lykilorðinu og endaði á Proxmox</span><time>1. desember 2026 &middot; 19 mín. lestur</time></a></li>
+</ul></section>
+<section><h2 id="proxmox" data-count="1">proxmox</h2><ul class="archive-list">
+<li><a href="/is/posts/2026-12-01-forgot-password-switched-to-proxmox/"><span class="t">Ég gleymdi Windows-lykilorðinu og endaði á Proxmox</span><time>1. desember 2026 &middot; 19 mín. lestur</time></a></li>
+</ul></section>
+<section><h2 id="virtualization" data-count="1">virtualization</h2><ul class="archive-list">
+<li><a href="/is/posts/2026-12-01-forgot-password-switched-to-proxmox/"><span class="t">Ég gleymdi Windows-lykilorðinu og endaði á Proxmox</span><time>1. desember 2026 &middot; 19 mín. lestur</time></a></li>
+</ul></section>
+<section><h2 id="media" data-count="1">media</h2><ul class="archive-list">
+<li><a href="/is/posts/2026-11-24-everything-i-watch-read-and-play/"><span class="t">Allt sem ég horfi á, les og spila, í Org</span><time>24. nóvember 2026 &middot; 19 mín. lestur</time></a></li>
+</ul></section>
+<section><h2 id="rust" data-count="1">rust</h2><ul class="archive-list">
+<li><a href="/is/posts/2026-11-17-sudoku-variants-part-two/"><span class="t">Sudoku er ekki einn leikur, annar hluti</span><time>17. nóvember 2026 &middot; 27 mín. lestur</time></a></li>
+</ul></section>
+<section><h2 id="blogging" data-count="1">blogging</h2><ul class="archive-list">
+<li><a href="/is/posts/2026-11-10-how-this-blog-is-built/"><span class="t">Hvernig þetta blogg er smíðað</span><time>10. nóvember 2026 &middot; 11 mín. lestur</time></a></li>
+</ul></section>
+<section><h2 id="web" data-count="1">web</h2><ul class="archive-list">
+<li><a href="/is/posts/2026-11-10-how-this-blog-is-built/"><span class="t">Hvernig þetta blogg er smíðað</span><time>10. nóvember 2026 &middot; 11 mín. lestur</time></a></li>
+</ul></section>
+<section><h2 id="planning" data-count="1">planning</h2><ul class="archive-list">
+<li><a href="/is/posts/2026-11-03-why-org-is-where-all-my-notes-live/"><span class="t">Hvers vegna allar glósurnar mínar búa í Org</span><time>3. nóvember 2026 &middot; 18 mín. lestur</time></a></li>
 </ul></section>
 <section><h2 id="flashcards" data-count="1">flashcards</h2><ul class="archive-list">
 <li><a href="/is/posts/2026-10-20-flashcards-and-quizzes/"><span class="t">Minnisspjöld, spurningaleikir og hvers vegna ég hætti að velja á milli</span><time>20. október 2026 &middot; 17 mín. lestur</time></a></li>
 </ul></section>
-<section><h2 id="spaced-repetition" data-count="1">spaced_repetition</h2><ul class="archive-list">
-<li><a href="/is/posts/2026-10-20-flashcards-and-quizzes/"><span class="t">Minnisspjöld, spurningaleikir og hvers vegna ég hætti að velja á milli</span><time>20. október 2026 &middot; 17 mín. lestur</time></a></li>
-</ul></section>
-<section><h2 id="cloze" data-count="1">cloze</h2><ul class="archive-list">
+<section><h2 id="spaced-repetition" data-count="1">spaced-repetition</h2><ul class="archive-list">
 <li><a href="/is/posts/2026-10-20-flashcards-and-quizzes/"><span class="t">Minnisspjöld, spurningaleikir og hvers vegna ég hætti að velja á milli</span><time>20. október 2026 &middot; 17 mín. lestur</time></a></li>
 </ul></section>
 <section><h2 id="quizzes" data-count="1">quizzes</h2><ul class="archive-list">
-<li><a href="/is/posts/2026-10-20-flashcards-and-quizzes/"><span class="t">Minnisspjöld, spurningaleikir og hvers vegna ég hætti að velja á milli</span><time>20. október 2026 &middot; 17 mín. lestur</time></a></li>
-</ul></section>
-<section><h2 id="multiple-choice" data-count="1">multiple_choice</h2><ul class="archive-list">
-<li><a href="/is/posts/2026-10-20-flashcards-and-quizzes/"><span class="t">Minnisspjöld, spurningaleikir og hvers vegna ég hætti að velja á milli</span><time>20. október 2026 &middot; 17 mín. lestur</time></a></li>
-</ul></section>
-<section><h2 id="matching" data-count="1">matching</h2><ul class="archive-list">
-<li><a href="/is/posts/2026-10-20-flashcards-and-quizzes/"><span class="t">Minnisspjöld, spurningaleikir og hvers vegna ég hætti að velja á milli</span><time>20. október 2026 &middot; 17 mín. lestur</time></a></li>
-</ul></section>
-<section><h2 id="writing" data-count="1">writing</h2><ul class="archive-list">
-<li><a href="/is/posts/2026-10-20-flashcards-and-quizzes/"><span class="t">Minnisspjöld, spurningaleikir og hvers vegna ég hætti að velja á milli</span><time>20. október 2026 &middot; 17 mín. lestur</time></a></li>
-</ul></section>
-<section><h2 id="speaking" data-count="1">speaking</h2><ul class="archive-list">
 <li><a href="/is/posts/2026-10-20-flashcards-and-quizzes/"><span class="t">Minnisspjöld, spurningaleikir og hvers vegna ég hætti að velja á milli</span><time>20. október 2026 &middot; 17 mín. lestur</time></a></li>
 </ul></section>
 <section><h2 id="music" data-count="1">music</h2><ul class="archive-list">
@@ -44,22 +80,13 @@
 <section><h2 id="dsp" data-count="1">dsp</h2><ul class="archive-list">
 <li><a href="/is/posts/2026-10-13-teaching-a-piano-to-ring/"><span class="t">Að kenna píanói að óma án upptaka</span><time>13. október 2026 &middot; 20 mín. lestur</time></a></li>
 </ul></section>
-<section><h2 id="rust" data-count="1">rust</h2><ul class="archive-list">
-<li><a href="/is/posts/2026-10-13-teaching-a-piano-to-ring/"><span class="t">Að kenna píanói að óma án upptaka</span><time>13. október 2026 &middot; 20 mín. lestur</time></a></li>
-</ul></section>
 <section><h2 id="piano" data-count="1">piano</h2><ul class="archive-list">
 <li><a href="/is/posts/2026-10-13-teaching-a-piano-to-ring/"><span class="t">Að kenna píanói að óma án upptaka</span><time>13. október 2026 &middot; 20 mín. lestur</time></a></li>
 </ul></section>
 <section><h2 id="icelandic" data-count="1">icelandic</h2><ul class="archive-list">
 <li><a href="/is/posts/2026-09-30-from-icelandic-notes-to-a-published-book/"><span class="t">Frá íslenskum glósum til útgefinnar bókar: Icelandic Vocabulary 🇮🇸📚</span><time>30. september 2026 &middot; 12 mín. lestur</time></a></li>
 </ul></section>
-<section><h2 id="emacs" data-count="1">emacs</h2><ul class="archive-list">
-<li><a href="/is/posts/2026-09-30-from-icelandic-notes-to-a-published-book/"><span class="t">Frá íslenskum glósum til útgefinnar bókar: Icelandic Vocabulary 🇮🇸📚</span><time>30. september 2026 &middot; 12 mín. lestur</time></a></li>
-</ul></section>
-<section><h2 id="org-mode" data-count="1">org-mode</h2><ul class="archive-list">
-<li><a href="/is/posts/2026-09-30-from-icelandic-notes-to-a-published-book/"><span class="t">Frá íslenskum glósum til útgefinnar bókar: Icelandic Vocabulary 🇮🇸📚</span><time>30. september 2026 &middot; 12 mín. lestur</time></a></li>
-</ul></section>
-<section><h2 id="books" data-count="1">books</h2><ul class="archive-list">
+<section><h2 id="publishing" data-count="1">publishing</h2><ul class="archive-list">
 <li><a href="/is/posts/2026-09-30-from-icelandic-notes-to-a-published-book/"><span class="t">Frá íslenskum glósum til útgefinnar bókar: Icelandic Vocabulary 🇮🇸📚</span><time>30. september 2026 &middot; 12 mín. lestur</time></a></li>
 </ul></section>
 #+end_export

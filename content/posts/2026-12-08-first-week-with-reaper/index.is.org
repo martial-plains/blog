@@ -1,0 +1,295 @@
+#+TITLE: Fyrstu kynnin af Reaper
+#+SUBTITLE: Nokkur lög, mús, M1 MacBook Air og afskaplega langar valmyndir
+#+DATE: <2026-12-08 09:00>
+#+TIMEZONE: America/Port_of_Spain
+#+LANGUAGE: is
+#+OPTIONS: toc:nil num:nil ^:{}
+#+FILETAGS: :music:audio:reaper:daw:
+#+HERO: banner.is.svg
+#+HERO_ALT: Borði með textanum „Fyrstu kynnin af Reaper“ fyrir ofan raðir af MIDI-nótum
+#+DESCRIPTION: Fyrstu kynni af Reaper frá manni sem kann vel við Ableton Live, Bitwig og FL Studio: hvað var kunnuglegt, hvers ég sakna og hvað fábrotinn verkfærakassi býður upp á.
+#+DRAFT: t
+
+Í síðustu viku prófaði ég Reaper í fyrsta sinn og gerði í því nokkur lög með
+Addictive Keys. Hverja einustu nótu teiknaði ég með músinni, á M1 MacBook Air með
+macOS.
+
+Tvennt hafði ég heyrt um Reaper: að það sé hægt að sérsníða það mjög mikið og að það
+sé ódýrt. Hvort tveggja vekur forvitni. Hvorugt segir þó hvernig er að setjast við
+það, og um það fjallar þessi færsla.
+
+Fyrst aðeins um bakgrunninn. DAW (digital audio workstation) er forritið þar sem
+maður tekur upp, útsetur og hljóðblandar tónlist, og ég er ekki nýr í slíkum
+forritum. Mér líkar virkilega vel við Bitwig, Ableton Live, Reaper og FL Studio. Já,
+Reaper er þegar á listanum. Ég hef samt tvennt út á það að setja og ætla ekki að
+láta eins og það hafi horfið.
+
+Þetta er ekki gagnrýni með einkunn, ein vika dugar ekki til þess. Þetta eru fyrstu
+kynni, skrifuð á meðan ég man enn hvernig var að finna ekki neitt.
+
+* Verðið
+
+Verðið er nógu óvenjulegt til að það borgi sig að útskýra það. Maður getur prófað
+allt forritið í 60 daga. Eftir það kostar leyfi 60 Bandaríkjadali til einkanota og
+fyrir þá sem hafa litlar tekjur, eða 225 til viðskiptanota, fyrir skatta. Það er
+bara til ein útgáfa, svo ódýrara leyfið gefur ekki skert forrit. Nákvæmu skilmálarnir
+eru á [[https://www.reaper.fm/purchase.php][kaupsíðunni]].
+
+Þetta breytir því hvernig er að prófa. Þegar DAW kemur í mörgum útgáfum fer hluti af
+fyrstu vikunni í að finna út hvað maður getur ekki gert. Hér er ekkert slíkt að
+finna út. Ef eiginleikinn er til, þá ertu með hann, og þú hefur nægan tíma til að sjá
+hvort þú notar hann nokkurn tímann.
+
+60 dagar eru líka raunhæfur tími. Ein helgi dugar til að finnast eitthvað skrýtið.
+Hún dugar ekki til að klára nokkur verk, verða pirraður, finna stillinguna sem lagar
+það og sjá hvort mann langi enn að opna forritið á þriðjudegi.
+
+* Fyrsta sýn
+
+Best að afgreiða þetta strax: við fyrstu sýn finnst mér Reaper forljótt.
+
+Ég veit að útlitið er ekki aðalatriðið í hljóðforriti. Enginn heyrir á lagi hvernig
+mixerinn var á litinn. En maður horfir á forritið tímunum saman, og fyrsti skjárinn
+gerir heilmikið. Hann segir manni hvert á að horfa, hvað skiptir máli og hvað má
+bíða. Þegar allt hefur svipað vægi þarf maður að flokka sjálfur, einmitt þegar maður
+veit minnst.
+
+En orðin /við fyrstu sýn/ skipta máli. Reaper styður þemu sem geta umturnað öllu
+viðmótinu, og eldri sjálfgefin þemu fylgja með. Það sem ég sá er því upphafspunktur
+en ekki lífstíðardómur. Kvörtunin fær samt að standa, því þetta eru fyrstu kynni.
+
+Hér er freisting sem ég þekki úr öðrum hugbúnaði. Maður setur upp eitthvað
+sérsníðanlegt, líkar ekki útlitið og eyðir kvöldinu í að fegra það án þess að nota
+það. Ég held að það sé betra að búa fyrst til tónlist. Þá veit maður á hvaða hluta
+skjásins maður horfir í raun og getur breytt þeim.
+
+* Eins og að skipta um textaritil
+
+Besta samlíkingin er sú að þetta var næstum eins og að skipta um textaritil.
+
+Hafirðu gert það þekkirðu tilfinninguna. Þú getur enn skrifað. Þú veist hvað þú vilt
+gera: leita, hoppa í línu, velja textablokk. Þetta er allt til. Það er bara
+annars staðar, heitir öðru nafni eða er á öðrum lykli, og hendurnar leita sífellt á
+gamla staðinn.
+
+Þannig var Reaper. Margt var eins, bara á öðrum stöðum. Ég vissi þegar hvað rás er,
+hvað viðbót er og hvers vegna maður vill lykkja kafla. Ekkert af því þurfti ég að
+læra upp á nýtt. Það sem ég þurfti að læra var kortið.
+
+Það er þægilegra en að byrja frá grunni en því fylgir sérstakur pirringur. Byrjandi
+veit ekki að þetta ætti að taka tvær sekúndur. Það veist þú, og þess vegna virðist
+hálf mínúta af leit miklu lengri en hún er.
+
+Það hjálpar að greina á milli tvenns konar spurninga. „Hvernig virkar þjöppun?“
+snýst um hljóð, og svarið fylgir manni milli forrita. „Hvar er takkinn?“ snýst bara
+um þetta forrit og er einföld uppfletting. Fyrstu vikuna voru flestar spurningarnar
+mínar af seinni gerðinni, og það eru góðar fréttir.
+
+Til uppflettingar er Reaper með aðgerðalista sem maður opnar með =?=. Hann er
+leitanlegur listi yfir það sem forritið getur, ásamt flýtilyklum. Notirðu Emacs
+máttu hugsa um =M-x=. Ef þú veist hvað eitthvað heitir en ekki hvar það býr,
+leitaðu frekar en að grafa.
+
+* Að teikna lög með mús
+
+Ég spilaði ekkert inn. Ég teiknaði nóturnar með músinni.
+
+Fyrir þá sem hafa ekki gert það: forritið sýnir svokallaða píanórúllu, hnitanet með
+tónhæðina upp eftir hliðinni og tímann eftir botninum. Hver nóta er stika. Staða
+hennar segir hvaða tónn og hvenær, og lengdin hve lengi honum er haldið. Gögnin eru
+MIDI, sem geymir fyrirmæli en ekki hljóð. Hljóðið kemur frá hljóðfærinu sem tekur
+við fyrirmælunum.
+
+Stutta leiðin í Reaper er að búa til rás, setja hljóðfæri á hana, búa til tóman
+MIDI-bút og opna hann í MIDI-ritlinum. Þar smellir maður og dregur inn nótur.
+
+Það er seinlegt að teikna með mús miðað við að spila, ef maður kann að spila. En það
+hefur sína kosti. Maður getur skrifað raddir sem hendurnar réðu ekki við, maður sér
+lögun hljómsins um leið og hann verður til, og ekkert gerist óvart. Fyrstu vikuna í
+nýju forriti bætist eitt við: það þarf ekkert að tengja eða stilla. Fartölvan er
+allt hljóðverið.
+
+Það þarf að vara sig á að teiknaðar nótur verða mjög jafnar. Allar byrja þær nákvæmlega
+á hnitanetinu, og ef maður breytir engu eru þær yfirleitt slegnar jafn fast.
+Manneskja við hljómborð gerir hvorugt.
+
+Í MIDI heitir áslátturinn /velocity/. Á píanói sem byggir á hljóðsýnum eða hermilíkani breytir hann
+tónblænum en ekki bara styrknum, svo það að breyta honum er ódýrasta leiðin til að
+teiknuð rödd hljómi minna vélrænt. Nokkuð sem vert er að prófa:
+
+- Hafðu nóturnar á aðalslögunum aðeins sterkari en þær á milli.
+- Lyftu efsta tóni hljómsins örlítið, því hann ber oft laglínuna.
+- Hnikaðu sumum nótum hársbreidd frá hnitanetinu en láttu þær sem festa taktinn vera.
+- Láttu sumar nótur hljóma inn í þá næstu og styttu aðrar í stað þess að hafa allar
+  jafn langar.
+
+Músin verður ekki píanisti við þetta. En þetta hættir að hljóma eins og einhver sé
+að lesa upp töflureikni.
+
+* Addictive Keys
+
+Fyrir hljóðið notaði ég Addictive Keys, hljómborðsviðbót frá XLN Audio. Forstillingunum
+er raðað í svokölluð ExploreMaps, og maður getur líka mótað hljóminn sjálfur, meðal
+annars með því að blanda saman ólíkum hljóðnemauppsetningum.
+
+Slík viðbót hentar vel fyrstu vikuna í nýju forriti, því hún tekur eina stóra
+óþekkta stærð út úr tilrauninni. Hljóðfærið er ekki það sem ég er að læra á. Ég hleð
+því inn, fæ píanó eða annan hljómborðshljóm og get einbeitt mér að forritinu í kring.
+
+Hún sýnir líka hve stór hluti af starfi forritsins er að vera gestgjafi. Nóturnar
+eru í Reaper en viðbótin býr til hljóðið. Færði ég sömu nótur í annað forrit með sömu
+viðbót og forstillingu byggist ég við svipaðri tónlist. Munurinn lægi í því hve
+þægilegt var að komast þangað.
+
+Forstillingar eru líka gildra, því það er gaman að hlusta á þær. Það má eyða
+klukkutíma í að velja píanó fyrir lag sem er ekki til. Ef vandinn er í nótunum,
+veldu einfaldan hljóm og haltu áfram. Það sem virkar á einföldu píanói þolir yfirleitt
+fínna píanó líka.
+
+* Lögin
+
+Hér eru þrjú þeirra, með nótum sem ég teiknaði með músinni.
+
+** The Last Letter
+
+#+begin_export html
+<audio controls preload="metadata" src="the-last-letter.mp3"></audio>
+#+end_export
+
+** Lantern Festival
+
+#+begin_export html
+<audio controls preload="metadata" src="lantern-festival.mp3"></audio>
+#+end_export
+
+** Quiet Waltz for Two
+
+#+begin_export html
+<audio controls preload="metadata" src="quiet-waltz-for-two.mp3"></audio>
+#+end_export
+
+* Það sem er ekki í kassanum
+
+Eitt stakk í stúf miðað við önnur svona forrit sem ég hef notað: Reaper kemur ekki
+með hillu fulla af hljóðfærum til að spila á.
+
+Alveg tómt er það þó ekki. Meðal [[https://www.reaper.fm/about.php][meðfylgjandi viðbóta]] eru ReaSynth, einfaldur
+hljóðgervill, ReaSynDr, einfaldur trommugervill, og ReaSamplOmatic5000, sem spilar
+hljóðsýni. Það er líka nóg af effektum, til dæmis ReaEQ, ReaComp og ReaVerb. Það sem
+vantar er safn af tilbúnum píanóum, strengjum og trommusettum sem maður dregur inn
+og byrjar að spila.
+
+Það má telja það ókost, og eigi maður engar viðbætur sjálfur er gott að vita þetta
+áður en maður byrjar. Mér finnst það að vissu leyti gott, því það ýtir mér í að búa
+til mín eigin hljóðfæri til að nota með forritinu.
+
+Það má fara misdjúpt. Einfaldast er að hlaða einu hljóðsýni inn í ReaSamplOmatic5000
+og spila það upp og niður hljómborðið. Bank í borð eða tónn sunginn í fartölvuna
+dugar til að byrja. Næsta þrep er að stafla einföldum hljóðgjöfum og effektum þar til
+úr verður eitthvað með eigin karakter.
+
+Dýpst er að skrifa hljóðfærið. Reaper keyrir JSFX-viðbætur, textaskrár sem hægt er
+að breyta, og þær geta verið effektar eða hljóðfæri. Fyrir þann sem forritar er þetta
+mjög freistandi setning. Á milli „hvernig ætli þetta hljómi?“ og þess að prófa er ein
+textaskrá.
+
+Ég hef verið á þessum slóðum áður. Í október skrifaði ég um
+[[file:../2026-10-13-teaching-a-piano-to-ring/index.org][að kenna píanói að óma án hljóðsýna]], svo hugmyndin um að smíða hljóm í stað þess að
+sækja hann höfðar þegar til mín. Reaper-hljóðfæri hef ég ekki búið til enn. Það er á
+listanum yfir ástæður til að halda áfram.
+
+Hættan er, eins og með þemun, að smíðin komi í stað tónlistarinnar. Regla sem mér
+líst á: smíða hljóðfæri aðeins þegar lag kallar á hljóm sem ég á ekki.
+
+* Rekkinn sem ég sakna
+
+Þetta er helsta aðfinnslan. Reaper er ekki með rekkavinnulagið sem Ableton Live og
+Bitwig hafa.
+
+Í þeim tveimur liggja tæki rásarinnar í sýnilegri keðju sem maður les frá vinstri til
+hægri: hljóðfærið og svo það sem gerist við hljóðið, eitt af öðru. Hægt er að hópa
+tæki, leggja keðjur hlið við hlið og tengja margar stillingar við fáeina takka. Maður
+þarf ekki að opna merkjaleiðina. Hún er bara þarna, og maður vinnur með hana án þess
+að missa sjónar á laginu.
+
+Reaper geymir viðbætur rásarinnar í FX-keðju: lista, yfirleitt í sérglugga, með
+stillingum valinnar viðbótar við hliðina. Það nauðsynlega gerir hún. Röðin skiptir
+máli, maður sér hana og getur breytt henni. Reaper 7 bætti líka við FX-gámum sem
+leyfa manni að hópa viðbætur og búa til samsíða leiðir. Margt af því sem rekki getur
+er því hægt.
+
+En þótt eitthvað sé hægt er það ekki endilega þægilegt. Rekki er ekki síður
+hugsunarháttur en eiginleiki. Þegar öll tæki sjást á skjánum fiktar maður í þeim í
+leiðinni og tekur eftir því sem gleymdist að slökkva á. Séu þau í glugga sem þarf að
+opna fer maður í heimsókn til þeirra. Ég sakna hins fyrra.
+
+Hér þrýtur líka samlíkinguna við textaritilinn. Skipun á öðrum lykli er spurning um
+vana. Önnur sýn á merkjakeðjuna breytir því hvað mann langar að prófa.
+
+* Sjúklega margar valmyndir
+
+Hægrismellsvalmyndirnar í Reaper eru svoooo langar. Smelltu á eitthvað og þú getur
+fengið háa súlu af aðgerðum með fleiri valmyndum inni í. Það getur stundum verið
+yfirþyrmandi.
+
+Ég skil hvernig forrit endar svona. Geti það afskaplega margt og eigi allt að vera
+aðgengilegt frá hlutnum sem það á við, þá vex valmyndin. Hver lína er líklega í
+uppáhaldi hjá einhverjum. Reikninginn fær nýliðinn, sem þarf að lesa framhjá fjörutíu
+atriðum til að finna eitt.
+
+Tvennt gerir þetta viðráðanlegra. Annað er aðgerðalistinn aftur: leitaðu eftir nafni
+í stað þess að lesa niður valmynd. Hitt er að Reaper leyfir þér að breyta valmyndum
+og tækjastikum, svo þú getur hent því sem þú notar aldrei og fært ofar það sem þú
+gerir oft. Sama ráð og með þemun: bíddu þar til þú hefur notað forritið um hríð,
+annars eyðirðu einhverju sem reynist þurfa.
+
+Það hjálpar líka að sætta sig við að þurfa ekki að vita hvað hver lína gerir. Ég kann
+ekki heldur allar skipanir í textaritlinum mínum. Ég kann þær sem vinnan krefst og
+bæti við einni þegar eitthvað fer að verða þreytandi.
+
+* Sérsníðanlegt, og hvað það kostar
+
+„Mjög sérsníðanlegt“ var helmingur ástæðunnar fyrir því að ég prófaði, og á blaði
+stenst það. Auk þema og valmynda eru aðgerðir sem má tengja við lykla, og ReaScript,
+þar sem maður skrifar eigin föll í Lua, Python eða EEL.
+
+Ég kann vel við hugbúnað sem ég get beygt að mér. En sérsnið er lán sem tekið er af
+eigin tíma. Hverja breytingu þarf að muna, flytja á næstu vél og stundum laga.
+Forrit sem kemur með skoðanir, rekka og hljóðasafn hefur þegar tekið þessar
+ákvarðanir. Maður er kannski ekki sammála þeim öllum en getur byrjað strax.
+
+Spurningin er því ekki hvor leiðin sé betri heldur hvort mig langi að eyða einmitt
+þessu kvöldi í að móta verkfæri eða nota það. Í góðri viku fær maður að velja.
+
+* Ef þú ætlar líka að prófa
+
+Þetta myndi ég ráðleggja þeim sem kann þegar á annað svona forrit:
+
+1. Ákveddu agnarlítið verk áður en þú opnar forritið. Stutt lykkja með einu
+   hljóðfæri er nóg.
+2. Notaðu hljóðfæri sem þú þekkir, svo aðeins eitt sé nýtt.
+3. Ef þú finnur ekki eitthvað, leitaðu í aðgerðalistanum áður en þú ferð í
+   valmyndirnar.
+4. Skrifaðu niður þrennt sem þú leitar sífellt að og gefðu því flýtilykla.
+5. Láttu þemað eiga sig þar til þú hefur klárað eitthvað.
+6. Kláraðu eitthvað. Átta takta lag kennir þér hvar maður vistar, lykkjar og flytur
+   út. Skoðunarferð um stillingarnar gerir það ekki.
+
+Hafirðu aldrei notað svona forrit gagnast listinn að mestu líka, en búðu þig undir að
+læra tvennt í einu. Sýndu þér þolinmæði gagnvart því hvort þeirra tefur þig.
+
+* Hvar ég stend
+
+Eftir eina viku er Reaper kunnuglegt í því sem það gerir og ókunnuglegt í því hvar
+það geymir hlutina. Ég sakna rekkans. Mér finnst það enn hrjúft við fyrstu kynni og
+löngu valmyndirnar geta verið mikið. Á móti kemur að verðið er auðvelt að sætta sig
+við, svigrúmið til breytinga er mikið og rýra hljóðfærahillan gefur mér ástæðu til að
+smíða mín eigin.
+
+Ég fékk líka út úr þessu nokkur lög, teiknuð eina nótu í einu. Eftir fyrstu vikuna
+skiptir það mig mestu. Forritið má líta út eins og það vill, svo lengi sem ég held
+áfram að opna það og eitthvað kemur út að lokum.
+
+Ég ætla ekki að velja sigurvegara. Mér líkar við Ableton Live, Bitwig og FL Studio,
+og síðasta vika breytti engu um það. Það sem breyttist er að Reaper er nú forrit sem
+ég hef búið eitthvað til í, ekki bara eitt sem ég hef heyrt talað um.

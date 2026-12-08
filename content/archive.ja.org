@@ -6,6 +6,12 @@
 #+begin_export html
 <header class="list-head"><h1 class="title">アーカイブ</h1><p class="lede">すべての記事を新しい順に。</p></header>
 <section><h2 id="2026">2026</h2><ul class="archive-list">
+<li><a href="/ja/posts/2026-12-01-forgot-password-switched-to-proxmox/"><span class="t">Windowsのパスワードを忘れたら、Proxmoxにたどり着いた</span><time>2026年12月1日 &middot; 読了目安 17分</time></a></li>
+<li><a href="/ja/posts/2026-11-24-everything-i-watch-read-and-play/"><span class="t">観た映画も、読んだ本も、遊んだゲームも、全部Orgで管理している話</span><time>2026年11月24日 &middot; 読了目安 17分</time></a></li>
+<li><a href="/ja/posts/2026-11-17-sudoku-variants-part-two/"><span class="t">数独は一つのゲームではない、パート2</span><time>2026年11月17日 &middot; 読了目安 23分</time></a></li>
+<li><a href="/ja/posts/2026-11-10-how-this-blog-is-built/"><span class="t">このブログの作り方</span><time>2026年11月10日 &middot; 読了目安 10分</time></a></li>
+<li><a href="/ja/posts/2026-11-03-why-org-is-where-all-my-notes-live/"><span class="t">ノートがすべてOrgにある理由</span><time>2026年11月3日 &middot; 読了目安 14分</time></a></li>
+<li><a href="/ja/posts/2026-10-27-sudoku-variants/"><span class="t">数独はひとつのゲームではない</span><time>2026年10月27日 &middot; 読了目安 8分</time></a></li>
 <li><a href="/ja/posts/2026-10-20-flashcards-and-quizzes/"><span class="t">フラッシュカードとクイズ、そして両者から選ぶのをやめた理由</span><time>2026年10月20日 &middot; 読了目安 14分</time></a></li>
 <li><a href="/ja/posts/2026-10-13-teaching-a-piano-to-ring/"><span class="t">サンプルを使わずにピアノを鳴らす</span><time>2026年10月13日 &middot; 読了目安 17分</time></a></li>
 <li><a href="/ja/posts/2026-09-30-from-icelandic-notes-to-a-published-book/"><span class="t">アイスランド語のノートから出版された1冊の本へ: Icelandic Vocabulary 🇮🇸📚</span><time>2026年9月30日 &middot; 読了目安 9分</time></a></li>

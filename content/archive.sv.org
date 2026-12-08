@@ -6,6 +6,12 @@
 #+begin_export html
 <header class="list-head"><h1 class="title">Arkiv</h1><p class="lede">Alla inlägg, nyaste först.</p></header>
 <section><h2 id="2026">2026</h2><ul class="archive-list">
+<li><a href="/sv/posts/2026-12-01-forgot-password-switched-to-proxmox/"><span class="t">Jag glömde mitt Windows-lösenord och hamnade på Proxmox</span><time>1 december 2026 &middot; 17 min läsning</time></a></li>
+<li><a href="/sv/posts/2026-11-24-everything-i-watch-read-and-play/"><span class="t">Allt jag tittar på, läser och spelar, i Org</span><time>24 november 2026 &middot; 17 min läsning</time></a></li>
+<li><a href="/sv/posts/2026-11-17-sudoku-variants-part-two/"><span class="t">Sudoku är inte ett enda spel, del två</span><time>17 november 2026 &middot; 24 min läsning</time></a></li>
+<li><a href="/sv/posts/2026-11-10-how-this-blog-is-built/"><span class="t">Så byggs den här bloggen</span><time>10 november 2026 &middot; 10 min läsning</time></a></li>
+<li><a href="/sv/posts/2026-11-03-why-org-is-where-all-my-notes-live/"><span class="t">Därför bor alla mina anteckningar i Org</span><time>3 november 2026 &middot; 16 min läsning</time></a></li>
+<li><a href="/sv/posts/2026-10-27-sudoku-variants/"><span class="t">Sudoku är inte ett enda spel</span><time>27 oktober 2026 &middot; 8 min läsning</time></a></li>
 <li><a href="/sv/posts/2026-10-20-flashcards-and-quizzes/"><span class="t">Flashcards, quiz och varför jag slutade välja mellan dem</span><time>20 oktober 2026 &middot; 16 min läsning</time></a></li>
 <li><a href="/sv/posts/2026-10-13-teaching-a-piano-to-ring/"><span class="t">Att lära ett piano att klinga utan samplingar</span><time>13 oktober 2026 &middot; 18 min läsning</time></a></li>
 <li><a href="/sv/posts/2026-09-30-from-icelandic-notes-to-a-published-book/"><span class="t">Från isländska anteckningar till en utgiven bok: Icelandic Vocabulary 🇮🇸📚</span><time>30 september 2026 &middot; 10 min läsning</time></a></li>

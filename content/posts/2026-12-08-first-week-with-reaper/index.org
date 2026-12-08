@@ -1,0 +1,312 @@
+#+TITLE: Trying Reaper for the first time
+#+SUBTITLE: A few songs, a mouse, an M1 MacBook Air and some very long menus
+#+DATE: <2026-12-08 09:00>
+#+TIMEZONE: America/Port_of_Spain
+#+LANGUAGE: en-GB
+#+OPTIONS: toc:nil num:nil ^:{}
+#+FILETAGS: :music:audio:reaper:daw:
+#+HERO: banner.svg
+#+HERO_ALT: A banner reading Trying Reaper for the first time, above rows of MIDI notes
+#+DESCRIPTION: First impressions of Reaper from someone who likes Ableton Live, Bitwig and FL Studio: what felt familiar, what I miss, and what a bare toolbox invites you to do.
+
+Last week I tried Reaper for the first time and made a few songs in it with
+Addictive Keys. I drew every note with the mouse, on an M1 MacBook Air running
+macOS.
+
+I had been hearing two things about Reaper: that it is very customisable, and
+that it is cheap. Both are good reasons to be curious. Neither tells you what it
+is like to sit down in front of it, which is what this post is about.
+
+I should say where I'm coming from. A DAW, or digital audio workstation, is the
+program where you record, arrange and mix music, and I am not new to them. I
+really like Bitwig, Ableton Live, Reaper and FL Studio. Yes, Reaper is already
+on that list. I also have two complaints about it, and I'm not going to pretend
+they went away.
+
+This is not a review in the sense of a score out of ten. A week is not long
+enough for that. It is a set of first impressions, written while I can still
+remember what it was like not to know where anything was.
+
+* The price
+
+Reaper's price is unusual enough to be worth spelling out. You can evaluate the
+whole program for 60 days. After that a licence is 60 US dollars for personal
+use and for small earners, or 225 for commercial use, before tax. There is only
+one edition, so the cheaper licence is not a cut-down program. The [[https://www.reaper.fm/purchase.php][purchase
+page]] has the exact conditions.
+
+That changes how it feels to try it. With a DAW that comes in several editions,
+part of your first week goes on working out which things you can't do. Here
+there is nothing to work out. If a feature exists, you have it, and you have long
+enough to find out whether you will ever use it.
+
+Sixty days is also a realistic length of time. A weekend is enough to decide
+that something looks strange. It is not enough to finish a few pieces of music,
+get annoyed, find the setting that fixes the annoyance and see whether you still
+want to open the program on a Tuesday.
+
+* First glance
+
+I may as well get this out of the way: I don't like how hideous Reaper looks at
+first glance.
+
+I know looks are not the point of an audio program. Nobody listening to a song
+can hear what colour the mixer was. But you spend hours looking at a DAW, and
+the first screen does a lot of work. It tells you where to look, what matters and
+what can wait. When everything has about the same visual weight, you have to do
+that sorting yourself, at exactly the moment when you know the least.
+
+The words /at first glance/ are doing something in that sentence, though. Reaper
+supports themes, which can overhaul the whole interface, and older default
+themes come with it. So the look I met is a starting point, not a sentence I have
+to serve. I'm keeping the complaint, because first impressions are what this
+post is for.
+
+There is a temptation here that I recognise from other software. You install
+something customisable, dislike how it looks, and spend the evening making it
+pretty without ever using it. I think the better order is to make some music
+first. Then you know which parts of the screen you actually look at, and you can
+change those.
+
+* Like changing text editors
+
+The best comparison I have for the week is that it was almost like changing text
+editors.
+
+If you have moved from one editor to another, you know the feeling. You can
+still write. You know what you want to do: search, jump to a line, select a
+block. The thing exists. It is just somewhere else, under another name or another
+key, and your hands keep going to the old place.
+
+Reaper was like that. A lot of the things were the same, only in different
+spots. I came in already knowing what a track is, what a plugin is and why I
+would want to loop a section. None of that had to be learnt again. What I had to
+learn was the map.
+
+That is a kinder kind of learning than starting from nothing, but it has its own
+frustration. A beginner doesn't know the thing should take two seconds. You do,
+and so the half minute spent hunting for it feels much longer than it is.
+
+It helps to separate the two sorts of question. 'How does compression work?' is
+about sound, and the answer travels with you between programs. 'Where is the
+button?' is about this program, and the answer is only a lookup. Most of my
+questions in a first week were the second sort, which is good news.
+
+For lookups, Reaper has an action list, which you open with =?=. It is a
+searchable list of what the program can do, with the shortcut for each action.
+If you use Emacs, think of =M-x=. When you know the name of what you want but not
+where it lives, search for it instead of digging.
+
+* Drawing songs with a mouse
+
+I did not play anything in. I drew the notes by mouse.
+
+In case you haven't done this: a DAW shows you a piano roll, a grid with pitch
+running up the side and time running along the bottom. Each note is a bar on the
+grid. Where it sits says which note and when, and how long it is says how long
+it is held. The data is MIDI, which records instructions rather than sound. The
+sound comes from whatever instrument receives those instructions.
+
+In Reaper, the short route is to make a track, put an instrument on it, create an
+empty MIDI item and open it in the MIDI editor. From there you click and drag
+notes in.
+
+Drawing with a mouse is slow compared with playing, if you can play. It also has
+things going for it. You can write parts your hands couldn't manage, you can see
+a chord's shape as you build it, and nothing happens by accident. For a first
+week in a new program it has one more advantage: there is nothing to plug in or
+configure. The laptop is the whole studio.
+
+The thing to watch with drawn notes is that they come out very even. Every note
+starts exactly on the grid, and unless you change it, they tend to be struck
+with the same force. A person at a keyboard does neither of those things.
+
+MIDI calls the force of a note its /velocity/. On a sampled or modelled piano it
+changes the tone as well as the volume, so varying it is the cheapest way to
+make a drawn part sound less mechanical. A few habits are worth trying:
+
+- Make the notes on the main beats a little stronger than the ones between them.
+- In a chord, let the top note, which often carries the tune, stand slightly
+  above the rest.
+- Nudge some notes a hair off the grid, and leave the ones that anchor the bar
+  where they are.
+- Let some notes overlap the next one and cut others short, instead of giving
+  them all the same length.
+
+None of this turns a mouse into a pianist. It does stop a part from sounding like
+a spreadsheet being read aloud.
+
+* Addictive Keys
+
+For the sound I used Addictive Keys, a keyboard instrument plugin from XLN Audio.
+It comes with presets arranged in what XLN calls ExploreMaps, and it also lets
+you shape the sound yourself, including mixing different microphone setups.
+
+A plugin like this suits a first week in a new DAW, because it takes one big
+variable out of the experiment. The instrument is not the thing I'm learning. I
+can load it, get a piano or another keyboard sound, and give my attention to the
+program around it.
+
+It also shows how much of a DAW's job is to be a host. The notes live in Reaper.
+The sound is made by the plugin. If I moved the same notes to another program
+with the same plugin and preset, I would expect much the same music, and the
+differences would be in how pleasant it was to get there.
+
+Presets have a trap of their own, which is that auditioning them is fun. You can
+spend an hour choosing the piano for a tune you haven't written. When the notes
+are the problem, pick a plain sound and keep going. A part that works on a plain
+piano will usually survive a fancier one.
+
+* The songs
+
+Here are three of them, with the notes drawn by mouse.
+
+** The Last Letter
+
+#+begin_export html
+<audio controls preload="metadata" src="the-last-letter.mp3"></audio>
+#+end_export
+
+** Lantern Festival
+
+#+begin_export html
+<audio controls preload="metadata" src="lantern-festival.mp3"></audio>
+#+end_export
+
+** Quiet Waltz for Two
+
+#+begin_export html
+<audio controls preload="metadata" src="quiet-waltz-for-two.mp3"></audio>
+#+end_export
+
+* What isn't in the box
+
+One thing stood out compared with other DAWs I've used: Reaper doesn't come with
+a shelf of instruments to play.
+
+To be precise, it is not completely empty. Its [[https://www.reaper.fm/about.php][bundled plugins]] include
+ReaSynth, a basic synthesiser, ReaSynDr, a basic drum synthesiser, and
+ReaSamplOmatic5000, a sample player. There are also plenty of effects, such as
+ReaEQ, ReaComp and ReaVerb. What you don't get is a library of ready-made
+pianos, strings and drum kits that you can drag in and start playing.
+
+You could count that against it, and if you have no plugins of your own, you
+should know about it before you start. I think it is good in a sense, because it
+pushes me to try making my own instruments to use with the DAW.
+
+There are a few depths to that. The shallowest is to take one recorded sound,
+load it into ReaSamplOmatic5000 and play it across the keys. A knock on a table
+or a note sung into the laptop is enough to start with. The next is to stack
+simple sources and effects until they make something with a character of its
+own.
+
+The deepest is to write the instrument. Reaper runs JSFX plugins, which are
+text files you can edit, and they can be effects or instruments. For someone who
+programs, that is a very tempting sentence. The distance between 'I wonder what
+this would sound like' and trying it is a text file.
+
+I have been near this before. In October I wrote about
+[[file:../2026-10-13-teaching-a-piano-to-ring/index.org][teaching a piano to ring without samples]], so the idea of building a sound
+instead of loading one already appeals to me. I haven't made a Reaper instrument
+yet. It is on the list of reasons to keep going.
+
+The risk, as with themes, is that building the tools replaces making the music.
+A rule I like is to build an instrument only when a song asks for a sound I
+don't have.
+
+* The rack I miss
+
+This is my main complaint. Reaper doesn't have the rack workflow that Ableton
+Live and Bitwig have.
+
+In those two, the devices on a track sit in a visible chain that you read from
+left to right: the instrument, then what happens to its sound, one thing after
+another. You can group devices, put chains side by side and map several controls
+to a few knobs. The signal path is not something you open. It is just there, and
+you work on it while still looking at your song.
+
+Reaper keeps a track's plugins in an FX chain: a list, usually in its own
+window, with the selected plugin's controls beside it. It does the essential job.
+Order matters, you can see the order and you can change it. Reaper 7 also added
+FX containers, which let you group plugins and build parallel paths, so much of
+what a rack can do is possible.
+
+Possible is not the same as comfortable. A rack is a way of thinking as much as
+a feature. When every device is on screen, you tweak things in passing and you
+notice the one you forgot was on. When they are in a window you have to open,
+you visit them. I miss the first way.
+
+This is where the text editor comparison runs out. Moving a command to a
+different key is a matter of habit. Changing how you see the signal chain
+changes what you are inclined to try.
+
+* Soooo many menus
+
+Reaper's context menus are soooo long. Right-click on something and you can get
+a tall column of functions, with further menus inside it. It can sometimes feel
+overwhelming.
+
+I understand how a program ends up like this. If it can do a great many things,
+and you want each one to be reachable from the object it applies to, the menu
+grows. Every entry is probably somebody's favourite. The cost lands on the
+newcomer, who has to read past forty things to find one.
+
+Two things make it more manageable. The first is the action list again: search
+by name instead of reading down a menu. The second is that Reaper lets you edit
+its menus and toolbars, so you can cut what you never use and move what you
+often do. It is the same advice as for themes. Wait until you have used it for a
+while, or you will delete something you turn out to need.
+
+It also helps to accept that you don't have to know what every entry does. I
+don't know every command in my text editor either. I know the ones my work asks
+for, and I pick up another when something starts to feel tedious.
+
+* Customisable, and what that costs
+
+'Very customisable' was half of why I tried it, and the description holds up on
+paper. Beyond themes and menus, there are actions you can bind to keys, and
+ReaScript, which lets you write your own functions in Lua, Python or EEL.
+
+I like software that I can bend. But customisation is a loan against your own
+time. Each change you make is something you have to remember, carry to another
+machine and sometimes repair. A program that arrives opinionated, with a rack
+and a library of sounds, has made those decisions for you. You may disagree with
+some of them, but you can start at once.
+
+So I don't think the question is which approach is better. It is whether you
+want to spend this particular evening shaping a tool or using one. On a good
+week you get to choose.
+
+* If you are trying it too
+
+Here is what I would suggest to someone who already knows another DAW.
+
+1. Decide on a tiny piece before you open the program. A short loop with one
+   instrument is plenty.
+2. Use an instrument you already know, so only one thing is new.
+3. When you can't find something, search the action list before the menus.
+4. Write down the three things you keep looking for, and give them shortcuts.
+5. Leave the theme alone until you have finished something.
+6. Finish something. An eight-bar tune teaches you where saving, looping and
+   rendering are, and a tour of the preferences does not.
+
+If you have never used a DAW at all, the same list mostly works, but expect two
+kinds of learning at once. Be patient with yourself about which one is slowing
+you down.
+
+* Where I've landed
+
+After one week, Reaper feels familiar in what it does and unfamiliar in where it
+puts things. I miss the rack. I still think it looks rough on first meeting, and
+the long menus can be a lot. On the other side, the price is easy to accept, the
+room to change things is large, and the sparse instrument shelf gives me a reason
+to make my own.
+
+I also got a few songs out of it, drawn one note at a time. For a first week, that
+is the part I care about most. A DAW can look however it likes if I keep opening
+it and something comes out at the end.
+
+I'm not choosing a winner between it and the others. I like Ableton Live, Bitwig
+and FL Studio, and nothing about last week changed that. What changed is that
+Reaper is now a program I have made something in, and not only one I have heard
+things about.

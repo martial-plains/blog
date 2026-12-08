@@ -6,7 +6,13 @@
 #+begin_export html
 <header class="list-head"><h1 class="title">Archive</h1><p class="lede">Every post, newest first.</p></header>
 <section><h2 id="2026">2026</h2><ul class="archive-list">
-<li><a href="/posts/sudoku-variants/sudoku-variants.html"><span class="t">Sudoku Isn't One Game: Discovering Variants and Teaching Code to Play Them</span><time>26 October 2026 &middot; 6 min read</time></a></li>
+<li><a href="/posts/2026-12-08-first-week-with-reaper/"><span class="t">Trying Reaper for the first time</span><time>8 December 2026 &middot; 12 min read</time></a></li>
+<li><a href="/posts/2026-12-01-forgot-password-switched-to-proxmox/"><span class="t">I forgot my Windows password and ended up on Proxmox</span><time>1 December 2026 &middot; 16 min read</time></a></li>
+<li><a href="/posts/2026-11-24-everything-i-watch-read-and-play/"><span class="t">Everything I watch, read and play, in Org</span><time>24 November 2026 &middot; 14 min read</time></a></li>
+<li><a href="/posts/2026-11-17-sudoku-variants-part-two/"><span class="t">Sudoku Isn't One Game, Part Two</span><time>17 November 2026 &middot; 20 min read</time></a></li>
+<li><a href="/posts/2026-11-10-how-this-blog-is-built/"><span class="t">How this blog is built</span><time>10 November 2026 &middot; 9 min read</time></a></li>
+<li><a href="/posts/2026-11-03-why-org-is-where-all-my-notes-live/"><span class="t">Why Org is where all my notes live</span><time>3 November 2026 &middot; 13 min read</time></a></li>
+<li><a href="/posts/2026-10-27-sudoku-variants/"><span class="t">Sudoku Isn't One Game</span><time>27 October 2026 &middot; 6 min read</time></a></li>
 <li><a href="/posts/2026-10-20-flashcards-and-quizzes/"><span class="t">Flashcards, quizzes, and why I stopped choosing between them</span><time>20 October 2026 &middot; 12 min read</time></a></li>
 <li><a href="/posts/2026-10-13-teaching-a-piano-to-ring/"><span class="t">Teaching a piano to ring without samples</span><time>13 October 2026 &middot; 15 min read</time></a></li>
 <li><a href="/posts/2026-09-30-from-icelandic-notes-to-a-published-book/"><span class="t">From Icelandic Notes to a Published Book: Icelandic Vocabulary 🇮🇸📚</span><time>30 September 2026 &middot; 8 min read</time></a></li>

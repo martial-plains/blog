@@ -6,6 +6,12 @@
 #+begin_export html
 <header class="list-head"><h1 class="title">Archiv</h1><p class="lede">Alle Beiträge, neueste zuerst.</p></header>
 <section><h2 id="2026">2026</h2><ul class="archive-list">
+<li><a href="/de/posts/2026-12-01-forgot-password-switched-to-proxmox/"><span class="t">Ich habe mein Windows-Passwort vergessen und bin bei Proxmox gelandet</span><time>1. Dezember 2026 &middot; 15 Min. Lesezeit</time></a></li>
+<li><a href="/de/posts/2026-11-24-everything-i-watch-read-and-play/"><span class="t">Alles, was ich schaue, lese und spiele, in Org</span><time>24. November 2026 &middot; 15 Min. Lesezeit</time></a></li>
+<li><a href="/de/posts/2026-11-17-sudoku-variants-part-two/"><span class="t">Sudoku ist nicht gleich Sudoku, Teil zwei</span><time>17. November 2026 &middot; 22 Min. Lesezeit</time></a></li>
+<li><a href="/de/posts/2026-11-10-how-this-blog-is-built/"><span class="t">Wie dieser Blog gebaut wird</span><time>10. November 2026 &middot; 9 Min. Lesezeit</time></a></li>
+<li><a href="/de/posts/2026-11-03-why-org-is-where-all-my-notes-live/"><span class="t">Warum all meine Notizen in Org liegen</span><time>3. November 2026 &middot; 14 Min. Lesezeit</time></a></li>
+<li><a href="/de/posts/2026-10-27-sudoku-variants/"><span class="t">Sudoku ist nicht gleich Sudoku</span><time>27. Oktober 2026 &middot; 7 Min. Lesezeit</time></a></li>
 <li><a href="/de/posts/2026-10-20-flashcards-and-quizzes/"><span class="t">Karteikarten, Quizze und warum ich aufgehört habe, mich zwischen ihnen zu entscheiden</span><time>20. Oktober 2026 &middot; 13 Min. Lesezeit</time></a></li>
 <li><a href="/de/posts/2026-10-13-teaching-a-piano-to-ring/"><span class="t">Einem Klavier das Klingen beibringen, ganz ohne Samples</span><time>13. Oktober 2026 &middot; 15 Min. Lesezeit</time></a></li>
 <li><a href="/de/posts/2026-09-30-from-icelandic-notes-to-a-published-book/"><span class="t">Von isländischen Notizen zum veröffentlichten Buch: Icelandic Vocabulary 🇮🇸📚</span><time>30. September 2026 &middot; 9 Min. Lesezeit</time></a></li>

@@ -6,6 +6,12 @@
 #+begin_export html
 <header class="list-head"><h1 class="title">Safn</h1><p class="lede">Allar færslur, nýjustu fyrst.</p></header>
 <section><h2 id="2026">2026</h2><ul class="archive-list">
+<li><a href="/is/posts/2026-12-01-forgot-password-switched-to-proxmox/"><span class="t">Ég gleymdi Windows-lykilorðinu og endaði á Proxmox</span><time>1. desember 2026 &middot; 19 mín. lestur</time></a></li>
+<li><a href="/is/posts/2026-11-24-everything-i-watch-read-and-play/"><span class="t">Allt sem ég horfi á, les og spila, í Org</span><time>24. nóvember 2026 &middot; 19 mín. lestur</time></a></li>
+<li><a href="/is/posts/2026-11-17-sudoku-variants-part-two/"><span class="t">Sudoku er ekki einn leikur, annar hluti</span><time>17. nóvember 2026 &middot; 27 mín. lestur</time></a></li>
+<li><a href="/is/posts/2026-11-10-how-this-blog-is-built/"><span class="t">Hvernig þetta blogg er smíðað</span><time>10. nóvember 2026 &middot; 11 mín. lestur</time></a></li>
+<li><a href="/is/posts/2026-11-03-why-org-is-where-all-my-notes-live/"><span class="t">Hvers vegna allar glósurnar mínar búa í Org</span><time>3. nóvember 2026 &middot; 18 mín. lestur</time></a></li>
+<li><a href="/is/posts/2026-10-27-sudoku-variants/"><span class="t">Sudoku er ekki einn leikur</span><time>27. október 2026 &middot; 9 mín. lestur</time></a></li>
 <li><a href="/is/posts/2026-10-20-flashcards-and-quizzes/"><span class="t">Minnisspjöld, spurningaleikir og hvers vegna ég hætti að velja á milli</span><time>20. október 2026 &middot; 17 mín. lestur</time></a></li>
 <li><a href="/is/posts/2026-10-13-teaching-a-piano-to-ring/"><span class="t">Að kenna píanói að óma án upptaka</span><time>13. október 2026 &middot; 20 mín. lestur</time></a></li>
 <li><a href="/is/posts/2026-09-30-from-icelandic-notes-to-a-published-book/"><span class="t">Frá íslenskum glósum til útgefinnar bókar: Icelandic Vocabulary 🇮🇸📚</span><time>30. september 2026 &middot; 12 mín. lestur</time></a></li>
