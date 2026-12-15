@@ -1,0 +1,7 @@
+#+TITLE: Síða fannst ekki
+#+DESCRIPTION: Þessi síða er ekki til.
+#+LANGUAGE: is
+
+Því miður er ekkert á þessu veffangi. Síðan gæti hafa verið flutt, eða innsláttarvilla gæti leynst í tenglinum.
+
+Prófaðu leitarreitinn hér fyrir neðan, eða notaðu hnappana við hliðina á honum til að fara á forsíðuna eða skoða allar færslur.

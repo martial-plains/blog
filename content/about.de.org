@@ -1,0 +1,4 @@
+#+TITLE: Über mich
+#+LANGUAGE: de
+
+Ich bin Allister. Mir liegt viel daran, freie und quelloffene Software zu entwickeln, die den Alltag aller Menschen bereichert. Programmieren war schon immer meine große Liebe, und es macht mir große Freude, anderen bei Programmierproblemen zu helfen.

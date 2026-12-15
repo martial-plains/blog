@@ -1,0 +1,4 @@
+#+TITLE: Om mig
+#+LANGUAGE: sv
+
+Jag heter Allister. Jag brinner för att skapa fri och öppen programvara som berikar vardagen för alla. Programmering har alltid varit min stora kärlek, och jag har riktigt roligt när jag får hjälpa andra att lösa kodproblem.

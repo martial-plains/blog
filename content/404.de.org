@@ -1,0 +1,7 @@
+#+TITLE: Seite nicht gefunden
+#+DESCRIPTION: Diese Seite gibt es nicht.
+#+LANGUAGE: de
+
+Entschuldigung, unter dieser Adresse gibt es nichts. Vielleicht ist die Seite umgezogen, oder im Link steckt ein Tippfehler.
+
+Probier das Suchfeld unten aus, oder nutze die Schaltflächen daneben, um zur Startseite zu gehen oder alle Beiträge durchzusehen.

@@ -1,0 +1,10 @@
+#+TITLE: Heim
+#+LANGUAGE: is
+
+Hæ, ég heiti Allister Isaiah Harvey. Ég vinn við að skrifa kóða og sem tónlist mér til skemmtunar, og einhvers staðar á leiðinni fóru þessi tvö áhugamál að flæða hvort yfir í annað.
+
+Á þessu bloggi skrifa ég um hvort tveggja. Hér finnurðu minnispunkta um það sem ég er að smíða eða reyna að átta mig á, nokkrar hugleiðingar um hvernig ég bý til tónlist og endrum og sinnum nýtt lag þegar ég klára eitt.
+
+Ef þú hefur áhuga á forritun, tónlist eða hvoru tveggja máttu gjarnan líta við aftur. Takk fyrir að kíkja inn.
+
+Skoðaðu [[file:posts/index.org][allar færslur]].

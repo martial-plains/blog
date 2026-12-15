@@ -1,0 +1,4 @@
+#+TITLE: Um mig
+#+LANGUAGE: is
+
+Ég heiti Allister. Ég brenn fyrir því að búa til frjálsan og opinn hugbúnað sem auðgar daglegt líf allra. Forritun hefur alltaf verið mín sanna ást og ég hef mikla ánægju af því að hjálpa öðrum að leysa forritunarverkefni.

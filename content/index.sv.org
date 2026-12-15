@@ -1,0 +1,10 @@
+#+TITLE: Hem
+#+LANGUAGE: sv
+
+Hej, jag heter Allister Isaiah Harvey. Jag skriver kod för att försörja mig och gör musik för skojs skull, och någonstans på vägen började de två flyta in i varandra.
+
+Den här bloggen handlar om båda. Här hittar du anteckningar om saker jag bygger eller försöker lista ut, några tankar om hur jag gör musik och då och då en ny låt när jag har blivit klar med en.
+
+Om du gillar programmering, musik eller båda är du välkommen att stanna en stund. Tack för att du tittade förbi.
+
+Bläddra bland [[file:posts/index.org][alla inlägg]].

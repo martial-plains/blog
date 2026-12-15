@@ -1,0 +1,10 @@
+#+TITLE: Start
+#+LANGUAGE: de
+
+Hallo, ich bin Allister Isaiah Harvey. Beruflich schreibe ich Code, zum Spaß mache ich Musik, und irgendwann haben die beiden angefangen, ineinander überzugehen.
+
+In diesem Blog schreibe ich über beides. Du findest hier Notizen zu Dingen, die ich gerade baue oder herausfinde, ein paar Gedanken dazu, wie ich Musik mache, und ab und zu einen neuen Track, wenn ich einen fertig habe.
+
+Wenn dich Programmieren, Musik oder beides interessiert, bleib gern ein bisschen. Danke fürs Vorbeischauen.
+
+Stöbere in [[file:posts/index.org][allen Beiträgen]].
