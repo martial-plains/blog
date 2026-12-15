@@ -1,0 +1,572 @@
+#+TITLE: Svenska, isländska och tyska sida vid sida
+#+SUBTITLE: Tre germanska språk och vad vart och ett gör annorlunda
+#+DATE: <2026-12-15 09:00>
+#+TIMEZONE: America/Port_of_Spain
+#+LANGUAGE: sv
+#+OPTIONS: toc:nil num:nil
+#+FILETAGS: :language-learning:swedish:icelandic:german:
+#+HERO: banner.sv.svg
+#+HERO_ALT: En mörk banderoll med texten ”Svenska, isländska och tyska” ovanför orden hus, hús och Haus i bärnstensgult
+#+DESCRIPTION: En lång jämförelse utifrån svenskan: vad du redan kan när du möter isländska och tyska, var språken går isär och vilka falska vänner som väntar.
+
+Som svensk har du redan en fot i både isländskan och tyskan. Språken är nära släkt, och
+mycket av det som känns främmande i dem har lämnat spår i svenskan: bestämd form som
+ändelse, ord som liknar varandra på ett nästan misstänkt sätt och ett par rester av
+kasus i pronomenen. För mig kom svenskan först, och isländskan kom efter eftersom jag
+ville se var svenskan kommer ifrån, som jag skrev i [[file:../2026-09-30-from-icelandic-notes-to-a-published-book/index.org][inlägget om min bok]]. Tyskan är det
+tredje hörnet i triangeln, och den förklarar förvånansvärt mycket om de två andra.
+
+Det här inlägget ställer de tre bredvid varandra. I tabellerna står svenskan alltid
+längst till vänster, så att du kan utgå från det du redan kan. Texten är lång med
+flit, men varje tabell är så liten att man kan läsa den med en blick, och jag säger med
+enkla ord vad den visar. Du behöver inte kunna något av de andra språken för att följa
+med.
+
+* Var de tre kommer ifrån
+
+Alla tre hör till den germanska grenen av den indoeuropeiska språkfamiljen, samma gren
+som engelska, nederländska och danska. Svenska och isländska är nordgermanska, alltså
+ättlingar till fornnordiskan, vikingarnas språk. Tyska är västgermanskt, kusin till de
+nordiska språken och närmare släkt med engelska och nederländska.
+
+Vad som hände med vart och ett därefter är hela historien. Isländskan stannade där den
+var. Island bosattes på 800- och 900-talen, mest från Norge, och låg sedan mycket länge
+långt från alla andra. Språket förändrades mindre än sina släktingars, och skriftspråket
+vårdas fortfarande med omsorg. Islänningar kan än i dag läsa medeltida sagor med lite
+hjälp. Det är därför isländskan har kvar så mycket av den fornnordiska grammatiken:
+kasusböjningen, de tre genusen och alla verbändelser.
+
+Svenskan gick åt andra hållet. Den höll kontakt med sina grannar och släppte under
+århundradena de flesta gamla ändelserna. Kasus på substantiv försvann, de tre genusen
+blev två och verben slutade ändras efter person. Svenskan lånade dessutom mycket från
+lågtyskan på den tid då tyska köpmän i Hansan var verksamma runt Östersjön. Därför
+känns så många vardagsord igen från tyskan: /betala/ är /bezahlen/, /handla/ är /handeln/.
+
+Tyskan är inget nordiskt språk, så dess kasus och genus kommer från den egna grenen. Den
+förlorade dem aldrig, och hamnade från en helt annan utgångspunkt i en grammatik som
+liknar isländskans. Det är därför de tre språken känns så lika på vissa sätt och så olika
+på andra. Och till skillnad från norska och danska kan en svensk inte bara läsa isländska
+på måfå. Man måste lära sig, men det mesta av det som man lär sig är bekant.
+
+* Ord du redan kan läsa
+
+Börja med ordförrådet, för det är den billigaste vinsten. Nästan allt i den här tabellen
+går att gissa vid första anblicken.
+
+#+CAPTION: Tio ord du förmodligen redan kan läsa
+| Svenska | Isländska | Tyska  |
+|---------+-----------+--------|
+| hus     | hús       | Haus   |
+| bok     | bók       | Buch   |
+| vatten  | vatn      | Wasser |
+| dag     | dagur     | Tag    |
+| natt    | nótt      | Nacht  |
+| hand    | hönd      | Hand   |
+| äpple   | epli      | Apfel  |
+| sol     | sól       | Sonne  |
+| fisk    | fiskur    | Fisch  |
+| god     | góður     | gut    |
+
+Släktord är ett bra andra steg, eftersom de hör till de äldsta orden i varje språk och
+förändras minst.
+
+#+CAPTION: Familjen
+| Svenska | Isländska | Tyska     |
+|---------+-----------+-----------|
+| mor     | móðir     | Mutter    |
+| far     | faðir     | Vater     |
+| bror    | bróðir    | Bruder    |
+| syster  | systir    | Schwester |
+| son     | sonur     | Sohn      |
+| dotter  | dóttir    | Tochter   |
+
+När du har sett några dussin sådana ord ser du att skillnaderna inte är slumpmässiga.
+Isländskan behåller ofta en ändelse som svenskan har tappat, som =-ur= i /dagur/ och
+/fiskur/. Och några konsonanter förskjuts på regelbundet sätt mellan tyskan och de
+nordiska språken. Det hänger ihop med den andra konsonantförskjutningen, som bara
+högtyskan genomgick.
+
+#+CAPTION: Några regelbundna ljudmotsvarigheter
+| Mönster              | Svenska      | Isländska    | Tyska         |
+|----------------------+--------------+--------------+---------------|
+| tyskt z, nordiskt t  | tio, två     | tíu, tveir   | zehn, zwei    |
+| tyskt ch, nordiskt k | kyrka, vecka | kirkja, vika | Kirche, Woche |
+| tyskt d, isländskt þ | tre          | þrír         | drei          |
+| tyskt pf, nordiskt p | pund         | pund         | Pfund         |
+| tyskt ss, nordiskt t | vatten       | vatn         | Wasser        |
+
+Raden för /tre/ är min favorit. Samma gamla ord dyker upp som /tre/, /þrír/ och /drei/,
+med tre olika begynnelseljud. Den isländska bokstaven =þ=, som kallas thorn, är ljudet i
+början av engelskans /thing/. Tyskan har inget sådant ljud, och svenskan skriver ett
+vanligt =t=.
+
+Efter en eller två dagar av att leta efter de här förskjutningarna är en stor del av
+ordförrådet halvt inlärt innan du har öppnat en lärobok.
+
+* Ljud och stavning
+
+Här är det viktigaste det som är nytt för svenska öron.
+
+Isländskan har den största uppsättningen specialbokstäver. Du känner igen =ö=, och =æ=
+uttalas som /ai/ i engelskans /might/ eller svenskans /ai/ i /kaj/, medan =á= låter som
+/au/ i tyskans /Haus/. Dessutom finns accenttecken på =é=, =í=, =ó=, =ú= och =ý= och två
+bokstäver som engelskan gav upp, =þ= (thorn) och =ð= (eth). Thorn är det tonlösa /th/ i
+/thing/ och eth det tonande /th/ i /this/. Isländskan har några vanor som överraskar:
+Dubbelt =ll= uttalas som /tl/, så /fjall/ (berg) låter nästan som /fjatl/. I de flesta
+dialekter uttalas =hv= som /kv/. Och i ett ord som /hattur/ (hatt) föregås
+dubbelkonsonanten av ett litet pust. Betoningen ligger alltid på första stavelsen, precis
+som i svenska ord.
+
+Tyskan har omljuden =ä=, =ö= och =ü= och bokstaven =ß=, som är ett dubbelt s. Du känner
+igen =ä= och =ö=, och tyska =ü= motsvarar svenskans =y=. Några bokstäver uttalas
+annorlunda än på svenska: =w= uttalas som svenskt /v/, =v= som /f/ och =z= som /ts/. De
+svåra ljuden är de två varianterna av =ch=. Efter en främre vokal, som i /ich/, är det ett
+mjukt ljud som ligger nära svenskans /tj/ i /tjock/. Efter en bakre vokal, som i /Buch/, är
+det ett råare ljud längre bak i halsen. Tyskan gör också en tonande konsonant i slutet av
+ett ord tonlös, så /Tag/ slutar nästan på ett /k/.
+
+Det finns en god nyhet för läsare. Stavningen är ganska regelbunden i alla tre. När man
+kan reglerna kan man läsa vilket ord som helst högt rätt, vilket man inte kan säga om
+engelskan.
+
+* Genus
+
+Du känner till /en/ och /ett/. Isländskan och tyskan har tre genus: maskulinum,
+femininum och neutrum. Svenskans /en/ är vad som blev kvar när maskulinum och femininum
+föll samman.
+
+#+CAPTION: Genus (m = maskulinum, f = femininum, n = neutrum)
+| Svenska    | Isländska  | Tyska      |
+|------------+------------+------------|
+| ett hus    | hús (n)    | das Haus   |
+| ett vatten | vatn (n)   | das Wasser |
+| en bok     | bók (f)    | das Buch   |
+| en sol     | sól (f)    | die Sonne  |
+| en hand    | hönd (f)   | die Hand   |
+| en dag     | dagur (m)  | der Tag    |
+| en fisk    | fiskur (m) | der Fisch  |
+| ett äpple  | epli (n)   | der Apfel  |
+
+Här finns en bekväm tumregel för svenskar: Isländskan är en pålitlig vägvisare. Om ett
+isländskt ord är neutrum är det oftast /ett/ på svenska, och är det maskulinum eller
+femininum är det oftast /en/. Det stämmer för alla åtta orden i tabellen. Tyskan går
+sämre ihop med svenskan. /Bok/ är neutrum på tyska, /das Buch/, men /en bok/ på svenska,
+och /äpple/ är maskulinum på tyska, /der Apfel/, men /ett äpple/ på svenska. Isländskan
+har /bók/ som femininum och /epli/ som neutrum, och där stämmer regeln igen.
+
+Genus spelar roll eftersom det sprider sig. I alla tre språken ändras artikeln och
+adjektivet så att de passar substantivet, och på isländska och tyska gör även pronomenet
+det som står i stället för substantivet. Den som hoppar över genus tillbringar resten av
+språket med att laga det, så det lönar sig att lära sig varje substantiv med sin artikel
+från början, som du redan gör med /en/ och /ett/.
+
+* Plural
+
+Pluralformerna är där språken skiljer sig mest, eftersom vart och ett har flera mönster
+och ingen enda regel. Tabellen visar singular och plural.
+
+#+CAPTION: Singular och plural
+| Svenska        | Isländska       | Tyska          |
+|----------------+-----------------+----------------|
+| hus → hus      | hús → hús       | Haus → Häuser  |
+| bok → böcker   | bók → bækur     | Buch → Bücher  |
+| dag → dagar    | dagur → dagar   | Tag → Tage     |
+| äpple → äpplen | epli → epli     | Apfel → Äpfel  |
+| hand → händer  | hönd → hendur   | Hand → Hände   |
+| fisk → fiskar  | fiskur → fiskar | Fisch → Fische |
+
+Du känner till svenskans fem mönster: =-or=, =-ar=, =-er=, =-n= och ingen ändring alls.
+Isländskan fördelar sina pluralformer på ännu fler mönster, beroende på genus och
+substantivets form. Tyskan har ändelser på =-e=, =-er=, =-(e)n= och =-s= och lägger ofta
+till ett omljud.
+
+Vokalväxlingen i /böcker/, /bækur/ och /Bücher/ är ett gemensamt arv. Alla tre språken
+hade en gång en ljudförändring som färgade en vokal när en viss ändelse följde, och
+vad som är kvar i vart och ett är en annan vokal i pluralen. Samma sak förklarar /hand/ och
+/händer/, /hönd/ och /hendur/ samt /Hand/ och /Hände/. Du känner igen den från svenska
+ord som /bok/ och /böcker/ eller /fot/ och /fötter/.
+
+Mitt råd är att lära sig pluralen tillsammans med substantivet, på samma sätt som
+genus. Det finns ingen genväg, men de gemensamma vokalväxlingarna hjälper dig att
+lägga märke till mönstret när du möter ett nytt ord.
+
+* Bestämd form
+
+Här känner du igen dig i isländskan. Svenskan och isländskan sätter den bestämda
+artikeln som ändelse på substantivet. Tyskan sätter ett eget ord framför.
+
+#+CAPTION: ”Den” och ”en”
+| Svenska | Isländska | Tyska    |
+|---------+-----------+----------|
+| huset   | húsið     | das Haus |
+| hunden  | hundurinn | der Hund |
+| ett hus | hús       | ein Haus |
+
+Isländskan har inget ord för /en/ eller /ett/, så ett kalt substantiv gör jobbet.
+Svenskan och tyskan har obestämd artikel.
+
+Svenskan har en egenhet som varken isländskan eller tyskan delar. När ett adjektiv står
+före ett substantiv i bestämd form använder svenskan både ett separat ord och ändelsen:
+/det stora huset/. På isländska räcker adjektivet och ändelsen, /stóra húsið/. På tyska
+räcker det separata ordet, /das große Haus/. Tre sätt att säga samma sak, och vart och
+ett är regelbundet när man väl har sett det.
+
+* Adjektiv
+
+Adjektiven böjs efter sina substantiv i alla tre språken. I singular beror formen på
+substantivets genus. Det är samma /stor, stort/ som du redan använder.
+
+#+CAPTION: ”En stor ...” i nominativ
+| Svenska       | Isländska   | Tyska            |
+|---------------+-------------+------------------|
+| en stor hund  | stór hundur | ein großer Hund  |
+| en stor sol   | stór sól    | eine große Sonne |
+| ett stort hus | stórt hús   | ein großes Haus  |
+
+På svenska och isländska slutar neutrumformen på =-t=, /stort/ och /stórt/. Tyskan
+använder =-es=, /großes/. Det gemensamma =-t= hör till de äldsta delarna av systemet.
+
+Tyskan och isländskan har också två uppsättningar adjektivändelser, en stark och en
+svag. De svaga ändelserna används efter bestämd artikel och de starka annars. Man ser
+alltså /ein großes Haus/ men /das große Haus/. Isländskan gör likadant med /stórt hús/ och
+/stóra húsið/. Svenskan har en förenklad version av samma idé, där man skiljer på /stor/
+och /stora/.
+
+* Pronomen och artighet
+
+Personliga pronomen är nära kusiner.
+
+#+CAPTION: Subjektsformerna
+| Svenska | Isländska | Tyska |
+|---------+-----------+-------|
+| jag     | ég        | ich   |
+| du      | þú        | du    |
+| han     | hann      | er    |
+| hon     | hún       | sie   |
+| vi      | við       | wir   |
+| ni      | þið       | ihr   |
+| de      | þeir      | sie   |
+
+Den sociala sidan skiljer sig. Tyskan har kvar ett formellt /Sie/ för främlingar och i
+arbetslivet, och ett vardagligt /du/ för vänner. Svenskan släppte den formella tilltalen
+i och med du-reformen på 1960-talet, och /du/ används nu med nästan alla. Isländskan hade
+aldrig ett formellt /ni/ i vardagen, så /þú/ gäller alla, från barn till president. Det är en
+sak mindre att göra fel på, och ett bra exempel på hur språk och samhälle rör sig
+tillsammans.
+
+* Kasus
+
+Här har svenskan förenklat mest. Isländskan har fyra kasus: nominativ, ackusativ, dativ
+och genitiv. Tyskan har samma fyra. Ändelserna skiljer sig, men tanken att markera
+subjekt, objekt, indirekt objekt och ägande på substantivet är densamma. Kvar i svenskan
+är possessiva =-s= och några spår i pronomenen, som /jag/ och /mig/ eller /han/ och
+/honom/. Det är en bra hållhake: Skillnaden mellan /jag/ och /mig/ är i grunden samma sak
+som nominativ och ackusativ.
+
+#+CAPTION: ”Hund” i fyra kasus
+| Kasus     | Svenska  | Isländska | Tyska      |
+|-----------+----------+-----------+------------|
+| Nominativ | en hund  | hundur    | der Hund   |
+| Ackusativ | en hund  | hund      | den Hund   |
+| Dativ     | en hund  | hundi     | dem Hund   |
+| Genitiv   | en hunds | hunds     | des Hundes |
+
+På isländska böjs även de bestämda formerna: /hundurinn/, /hundinn/, /hundinum/ och
+/hundsins/. Det är mycket att bära på, och det är den del av isländskan där
+tyskövning hjälper mest.
+
+Prepositioner är där kasus syns i det dagliga talet. Varje preposition kräver ett visst
+kasus, och man måste lära sig vilket. Samma tanke ger samma resultat på tyska och
+isländska för många vanliga ord.
+
+#+CAPTION: Prepositioner och deras kasus
+| Svenska    | Isländska     | Tyska        |
+|------------+---------------+--------------|
+| med hunden | með hundinum  | mit dem Hund |
+| för hunden | fyrir hundinn | für den Hund |
+
+/Med/ tar dativ på både tyska och isländska, vilket är varför man ser /dem/ och
+/hundinum/. /För/ tar ackusativ i båda, vilket är varför man ser /den/ och /hundinn/.
+Svenskan har bara /hunden/ varje gång, vilket är lättare att skriva och överlåter åt
+läsaren att räkna ut rollen utifrån ordföljden.
+
+* Verb
+
+Svenska verb har en och samma presensform för varje person, och det är en lyx som de
+andra två språken inte delar. Isländskan och tyskan ändrar ändelsen beroende på vem som
+handlar. Verbet /vara/ visar det tydligt.
+
+#+CAPTION: ”Vara” i presens
+| Svenska | Isländska | Tyska    |
+|---------+-----------+----------|
+| jag är  | ég er     | ich bin  |
+| du är   | þú ert    | du bist  |
+| han är  | hann er   | er ist   |
+| vi är   | við erum  | wir sind |
+| ni är   | þið eruð  | ihr seid |
+| de är   | þeir eru  | sie sind |
+
+Ett regelbundet verb beter sig likadant. Här är /läsa/.
+
+#+CAPTION: ”Läsa” i presens
+| Svenska   | Isländska | Tyska     |
+|-----------+-----------+-----------|
+| jag läser | ég les    | ich lese  |
+| du läser  | þú lest   | du liest  |
+| han läser | hann les  | er liest  |
+| vi läser  | við lesum | wir lesen |
+| ni läser  | þið lesið | ihr lest  |
+| de läser  | þeir lesa | sie lesen |
+
+Sett från svenskan ser isländskan och tyskan ut som mycket extra arbete. Det är det också,
+men det är den sortens arbete som går att lära sig mönster för.
+
+Alla tre har också starka verb, som ändrar vokal i preteritum i stället för att lägga
+till en ändelse. Du känner till dem som /dricka, drack, druckit/. De germanska språken
+delar många av samma verb, och vokalföljden är oftast densamma.
+
+#+CAPTION: Tre starka verb (infinitiv, preteritum, supinum eller particip)
+| Svenska                | Isländska              | Tyska                     |
+|------------------------+------------------------+---------------------------|
+| dricka, drack, druckit | drekka, drakk, drukkið | trinken, trank, getrunken |
+| ge, gav, gett          | gefa, gaf, gefið       | geben, gab, gegeben       |
+| sjunga, sjöng, sjungit | syngja, söng, sungið   | singen, sang, gesungen    |
+
+Perfekt bildas på samma sätt i alla tre. Man tar verbet /ha/ och lägger till ett
+particip.
+
+#+begin_example
+Jag har läst boken.
+Ég hef lesið bókina.
+Ich habe das Buch gelesen.
+#+end_example
+
+Lägg märke till att tyskan sätter participet allra sist i satsen, medan svenskan och
+isländskan sätter det direkt efter hjälpverbet.
+
+* Ordföljd
+
+Alla tre sätter verbet på andra plats i en huvudsats. Det känner du igen: Om meningen
+börjar med något annat än subjektet, till exempel en tidsangivelse, flyttar subjektet
+bakom verbet.
+
+#+begin_example
+Idag läser jag en bok.
+Í dag les ég bók.
+Heute lese ich ein Buch.
+#+end_example
+
+Frågor och negation liknar också varandra. Man bildar en fråga genom att sätta verbet
+först, och ordet för /inte/ kommer efter verbet.
+
+#+begin_example
+Läser du? Jag läser inte.
+Lest þú? Ég les ekki.
+Liest du? Ich lese nicht.
+#+end_example
+
+Bisatser är där tyskan går sin egen väg. I en sats som börjar med ett ord som /eftersom/
+skickar tyskan verbet till slutet. Svenskan och isländskan lämnar det i mitten, så det
+här är något du måste lära om om du pluggar tyska.
+
+#+begin_example
+Jag stannar hemma eftersom jag läser en bok.
+Ég er heima af því að ég er að lesa bók.
+Ich bleibe zu Hause, weil ich ein Buch lese.
+#+end_example
+
+Den tyska meningen slutar på /lese/, och de andra två sätter verbet direkt efter
+subjektet. Om du bara lär dig en tysk ordföljdsvana, välj den här.
+
+* Sammansättningar
+
+Alla tre limmar ihop ord för att bilda nya, och svenskan är bra på det. Ett långt ord är
+oftast bara en mening som man kan plocka isär.
+
+#+CAPTION: Sammansatta ord
+| Svenska      | Isländska    | Tyska         |
+|--------------+--------------+---------------|
+| vattenflaska | vatnsflaska  | Wasserflasche |
+| bokhandel    | bókabúð      | Buchhandlung  |
+| solglasögon  | sólgleraugu  | Sonnenbrille  |
+| födelsedag   | afmælisdagur | Geburtstag    |
+
+Titta på limmet. Isländska /vatnsflaska/ har ett =-s= i mitten, som är genitiv av /vatn/.
+Svenskan och tyskan har andra fogar eller inga. Kan du dela upp sammansättningar i sina
+delar kan du oftast gissa betydelsen av ett ord du aldrig har sett.
+
+Isländskan bygger också sammansättningar där svenskan lånar. Ordet för /dator/ är /tölva/,
+en blandning av /tala/, tal, och /völva/, ett gammalt ord för en siare. Ordet för /telefon/
+är /sími/, ett gammalt ord för tråd, och /skärm/ heter /skjár/. Tyskan säger /Computer/ eller
+/Rechner/. Islänningarna har nämnder och institut som föreslår inhemska ord för nya saker,
+och många av dem fastnar.
+
+* Räkneord
+
+Räkneorden från ett till tio lär dig mycket om familjen. De flesta är igenkännbart samma
+ord tre gånger, och /ett/ är undantaget, eftersom varje språk har sin egen form.
+
+#+CAPTION: Ett till tio
+| Tal | Svenska | Isländska | Tyska  |
+|-----+---------+-----------+--------|
+| 1   | ett     | einn      | eins   |
+| 2   | två     | tveir     | zwei   |
+| 3   | tre     | þrír      | drei   |
+| 4   | fyra    | fjórir    | vier   |
+| 5   | fem     | fimm      | fünf   |
+| 6   | sex     | sex       | sechs  |
+| 7   | sju     | sjö       | sieben |
+| 8   | åtta    | átta      | acht   |
+| 9   | nio     | níu       | neun   |
+| 10  | tio     | tíu       | zehn   |
+
+På isländska ändras de fyra första räkneorden efter genus och kasus, och det är den enda
+plats i tabellen där isländskan är tydligt svårare.
+
+* Veckodagarna
+
+Veckodagarna är en liten historielektion, och de tre språken berättar olika delar av den.
+Det här inlägget kommer ut en tisdag, så jag börjar där.
+
+#+CAPTION: Veckodagarna
+| Svenska | Isländska    | Tyska      |
+|---------+--------------+------------|
+| måndag  | mánudagur    | Montag     |
+| tisdag  | þriðjudagur  | Dienstag   |
+| onsdag  | miðvikudagur | Mittwoch   |
+| torsdag | fimmtudagur  | Donnerstag |
+| fredag  | föstudagur   | Freitag    |
+| lördag  | laugardagur  | Samstag    |
+| söndag  | sunnudagur   | Sonntag    |
+
+Svenskan har kvar de gamla gudarna. /Tisdag/ kommer från Tyr, /onsdag/ från Oden, /torsdag/
+från Tor och /fredag/ från Frigg. Tyskan har också kvar några: /Dienstag/ går tillbaka på
+krigsguden Tyr, /Donnerstag/ är Donars dag, där Donar är det tyska namnet på Tor, och
+/Freitag/ är Friggs dag. Isländskan släppte gudarna till stor del. /Þriðjudagur/ är den
+tredje dagen och /fimmtudagur/ den femte, räknat från söndag. Tyskan gjorde något liknande
+med /Mittwoch/, veckomitt. Båda de nordiska språken har döpt lördagen efter tvätt, eftersom
+/laug/ betyder bad eller pool, så /laugardagur/ och /lördag/ är tvättdagen. Tyska /Samstag/
+går via grekiskan och latinet tillbaka på sabbaten.
+
+* En kort text på alla tre
+
+Här är en liten text på alla tre språken, med svenskan först. Läs den en gång för
+betydelsen och en gång för skillnaderna.
+
+#+begin_example
+Idag stannar jag hemma. Det är kallt, och solen står lågt. Jag har en stor bok
+och en varm kopp kaffe. Hunden sover vid dörren. I morgon ska jag läsa klart
+boken.
+
+Í dag er ég heima. Það er kalt og sólin er lág á lofti. Ég á stóra bók og
+heitan kaffibolla. Hundurinn sefur við dyrnar. Á morgun ætla ég að klára
+bókina.
+
+Heute bleibe ich zu Hause. Es ist kalt, und die Sonne steht tief. Ich habe ein
+großes Buch und eine heiße Tasse Kaffee. Der Hund schläft an der Tür. Morgen
+lese ich das Buch zu Ende.
+#+end_example
+
+Det finns mycket att hitta i fem korta meningar. Alla tre inleder den första meningen med
+/idag/ och sätter verbet direkt efter, vilket är regeln om andra plats från tidigare.
+Hunden är /hunden/, /hundurinn/ och /der Hund/, alltså den bestämda artikeln som ändelse
+eller som eget ord. Den stora boken är /en stor bok/, /stóra bók/ och /ein großes Buch/, och
+man ser adjektivet följa substantivet: /stor/ för det svenska ordet med utrum, den feminina
+ackusativändelsen på isländska och neutrumändelsen på tyska.
+
+Dörren är det bästa exemplet på kasus. På svenska är /vid dörren/ oförändrat. På isländska
+sätter /við dyrnar/ substantivet i ackusativ, och på tyska sätter /an der Tür/ det i dativ.
+Det är samma tanke uttryckt på de tre sätt som språken tillåter: som ändelse på
+isländska, som ändrad artikel på tyska och inte alls på svenska.
+
+Titta till sist på hur den sista meningen planerar framåt. Svenskan säger /ska/, som liknar
+engelskans /shall/, isländskan säger /ætla að/, som betyder ungefär /ha för avsikt att/,
+och tyskan använder helt enkelt presens med /morgen/. Varje språk väljer sitt sätt att
+tala om framtiden.
+
+* Vardagliga fraser
+
+En kort uppsättning fraser räcker för att visa hur de tre känns i bruk.
+
+#+CAPTION: Vardagliga fraser
+| Svenska             | Isländska       | Tyska                 |
+|---------------------+-----------------+-----------------------|
+| Hej                 | Halló           | Hallo                 |
+| God morgon          | Góðan daginn    | Guten Morgen          |
+| Tack                | Takk            | Danke                 |
+| Ja                  | Já              | Ja                    |
+| Nej                 | Nei             | Nein                  |
+| Jag förstår inte    | Ég skil ekki    | Ich verstehe nicht    |
+| Pratar du engelska? | Talar þú ensku? | Sprichst du Englisch? |
+| Skål                | Skál            | Prost                 |
+
+/Skål/ och /skál/ är samma ord, nämligen kärlet man drack ur. Tyskarna säger /Prost/ i
+stället. Isländska /Góðan daginn/ betyder ordagrant /god dag/ i ackusativ, som om
+man sa /jag önskar dig en god dag/ och lät bli att säga första delen. Tyska /Guten Morgen/
+gör samma sak med sin egen ackusativ.
+
+* Falska vänner
+
+Vissa ord ser likadana ut och betyder olika saker. De här tre är värda att känna till.
+
+#+CAPTION: Tre falska vänner
+| Ord  | Svenska                     | Isländska            | Tyska               |
+|------+-----------------------------+----------------------+---------------------|
+| gift | gift: gift (äkta), giftämne | gift: gift (äkta)    | Gift: giftämne      |
+| rolig | rolig: skojig              | rólegur: lugn        | ruhig: lugn, stilla |
+| fast | fast: fast, även om         | fastur: fast, stadig | fast: nästan        |
+
+Det första är det berömda. /Gift/ betyder gift i äktenskapet på isländska, ett giftigt
+ämne på tyska, och svenskan har båda betydelserna. Det är lätt att tro att man förstår,
+och det är där problemen börjar.
+
+Det andra är en fälla, eftersom det svenska ordet är ett trevligt ord. Ser du isländska
+/rólegur/ eller tyska /ruhig/ och tänker /rolig/ har du läst fel, för båda betyder lugn,
+medan svenskans /rolig/ betyder skojig. Och /fast/ är olika i varje språk: på tyska betyder
+det /nästan/, så /fast fertig/ är /nästan klar/, medan det på svenska är en konjunktion som
+betyder /även om/.
+
+* Att använda ett språk för att lära sig ett annat
+
+Några vanor som följer av allt det här.
+
+1. Leta efter ett släktord innan du pluggar in ett nytt ord. Det finns ofta ett.
+2. Gissa genus på isländska och tyska utifrån det svenska du kan, men dubbelkolla med
+   isländskan när tyskan ser avvikande ut.
+3. Lär dig de fyra kasus en gång, på det av tyska och isländska som du möter först. Det
+   andra får då en bekant ram att hänga sina ändelser på.
+4. Håll de tre formerna av ett ord samlade. Om du för anteckningar, skriv dem i en
+   post, eftersom mönstren syns när orden står bredvid varandra.
+5. Behandla undantagen som den nyttiga delen. /Bok/ och /äpple/ ovan är där språken
+   gick sina egna vägar, och de är de du kommer ihåg.
+6. Säg de tre versionerna av en mening högt, efter varandra. Örat märker den
+   gemensamma melodin snabbare än ögat.
+7. Se upp med falska vänner, och skriv ner varje i samma stund som den lurar dig
+   första gången.
+
+Om du vill ha något att öva på finns det tre små övningar.
+
+- Ta tio substantiv från en svensk ordlista och gissa deras genus på isländska och
+  tyska. Kontrollera sedan. För en strecklista.
+- Ta meningen /jag har läst boken/ och skriv om den med ett annat substantiv i varje
+  språk, till exempel /äpplet/ eller /solen/. Se hur artikeln och kasus ändras.
+- Välj ett tyskt sammansatt ord och försök bygga den svenska och isländska versionen
+  av delar, innan du slår upp dem.
+
+Ingen av dem tar mer än tio minuter, och varje övning lär dig något om alla tre språken
+på en gång.
+
+* Vad de tre har gemensamt
+
+När man ställer de tre sida vid sida kan man vänta sig en lista över skillnader. Det som
+slår en är hur mycket språken är överens om, och hur mycket av oenigheten som visar sig
+handla om vilket gammalt drag var och ett behöll.
+
+Isländskan är språket som visar vad svenskan förr hade. Den har kvar kasus, de tre
+genusen och alla verbändelser, och att läsa den är som att se en äldre version av
+svenskan. Svenskan visar hur långt ett språk kan förenklas och ändå fungera. Tyskan ligger
+på andra sidan vattnet och visar samma idéer som kommer fram på en annan väg, och den ger
+de exempel som får isländsk grammatik att kännas mindre främmande.
+
+Kan du ett av dem är de två andra gratis hjälp. Lär du dig alla tre är de ett sätt att
+göra vart och ett lite lättare än det skulle vara ensamt.

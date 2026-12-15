@@ -1,0 +1,596 @@
+#+TITLE: Swedish, Icelandic and German side by side
+#+SUBTITLE: Three Germanic languages and what each one does differently
+#+DATE: <2026-12-15 09:00>
+#+TIMEZONE: America/Port_of_Spain
+#+LANGUAGE: en-GB
+#+OPTIONS: toc:nil num:nil
+#+FILETAGS: :language-learning:swedish:icelandic:german:
+#+HERO: banner.svg
+#+HERO_ALT: A dark banner reading Swedish, Icelandic and German, above the words hus, hús and Haus in amber
+#+DESCRIPTION: A long side-by-side look at Swedish, Icelandic and German: where they come from, shared words, sounds, gender, plurals, articles, adjectives, cases, verbs, word order, compounds, numbers, days of the week, false friends and how to study them together.
+
+Swedish, Icelandic and German are close relatives. That makes them easy to
+confuse, and once you can see the patterns, easy to use against each other when
+you are learning. Swedish came first for me, and Icelandic followed because I
+wanted to see where Swedish came from, as I wrote in
+[[file:../2026-09-30-from-icelandic-notes-to-a-published-book/index.org][the post about my book]]. German is the third corner of the triangle, and it turns
+out to explain a surprising amount about the other two.
+
+This post puts the comparison in one place. It is long on purpose. I have tried to
+keep every table small enough to read at a glance, and to say in plain words what
+each one shows. You do not need to know any of the three languages to follow it,
+but if you know one of them, you will start to see the other two inside it.
+
+* Where the three come from
+
+All three belong to the Germanic branch of the Indo-European family, the same
+branch as English, Dutch and Danish. Within it, Swedish and Icelandic are North
+Germanic, which is the group that grew out of Old Norse, the language of the
+Vikings. German is West Germanic, so it is a cousin to the Norse languages and a
+closer relative of English and Dutch.
+
+What happened to each language afterwards is the whole story. Icelandic stayed
+put. Iceland was settled in the ninth and tenth centuries, mostly from Norway, and
+then spent a very long time far from everyone else. The language changed less than
+its relatives did, and the written language is also looked after with some care.
+Icelanders can still read medieval sagas with modest help. That is the reason
+Icelandic keeps so much of Old Norse grammar, including the cases, the three
+genders and the full set of verb endings.
+
+Swedish went the other way. It stayed in contact with its neighbours, and over
+the centuries it dropped most of the old endings. Noun cases disappeared, the
+three genders merged into two, and verbs stopped changing for person. Swedish also
+borrowed a great deal from Low German during the years when German-speaking
+merchants of the Hanseatic League were active around the Baltic. That is part of
+the reason some everyday Swedish words look so German. Compare /betala/ with
+/bezahlen/, both meaning /to pay/, or /handla/ with /handeln/, which both
+point to trade.
+
+German is not a Norse language at all, so its cases and genders come from its own
+branch. It never lost them, so it ended up with a grammar that looks a lot like
+Icelandic's from a different starting point. That is why the three languages feel
+so alike in some ways and so far apart in others.
+
+* Words you can already read
+
+Start with vocabulary, because it is the cheapest win. The same word turns up in
+all three with small changes in spelling.
+
+#+CAPTION: Ten words you can probably read already
+| English | Swedish | Icelandic | German  |
+|---------+---------+-----------+---------|
+| house   | hus     | hús       | Haus    |
+| book    | bok     | bók       | Buch    |
+| water   | vatten  | vatn      | Wasser  |
+| day     | dag     | dagur     | Tag     |
+| night   | natt    | nótt      | Nacht   |
+| hand    | hand    | hönd      | Hand    |
+| apple   | äpple   | epli      | Apfel   |
+| sun     | sol     | sól       | Sonne   |
+| fish    | fisk    | fiskur    | Fisch   |
+| good    | god     | góður     | gut     |
+
+Family words are a good second batch, because they are some of the oldest words in
+any language and they change the least.
+
+#+CAPTION: The family
+| English | Swedish | Icelandic | German   |
+|---------+---------+-----------+----------|
+| mother  | mor     | móðir     | Mutter   |
+| father  | far     | faðir     | Vater    |
+| brother | bror    | bróðir    | Bruder   |
+| sister  | syster  | systir    | Schwester |
+| son     | son     | sonur     | Sohn     |
+| daughter | dotter | dóttir    | Tochter  |
+
+Once you have a few dozen of these, you can start to see that the differences are
+not random. Icelandic often keeps an ending that Swedish has lost, such as the
+=-ur= on /dagur/ and /fiskur/. And a handful of consonants shift in regular ways
+between German and the Nordic languages.
+
+#+CAPTION: Some regular sound correspondences
+| Pattern                  | Swedish      | Icelandic     | German        |
+|--------------------------+--------------+---------------+---------------|
+| German z, Nordic t       | tio, två     | tíu, tveir    | zehn, zwei    |
+| German ch, Nordic k      | kyrka, vecka | kirkja, vika  | Kirche, Woche |
+| German d, Icelandic þ    | tre          | þrír          | drei          |
+| German pf, Nordic p      | pund         | pund          | Pfund         |
+| German ss, Nordic t      | vatten       | vatn          | Wasser        |
+
+The row for /three/ is my favourite. The same old word shows up as /tre/, /þrír/
+and /drei/, with three different starting sounds, and you can see all three in
+one glance. The Icelandic letter =þ=, called thorn, is the sound at the start of
+the English word /thing/. German has no such sound, and Swedish uses a plain =t=.
+
+After a day or two of looking for these shifts, a lot of vocabulary is half learned
+before you open a textbook.
+
+* Sounds and spelling
+
+Each language has letters the others do not, and a couple of sounds that trip up
+learners.
+
+Swedish adds three letters to the alphabet: =å=, =ä= and =ö=. They come at the
+end, after =z=. Swedish also has a pitch accent. Many words are said with one of
+two melodies, and a few pairs of words differ only in that melody. Most learners
+get by without worrying about it for a long time. The notorious sound is the one
+spelled =sj= in /sju/ (seven) and =sk= before a front vowel in /skina/ (to shine),
+which does not exist in English and has several spellings.
+
+Icelandic has the largest set of special letters. It has accented vowels, =á=,
+=é=, =í=, =ó=, =ú= and =ý=, and the letters =æ= and =ö=, and two letters that
+English gave up, =þ= (thorn) and =ð= (eth). Thorn is the unvoiced /th/ of
+/thing/ and eth is the voiced /th/ of /this/. Icelandic has a few habits that
+surprise learners. The double =ll= is said a bit like /tl/, so /fjall/ (mountain)
+sounds close to /fjatl/. In most dialects the group =hv= is said like /kv/, so /hvað/ (what) starts
+like /kvað/. And in a word like /hattur/ (hat), the double consonant is preceded
+by a small puff of breath. The stress is always on the first syllable, which makes
+long words easier to say than they look.
+
+German uses the umlauts =ä=, =ö= and =ü= and the letter =ß=, which is a double s.
+Its tricky sounds are the two versions of =ch=. After a front vowel, as in /ich/,
+it is a soft hiss made with the middle of the tongue. After a back vowel, as in
+/Buch/, it is a rougher sound made further back in the throat. German also turns a
+voiced consonant at the end of a word into its unvoiced twin, so /Tag/ is said
+with a final sound close to a /k/.
+
+Here is the good news for readers. Spelling in all three is fairly regular. Once
+you know the rules, you can read any word aloud correctly, which is more than can
+be said for English.
+
+* Gender
+
+Swedish has two grammatical genders, /en/ and /ett/. Icelandic and German have
+three: masculine, feminine and neuter. Swedish /en/ is what is left of masculine
+and feminine merged together.
+
+#+CAPTION: Gender (m = masculine, f = feminine, n = neuter)
+| English | Swedish    | Icelandic  | German     |
+|---------+------------+------------+------------|
+| house   | ett hus    | hús (n)    | das Haus   |
+| water   | ett vatten | vatn (n)   | das Wasser |
+| book    | en bok     | bók (f)    | das Buch   |
+| sun     | en sol     | sól (f)    | die Sonne  |
+| hand    | en hand    | hönd (f)   | die Hand   |
+| day     | en dag     | dagur (m)  | der Tag    |
+| fish    | en fisk    | fiskur (m) | der Fisch  |
+| apple   | ett äpple  | epli (n)   | der Apfel  |
+
+Where Icelandic and German agree on masculine or feminine (sun, hand, day, fish),
+Swedish has /en/. Where both are neuter (house, water), Swedish has /ett/. The two
+rows that don't line up are the interesting ones. /Book/ is feminine in Icelandic
+but neuter in German, and /apple/ is neuter in Icelandic and Swedish but
+masculine in German. So this is a rule of thumb and not a law, but it is right
+more often than a guess.
+
+Gender matters because it spreads. In all three languages the article and the
+adjective change to match the noun, and in Icelandic and German the pronoun that
+stands in for the noun does too. A learner who skips gender spends the rest of the
+language fixing it, so it pays to learn each noun with its article from the start.
+
+* Plurals
+
+Plurals are where the languages part company the most, because each has several
+patterns and no single rule.
+
+#+CAPTION: Plural forms
+| English | Swedish         | Icelandic        | German          |
+|---------+-----------------+------------------+-----------------|
+| house   | hus             | hús              | Häuser          |
+| book    | böcker          | bækur            | Bücher          |
+| day     | dagar           | dagar            | Tage            |
+| apple   | äpplen          | epli             | Äpfel           |
+| hand    | händer          | hendur           | Hände           |
+| fish    | fiskar          | fiskar           | Fische          |
+
+Swedish has five main plural patterns: =-or=, =-ar=, =-er=, =-n= and no change at
+all. Icelandic spreads its plurals over many more patterns, depending on gender and
+the shape of the noun. German has endings in =-e=, =-er=, =-(e)n and =-s= and often
+adds an umlaut.
+
+The vowel change in /böcker/, /bækur/ and /Bücher/ is a real shared inheritance.
+All three languages once had a sound change that coloured a vowel when a certain
+ending followed, and what is left in each is a different vowel in the plural. The
+same thing explains /hand/ and /händer/, /hönd/ and /hendur/, and /Hand/ and
+/Hände/.
+
+My advice is to learn the plural together with the noun, the way you learn the
+gender. There is no shortcut, but the shared vowel changes do help you notice the
+pattern when you meet a new word.
+
+* The definite article
+
+Swedish and Icelandic attach the definite article to the end of the noun. German
+puts a separate word in front of it.
+
+#+CAPTION: 'The' and 'a'
+| English   | Swedish | Icelandic | German   |
+|-----------+---------+-----------+----------|
+| the house | huset   | húsið     | das Haus |
+| the dog   | hunden  | hundurinn | der Hund |
+| a house   | ett hus | hús       | ein Haus |
+
+Icelandic has no word for /a/ or /an/, so a bare noun does the job. Swedish and
+German have an indefinite article.
+
+Swedish adds a twist. When an adjective comes before a definite noun, Swedish uses
+both a separate article and the ending, so /the big house/ is /det stora huset/.
+Icelandic needs only the adjective and the ending, /stóra húsið/. German uses only
+the separate article, /das große Haus/. Three ways of saying the same thing, and
+each one is regular once you have seen it.
+
+* Adjectives
+
+An adjective agrees with its noun in all three languages. In the singular, the
+form depends on the gender of the noun.
+
+#+CAPTION: 'A big ...' in the nominative
+| English      | Swedish      | Icelandic    | German           |
+|--------------+--------------+--------------+------------------|
+| a big dog    | en stor hund | stór hundur  | ein großer Hund  |
+| a big sun    | en stor sol  | stór sól     | eine große Sonne |
+| a big house  | ett stort hus | stórt hús   | ein großes Haus  |
+
+In Swedish and Icelandic the neuter form ends in =-t=, /stort/ and /stórt/. German
+uses =-es=, /großes/. The shared =-t= is one of the oldest bits of the system, and
+it is the same in both Nordic languages.
+
+German and Icelandic also have two sets of adjective endings, a strong set and a
+weak one. The weak endings are used after a definite article, and the strong ones
+are used otherwise. So you will see /ein großes Haus/ but /das große Haus/. Icelandic
+does the same with /stórt hús/ and /stóra húsið/. Swedish has a simplified
+version of the same idea.
+
+* Pronouns and politeness
+
+The personal pronouns are close cousins.
+
+#+CAPTION: The subject pronouns
+| English  | Swedish | Icelandic | German |
+|----------+---------+-----------+--------|
+| I        | jag     | ég        | ich    |
+| you      | du      | þú        | du     |
+| he       | han     | hann      | er     |
+| she      | hon     | hún       | sie    |
+| we       | vi      | við       | wir    |
+| you (pl) | ni      | þið       | ihr    |
+| they     | de      | þeir      | sie    |
+
+The social side differs. German keeps a formal /Sie/ for strangers and in
+business, and a casual /du/ for friends. Swedish dropped the formal address in the
+twentieth century, and /du/ is now used with almost everyone. Icelandic never had a
+formal /you/ in daily use, so /þú/ is for everyone from a child to the president.
+That is one fewer thing to get wrong, and it is a good example of how language
+and society move together.
+
+* Cases
+
+Icelandic has four cases: nominative, accusative, dative and genitive. German has
+the same four, so the terms carry straight over. The endings differ, but the idea
+of marking the subject, the object, the indirect object and possession on the
+noun is the same. Swedish gave up cases on nouns. What is left is the possessive
+=-s= and a few traces in the pronouns, such as /jag/ and /mig/, or /han/ and
+/honom/.
+
+#+CAPTION: 'Dog' in four cases
+| Case       | Swedish    | Icelandic | German        |
+|------------+------------+-----------+---------------|
+| Nominative | en hund    | hundur    | der Hund      |
+| Accusative | en hund    | hund      | den Hund      |
+| Dative     | en hund    | hundi     | dem Hund      |
+| Genitive   | en hunds   | hunds     | des Hundes    |
+
+In Icelandic the definite forms are declined too: /hundurinn/, /hundinn/,
+/hundinum/ and /hundsins/. That is a lot to carry, and it is the part of
+Icelandic that German practice helps with most.
+
+Prepositions are where cases show up in daily speech. Each preposition asks for a
+certain case, and you have to learn which one. The same idea gives the same result
+in German and Icelandic for many common words.
+
+#+CAPTION: Prepositions and their cases
+| English          | Swedish        | Icelandic         | German         |
+|------------------+----------------+-------------------+----------------|
+| with the dog     | med hunden     | með hundinum      | mit dem Hund   |
+| for the dog      | för hunden     | fyrir hundinn     | für den Hund   |
+
+/With/ takes the dative in both German and Icelandic, which is why you see /dem/
+and /hundinum/. /For/ takes the accusative in both, which is why you see /den/ and
+/hundinn/. Swedish just has /hunden/ every time, which is easier to write and
+leaves the reader to work out the role from the word order.
+
+* Verbs
+
+Swedish verbs have one present form for every person. Icelandic and German change
+the ending depending on who is acting. The verb /to be/ shows it clearly.
+
+#+CAPTION: 'To be', present tense
+| English  | Swedish  | Icelandic    | German        |
+|----------+----------+--------------+---------------|
+| I am     | jag är   | ég er        | ich bin       |
+| you are  | du är    | þú ert       | du bist       |
+| he is    | han är   | hann er      | er ist        |
+| we are   | vi är    | við erum     | wir sind      |
+| you (pl) | ni är    | þið eruð     | ihr seid      |
+| they are | de är    | þeir eru     | sie sind      |
+
+A regular verb behaves the same way. Here is /to read/.
+
+#+CAPTION: 'To read', present tense
+| English   | Swedish    | Icelandic     | German        |
+|-----------+------------+---------------+---------------|
+| I read    | jag läser  | ég les        | ich lese      |
+| you read  | du läser   | þú lest       | du liest      |
+| he reads  | han läser  | hann les      | er liest      |
+| we read   | vi läser   | við lesum     | wir lesen     |
+| you (pl)  | ni läser   | þið lesið     | ihr lest      |
+| they read | de läser   | þeir lesa     | sie lesen     |
+
+Seen from Swedish, Icelandic and German look like a lot of extra work. Seen from
+the other side, Swedish is a relief.
+
+All three also have strong verbs, which change their vowel in the past tense
+instead of adding an ending. English has them too, as in /drink, drank, drunk/,
+and the Germanic languages share many of the same ones.
+
+#+CAPTION: Three strong verbs (infinitive, past, past participle)
+| English | Swedish              | Icelandic              | German                  |
+|---------+----------------------+------------------------+-------------------------|
+| drink   | dricka, drack, druckit | drekka, drakk, drukkið | trinken, trank, getrunken |
+| give    | ge, gav, gett        | gefa, gaf, gefið       | geben, gab, gegeben     |
+| sing    | sjunga, sjöng, sjungit | syngja, söng, sungið | singen, sang, gesungen  |
+
+The past tense with /have/ is built the same way in all three. You take the verb
+/have/ and add a participle.
+
+#+begin_example
+Jag har läst boken.
+Ég hef lesið bókina.
+Ich habe das Buch gelesen.
+#+end_example
+
+That reads /I have read the book/ each time. Notice that German puts the participle
+at the very end of the sentence, and that Swedish and Icelandic put the definite
+article on the noun.
+
+* Word order
+
+All three put the verb in second place in a main clause. If you start the sentence
+with something other than the subject, such as a time, the subject moves behind
+the verb.
+
+#+begin_example
+Idag läser jag en bok.
+Í dag les ég bók.
+Heute lese ich ein Buch.
+#+end_example
+
+In English you would say /Today I read a book/, with the subject first. In all
+three of these languages it is /Today read I a book/. Once this is automatic in
+one of them, it is nearly free in the other two.
+
+Questions and negation are close too. You make a question by putting the verb first,
+and the word for /not/ comes after the verb.
+
+#+begin_example
+Läser du? Jag läser inte.
+Lest þú? Ég les ekki.
+Liest du? Ich lese nicht.
+#+end_example
+
+Subordinate clauses are where German splits off. In a clause that begins with a word
+like /because/, German sends the verb to the end. Swedish and Icelandic leave it in
+the middle.
+
+#+begin_example
+Jag stannar hemma eftersom jag läser en bok.
+Ég er heima af því að ég er að lesa bók.
+Ich bleibe zu Hause, weil ich ein Buch lese.
+#+end_example
+
+The German sentence ends with /lese/, and the other two put the verb right after
+the subject. If you only learn one German word order habit, make it this one.
+
+* Compounds
+
+All three glue words together to make new ones, and they do it far more freely than
+English. A long word is usually just a sentence you can take apart.
+
+#+CAPTION: Compound words
+| English        | Swedish        | Icelandic        | German           |
+|----------------+----------------+------------------+------------------|
+| water bottle   | vattenflaska   | vatnsflaska      | Wasserflasche    |
+| bookshop       | bokhandel      | bókabúð          | Buchhandlung     |
+| sunglasses     | solglasögon    | sólgleraugu      | Sonnenbrille     |
+| birthday       | födelsedag     | afmælisdagur     | Geburtstag       |
+
+Look at the glue. Icelandic /vatnsflaska/ has an =-s= in the middle, which is the
+genitive of /vatn/. Swedish and German have different links, or none. If you can
+split compounds into their parts, you can usually guess the meaning of a word you
+have never seen.
+
+Icelandic also builds compounds where other languages borrow. The word for
+/computer/ is /tölva/, a blend of /tala/, meaning number, and /völva/, an old word
+for a seeress. The word for /telephone/ is /sími/, an old word for a thread. The
+word for /screen/ is /skjár/. Swedish says /dator/ and German says /Computer/ or
+/Rechner/. Icelanders have a language committee that proposes native words for new
+things, and many of them stick.
+
+* Numbers
+
+The numbers from one to ten will teach you a lot about the family. Most of them
+are recognisably the same word three times, and /one/ is the exception, because
+each language has its own form of it.
+
+#+CAPTION: One to ten
+| Number | Swedish | Icelandic       | German |
+|--------+---------+-----------------+--------|
+| 1      | ett     | einn            | eins   |
+| 2      | två     | tveir           | zwei   |
+| 3      | tre     | þrír            | drei   |
+| 4      | fyra    | fjórir          | vier   |
+| 5      | fem     | fimm            | fünf   |
+| 6      | sex     | sex             | sechs  |
+| 7      | sju     | sjö             | sieben |
+| 8      | åtta    | átta            | acht   |
+| 9      | nio     | níu             | neun   |
+| 10     | tio     | tíu             | zehn   |
+
+In Icelandic the first four numbers change with gender and case, which is the one
+place in the table where Icelandic is clearly harder.
+
+* Days of the week
+
+The days of the week are a small history lesson, and the three languages tell
+different parts of it. This post goes up on a Tuesday, so I will start there.
+
+#+CAPTION: The days of the week
+| English   | Swedish  | Icelandic      | German     |
+|-----------+----------+----------------+------------|
+| Monday    | måndag   | mánudagur      | Montag     |
+| Tuesday   | tisdag   | þriðjudagur    | Dienstag   |
+| Wednesday | onsdag   | miðvikudagur   | Mittwoch   |
+| Thursday  | torsdag  | fimmtudagur    | Donnerstag |
+| Friday    | fredag   | föstudagur     | Freitag    |
+| Saturday  | lördag   | laugardagur    | Samstag    |
+| Sunday    | söndag   | sunnudagur     | Sonntag    |
+
+Swedish keeps the old gods. /Tisdag/ comes from Tyr, /onsdag/ from Odin, /torsdag/
+from Thor and /fredag/ from Frigg. German keeps some of them too: /Dienstag/ goes
+back to the war god Tyr, /Donnerstag/ is /Donar's day/, Donar being the German
+name for Thor, and /Freitag/ is Frigg's day. Icelandic mostly dropped the gods. Its Tuesday, /þriðjudagur/, is /third day/,
+and its Thursday, /fimmtudagur/, is /fifth day/, counting from Sunday. German did
+a similar thing with /Mittwoch/, which is /mid-week/. Both Nordic languages call
+Saturday after washing, since /laug/ means a bath or a pool, so /laugardagur/ and
+/lördag/ are /washing day/. German /Samstag/ goes back through Greek and Latin
+to the Sabbath.
+
+* A short text in all three
+
+Here is a small passage in all three languages, with the English first. Read it
+once for the meaning and once for the differences.
+
+#+begin_example
+Today I am staying at home. It is cold, and the sun is low. I have a big book
+and a hot cup of coffee. The dog sleeps by the door. Tomorrow I will finish
+reading the book.
+
+Idag stannar jag hemma. Det är kallt, och solen står lågt. Jag har en stor bok
+och en varm kopp kaffe. Hunden sover vid dörren. I morgon ska jag läsa klart
+boken.
+
+Í dag er ég heima. Það er kalt og sólin er lág á lofti. Ég á stóra bók og
+heitan kaffibolla. Hundurinn sefur við dyrnar. Á morgun ætla ég að klára
+bókina.
+
+Heute bleibe ich zu Hause. Es ist kalt, und die Sonne steht tief. Ich habe ein
+großes Buch und eine heiße Tasse Kaffee. Der Hund schläft an der Tür. Morgen
+lese ich das Buch zu Ende.
+#+end_example
+
+There is a lot to find in five short sentences. All three start the first one
+with /today/ and then put the verb straight after it, which is the second-place
+rule from earlier. The dog is /hunden/, /hundurinn/ and /der Hund/, which is the
+definite article attached or separate. The big book is /en stor bok/, /stóra bók/
+and /ein großes Buch/, and you can see the adjective follow the noun: /stor/
+for the common-gender Swedish word, the accusative feminine ending in Icelandic
+and the neuter ending in German.
+
+The door is the best example of cases. In Icelandic, /við dyrnar/ puts the noun
+in the accusative. In German, /an der Tür/ puts it in the dative. Swedish has
+/vid dörren/ with no change at all. This is the same idea expressed in the
+three ways the languages allow: as an ending in Icelandic, as a changed article
+in German and not at all in Swedish.
+
+Finally, look at how the last sentence plans ahead. Swedish says /ska/, which is
+close to /shall/, Icelandic says /ætla að/, which means /intend to/, and German
+simply uses the present tense with /morgen/. Each language picks a different way
+to speak about the future, and none of them is quite English /will/.
+
+* Everyday phrases
+
+A short set of phrases is enough to show how the three feel in use.
+
+#+CAPTION: Everyday phrases
+| English                | Swedish             | Icelandic           | German                 |
+|------------------------+---------------------+---------------------+------------------------|
+| Hello                  | Hej                 | Halló               | Hallo                  |
+| Good morning           | God morgon          | Góðan daginn        | Guten Morgen           |
+| Thank you              | Tack                | Takk                | Danke                  |
+| Yes                    | Ja                  | Já                  | Ja                     |
+| No                     | Nej                 | Nei                 | Nein                   |
+| I don't understand     | Jag förstår inte    | Ég skil ekki        | Ich verstehe nicht     |
+| Do you speak English?  | Pratar du engelska? | Talar þú ensku?     | Sprichst du Englisch?  |
+| Cheers                 | Skål                | Skál                | Prost                  |
+
+/Skål/ and /skál/ are the same word, a bowl, which is where the toast comes from.
+Icelandic /Góðan daginn/ literally means /good day/ in the accusative, as if you
+are saying /I wish you a good day/ with the first part left off. German /Guten
+Morgen/ does the same thing with its own accusative.
+
+* False friends
+
+Some words look the same and mean different things. These three are worth
+knowing.
+
+#+CAPTION: Three false friends
+| Word  | Swedish                  | Icelandic            | German               |
+|-------+--------------------------+----------------------+----------------------|
+| gift  | gift: married, or poison | gift: married        | Gift: poison         |
+| calm  | rolig: fun, funny        | rólegur: calm        | ruhig: calm, quiet   |
+| fast  | fast: fixed, although    | fastur: fixed, firm  | fast: almost         |
+
+The first one is the famous one. A /gift/ is a present in English, poison in
+German and a marriage in Icelandic, and Swedish manages both of the other two.
+
+The second one is a trap because the Swedish word is a pleasant one. If you tell
+a Swedish speaker that a party was /rolig/, you are saying it was fun, while the
+German /ruhig/ would describe a quiet evening. And /fast/ is different in each
+language: in German it means /almost/, so /fast fertig/ is /almost done/, while in
+Swedish it is a conjunction that means /although/.
+
+* Using one to learn another
+
+A few habits that follow from all this.
+
+1. Check for a cognate before you memorise a new word. There is often one.
+2. Guess the Swedish gender from Icelandic or German. It will be right most of the
+   time.
+3. Learn the four cases once, in whichever of German or Icelandic you meet first.
+   The second one then has a familiar frame to hang its endings on.
+4. Keep the three forms of a word together. If you keep notes, put them in one
+   entry, because the patterns show up when the words sit next to each other.
+5. Treat the exceptions as the useful part. /Book/ and /apple/ above are where the
+   languages went their own way, and they are the ones you remember.
+6. Say the three versions of a sentence aloud, one after the other. Your ear
+   notices the shared melody faster than your eye does.
+7. Be careful with false friends, and write each one down the first time it bites.
+
+If you want something to practise on, here are three small exercises.
+
+- Take ten nouns from a Swedish word list and guess their gender in Icelandic and
+  German. Then check. Keep a tally.
+- Take the sentence /I have read the book/ and rewrite it with a different noun in
+  each language, such as /the apple/ or /the sun/. Watch how the article and the
+  case change.
+- Pick a German compound word and try to build the Swedish and Icelandic versions
+  from parts, before you look them up.
+
+None of these takes more than ten minutes, and each one teaches you something
+about all three languages at once.
+
+* What the three have in common
+
+Putting the three side by side, you might expect a list of differences. What
+stands out is how much the languages agree on, and how much of the disagreement
+turns out to be a matter of which old feature each one kept.
+
+Icelandic is the one that shows what the others used to have. It still has the
+cases, the three genders and the full verb endings, and reading it is like looking
+at an older version of Swedish. Swedish shows how far a language can simplify and
+still work, and it is the friendliest of the three for a beginner. German sits
+across the water and shows the same ideas arriving by a different road, and it
+supplies the examples that make Icelandic grammar feel less strange.
+
+If you are learning one of them, the other two are free help. If you are learning
+all three, they are a way to make each one a bit easier than it would be alone.

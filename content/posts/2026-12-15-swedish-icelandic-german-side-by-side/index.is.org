@@ -1,0 +1,566 @@
+#+TITLE: Sænska, íslenska og þýska hlið við hlið
+#+SUBTITLE: Þrjú germönsk mál og hvað hvert þeirra gerir öðruvísi
+#+DATE: <2026-12-15 09:00>
+#+TIMEZONE: America/Port_of_Spain
+#+LANGUAGE: is
+#+OPTIONS: toc:nil num:nil
+#+FILETAGS: :language-learning:swedish:icelandic:german:
+#+HERO: banner.is.svg
+#+HERO_ALT: Dökkur borði með textanum „Sænska, íslenska og þýska“ yfir orðunum hus, hús og Haus í gulbrúnum lit
+#+DESCRIPTION: Löng samanburðargrein frá sjónarhóli íslensku: hvað Íslendingur á nú þegar í farteskinu þegar hann les sænsku og þýsku, hvar málin skilja og hvaða falskir vinir bíða hans.
+
+Íslendingur sem les sænsku eða þýsku er ekki á ókunnum slóðum. Málin eru náskyld og margt
+sem er framandi í þeim þekkir maður úr eigin máli: þrjú kyn, fjögur föll, sagnir sem
+beygjast eftir persónu og sögn í öðru sæti. Fyrir mig kom sænskan fyrst. Íslenskan fylgdi
+á eftir af því að mig langaði að sjá hvaðan sænskan kemur, eins og ég skrifaði um í
+[[file:../2026-09-30-from-icelandic-notes-to-a-published-book/index.org][færslunni um bókina mína]]. Þýskan er þriðja hornið í þríhyrningnum og hún skýrir
+furðu margt um hin tvö.
+
+Þessi færsla leggur málin þrjú hlið við hlið. Í töflunum stendur íslenskan alltaf vinstra
+megin svo þú getir gengið út frá því sem þú kannt. Textinn er langur af ásettu ráði, en
+hver tafla er svo lítil að hægt er að lesa hana í einu augnaráði og ég segi í einföldum
+orðum hvað hún sýnir. Þú þarft ekki að kunna sænsku eða þýsku til að fylgja með.
+
+* Hvaðan málin þrjú koma
+
+Öll þrjú tilheyra germanska armi indóevrópsku málaættarinnar, sama armi og enska, hollenska
+og danska. Íslenska og sænska eru norrænar, afkomendur fornnorrænu, tungu víkinganna.
+Þýskan er vesturgermönsk, frændmál norrænu málanna og nær ensku og hollensku.
+
+Það sem gerðist næst er öll sagan. Íslenskan varð eftir þar sem hún var. Ísland byggðist á
+níundu og tíundu öld, mest frá Noregi, og lá síðan mjög lengi fjarri öllum öðrum. Málið
+breyttist minna en mál ættingjanna og ritmálið er enn vandlega varðveitt. Íslendingar geta
+enn lesið fornsögur með lítilli aðstoð. Þess vegna hefur íslenskan haldið svo miklu af
+fornnorrænni málfræði: föllunum, kynjunum þremur og fullum sagnendingum.
+
+Sænskan fór hina leiðina. Hún var í stöðugum samskiptum við nágrannana og missti flestar
+gömlu endingarnar á öldunum. Föllin hurfu af nafnorðunum, kynin urðu tvö í stað þriggja og
+sagnirnar hættu að beygjast eftir persónu. Sænskan fékk auk þess mikið af lánsorðum úr
+lágþýsku á tímum Hansakaupmanna við Eystrasalt. Þess vegna finnst okkur mörg sænsk
+hversdagsorð kunnugleg úr þýsku: /betala/ er /bezahlen/ og /handla/ er /handeln/.
+
+Þýskan er ekki norrænt mál, svo föll hennar og kyn koma úr hennar eigin grein. Hún missti
+þau aldrei og endaði, frá allt öðrum upphafspunkti, með málfræði sem líkist þeirri
+íslensku. Þess vegna finnst málin þrjú svo lík á sumum sviðum og svo ólík á öðrum. Og ólíkt
+norsku og dönsku er sænska ekki mál sem Íslendingur skilur af blaði án þess að læra hana.
+Hún er nógu skyld til að mikið sé kunnuglegt, en ekki nógu lík til að koma af sjálfu sér.
+
+* Orð sem þú getur nú þegar lesið
+
+Byrjum á orðaforðanum, því hann er ódýrasti ávinningurinn. Næstum allt í þessari töflu er
+hægt að giska á við fyrstu sýn.
+
+#+CAPTION: Tíu orð sem þú getur sennilega lesið nú þegar
+| Íslenska | Sænska | Þýska  |
+|----------+--------+--------|
+| hús      | hus    | Haus   |
+| bók      | bok    | Buch   |
+| vatn     | vatten | Wasser |
+| dagur    | dag    | Tag    |
+| nótt     | natt   | Nacht  |
+| hönd     | hand   | Hand   |
+| epli     | äpple  | Apfel  |
+| sól      | sol    | Sonne  |
+| fiskur   | fisk   | Fisch  |
+| góður    | god    | gut    |
+
+Fjölskylduorð eru góð önnur umferð, því þau eru meðal elstu orða hvers máls og breytast
+minnst.
+
+#+CAPTION: Fjölskyldan
+| Íslenska | Sænska | Þýska     |
+|----------+--------+-----------|
+| móðir    | mor    | Mutter    |
+| faðir    | far    | Vater     |
+| bróðir   | bror   | Bruder    |
+| systir   | syster | Schwester |
+| sonur    | son    | Sohn      |
+| dóttir   | dotter | Tochter   |
+
+Þegar þú hefur séð nokkra tugi slíkra orða sérðu að munurinn er ekki tilviljun.
+Íslenskan heldur oft endingu sem sænskan hefur misst, eins og =-ur= í /dagur/ og
+/fiskur/. Og nokkur samhljóð færast til eftir föstum reglum milli þýsku og norrænu
+málanna. Það tengist annarri hljóðskiptingu, sem aðeins háþýska fór í gegnum.
+
+#+CAPTION: Nokkrar reglulegar hljóðsamsvaranir
+| Mynstur             | Íslenska     | Sænska       | Þýska         |
+|---------------------+--------------+--------------+---------------|
+| þýskt z, norrænt t  | tíu, tveir   | tio, två     | zehn, zwei    |
+| þýskt ch, norrænt k | kirkja, vika | kyrka, vecka | Kirche, Woche |
+| þýskt d, íslenskt þ | þrír         | tre          | drei          |
+| þýskt pf, norrænt p | pund         | pund         | Pfund         |
+| þýskt ss, norrænt t | vatn         | vatten       | Wasser        |
+
+Línan fyrir /þrír/ er í uppáhaldi hjá mér. Sama gamla orðið birtist sem /tre/, /þrír/ og
+/drei/, með þremur ólíkum framhljóðum. Stafurinn =þ= er okkur kunnugur en hvorki
+sænska né þýska hafa hann. Sænskan skrifar einfalt =t= og þýskan =d=.
+
+Eftir dag eða tvo þar sem þú leitar að þessum breytingum er stór hluti orðaforðans hálflærður
+áður en þú hefur opnað kennslubók.
+
+* Hljóð og stafsetning
+
+Hér er mikilvægast það sem er nýtt fyrir íslensk eyru.
+
+Sænskan hefur stafina =å=, =ä= og =ö=. Þú þekkir =ö=, =ä= er svipað og =e= í /bretti/ og
+=å= hljómar eins og langt /o/ í /boð/. Sænska =y= samsvarar íslensku =y= eða =i= í framburði.
+Sænskan hefur líka tónhreim, orð eru borin fram með öðru af tveimur tónmynstrum og fáein
+orðapör greinast aðeins á tónnum. Flestir nemendur komast langt án hans. Alræmdasta hljóðið
+er =sj= í /sju/ (sjö), sem er ólíkt öllu í íslensku og skrifast á marga vegu. Mjúkt =tj=
+í /tjock/ er hins vegar nálægt íslensku /kj/ í /kjóll/.
+
+Þýskan hefur umlautin =ä=, =ö= og =ü= og bókstafinn =ß= sem er tvöfalt s. Þú þekkir =ö= og
+=ä= er borið fram eins og /e/. Þýskt =ü= samsvarar íslensku /y/. Sum tákn hljóma öðruvísi en
+á íslensku: =w= er borið fram sem /v/, =v= sem /f/ og =z= sem /ts/. Erfiðu hljóðin eru
+tvö afbrigði af =ch=. Á eftir fremra sérhljóði, eins og í /ich/, er það mjúkt hljóð nærri
+íslensku /hj/ í /hjá/. Á eftir aftara sérhljóði, eins og í /Buch/, er það hrjúfara hljóð
+aftar í hálsi, sem íslenska á ekki.
+
+Þú kannast við að áherslan er alltaf á fyrsta atkvæði. Í sænsku og þýsku er áhersla á
+fyrsta atkvæði algeng en ekki alltaf, því lánsorð hafa oft áherslu annars staðar.
+
+Góðu fréttirnar fyrir lesendur eru að stafsetningin er nokkuð regluleg í öllum þremur.
+Þegar þú kannt reglurnar geturðu lesið hvert orð rétt upphátt.
+
+* Kyn
+
+Þú þekkir kynin þrjú: karlkyn, kvenkyn og hvorugkyn. Þýskan hefur sömu þrjú. Sænskan hefur
+aðeins tvö, /en/ og /ett/, þar sem /en/ er það sem eftir varð þegar karlkyn og kvenkyn
+runnu saman.
+
+#+CAPTION: Kyn (m = karlkyn, f = kvenkyn, n = hvorugkyn)
+| Íslenska   | Sænska     | Þýska      |
+|------------+------------+------------|
+| hús (n)    | ett hus    | das Haus   |
+| vatn (n)   | ett vatten | das Wasser |
+| bók (f)    | en bok     | das Buch   |
+| sól (f)    | en sol     | die Sonne  |
+| hönd (f)   | en hand    | die Hand   |
+| dagur (m)  | en dag     | der Tag    |
+| fiskur (m) | en fisk    | der Fisch  |
+| epli (n)   | ett äpple  | der Apfel  |
+
+Hér er þægileg þumalputtaregla fyrir Íslendinga: Hvorugkyn í íslensku er yfirleitt /ett/ í
+sænsku, en karlkyn og kvenkyn eru yfirleitt /en/. Þetta stenst fyrir /hús/, /vatn/, /sól/,
+/hönd/, /dagur/ og /fiskur/. Þýskan er ekki eins traust leiðsögn. /Bók/ er kvenkyn í
+íslensku og /en bok/ í sænsku, sem passar, en þýska orðið /das Buch/ er hvorugkyn. Og
+/epli/ er hvorugkyn og /ett äpple/ í sænsku, en þýska orðið /der Apfel/ er karlkyn. Þar
+er íslenskan betri leiðarvísir að sænskunni en þýskan.
+
+Kynið skiptir máli því það breiðist út. Í öllum þremur málum fylgir greinir og lýsingarorð
+nafnorðinu, og í íslensku og þýsku gerir fornafnið sem kemur í stað þess það líka. Sá sem
+sleppir kyninu eyðir restinni af málinu í að laga það, svo það borgar sig að læra hvert
+nafnorð með greini frá upphafi, eins og þú gerir nú þegar.
+
+* Fleirtala
+
+Í fleirtölu eru málin ólíkust, því hvert hefur nokkur mynstur og enga eina reglu. Taflan
+sýnir eintölu og fleirtölu.
+
+#+CAPTION: Eintala og fleirtala
+| Íslenska        | Sænska         | Þýska          |
+|-----------------+----------------+----------------|
+| hús → hús       | hus → hus      | Haus → Häuser  |
+| bók → bækur     | bok → böcker   | Buch → Bücher  |
+| dagur → dagar   | dag → dagar    | Tag → Tage     |
+| epli → epli     | äpple → äpplen | Apfel → Äpfel  |
+| hönd → hendur   | hand → händer  | Hand → Hände   |
+| fiskur → fiskar | fisk → fiskar  | Fisch → Fische |
+
+Íslenskan dreifir fleirtölumyndum sínum á mörg mynstur eftir kyni og beygingarflokki.
+Sænskan hefur fimm: =-or=, =-ar=, =-er=, =-n= og engin breyting. Þýskan hefur =-e=, =-er=,
+=-(e)n= og =-s= og bætir oft við hljóðvarpi.
+
+Sérhljóðaskiptin í /bækur/, /böcker/ og /Bücher/ eru sameiginleg arfleifð. Öll þrjú
+málin höfðu einu sinni hljóðbreytingu sem litaði sérhljóð þegar tiltekin ending fylgdi, og
+það sem eftir stendur er annað sérhljóð í fleirtölu. Þú þekkir þetta sem hljóðvarp: /hönd/ og
+/hendur/, /fótur/ og /fætur/, og sama sést í /hand/ og /händer/ og /Hand/ og /Hände/.
+
+Ráð mitt er að læra fleirtöluna með nafnorðinu, eins og kynið. Það er engin stytting, en
+sameiginleg sérhljóðaskipti hjálpa þér að taka eftir mynstrinu þegar nýtt orð verður á
+vegi þínum.
+
+* Ákveðinn greinir
+
+Hér kannast þú við þig í sænsku. Íslenska og sænska setja ákveðna greininn aftan við
+nafnorðið. Þýskan setur sérstakt orð fyrir framan.
+
+#+CAPTION: „Hinn“ og „einn“
+| Íslenska  | Sænska  | Þýska    |
+|-----------+---------+----------|
+| húsið     | huset   | das Haus |
+| hundurinn | hunden  | der Hund |
+| hús       | ett hus | ein Haus |
+
+Íslenskan hefur ekkert orð yfir /einn/ í merkingunni óákveðinn greinir, bert nafnorð gegnir
+hlutverkinu. Sænskan og þýskan hafa óákveðinn greini.
+
+Sænskan hefur sérkenni sem hvorki íslenska né þýska eiga. Þegar lýsingarorð stendur fyrir
+framan nafnorð í ákveðinni mynd notar hún bæði sérstakt orð og endinguna: /det stora huset/.
+Í íslensku nægir lýsingarorðið og endingin, /stóra húsið/. Í þýsku nægir sérstaka orðið,
+/das große Haus/. Þrjár leiðir til að segja það sama, og hver þeirra er regluleg þegar maður
+hefur séð hana.
+
+* Lýsingarorð
+
+Lýsingarorð beygjast eftir nafnorðum í öllum þremur málum. Í eintölu fer myndin eftir kyni
+nafnorðsins.
+
+#+CAPTION: „Stór ...“ í nefnifalli
+| Íslenska    | Sænska        | Þýska            |
+|-------------+---------------+------------------|
+| stór hundur | en stor hund  | ein großer Hund  |
+| stór sól    | en stor sol   | eine große Sonne |
+| stórt hús   | ett stort hus | ein großes Haus  |
+
+Í sænsku og íslensku endar hvorugkynsmyndin á =-t=, /stort/ og /stórt/. Þýskan hefur =-es=,
+/großes/. Sameiginlega =-t= er meðal elstu hluta kerfisins.
+
+Íslenska og þýska hafa líka tvö kerfi lýsingarorðsendinga, sterkt og veikt. Veika beygingin
+kemur á eftir ákveðnum greini og sú sterka annars staðar. Þú sérð /stórt hús/ en /stóra
+húsið/, og þýskan gerir það sama með /ein großes Haus/ og /das große Haus/. Sænskan á
+einfaldaða útgáfu af sömu hugmynd þar sem munurinn er á /stor/ og /stora/.
+
+* Fornöfn og kurteisi
+
+Persónufornöfnin eru náskyld.
+
+#+CAPTION: Frumlagsmyndir fornafnanna
+| Íslenska | Sænska | Þýska |
+|----------+--------+-------|
+| ég       | jag    | ich   |
+| þú       | du     | du    |
+| hann     | han    | er    |
+| hún      | hon    | sie   |
+| við      | vi     | wir   |
+| þið      | ni     | ihr   |
+| þeir     | de     | sie   |
+
+Samskiptin eru ólík. Þýskan heldur enn í formlegt /Sie/ fyrir ókunnuga og á vinnustað og
+óformlegt /du/ fyrir vini. Sænskan lagði formlega ávarpið af með þéringarbyltingunni á
+sjöunda áratugnum og /du/ er nú notað við nær alla. Íslenskan átti aldrei formlegt ávarp
+í daglegu lífi, svo /þú/ gildir um alla, frá barni til forseta. Það er einu villuefni
+færra og gott dæmi um hvernig mál og samfélag hreyfast saman.
+
+* Föll
+
+Hér ert þú í sterkri stöðu. Íslenskan hefur fjögur föll: nefnifall, þolfall, þágufall og
+eignarfall. Þýskan hefur sömu fjögur. Endingarnar eru ólíkar en hugmyndin er sú sama: að
+merkja frumlag, andlag, óbeint andlag og eign á nafnorðinu sjálfu. Sænskan hefur gefið föllin
+upp á bátinn. Eftir standa eignar-=s= og nokkrar leifar í fornöfnunum, eins og /jag/ og /mig/
+eða /han/ og /honom/. Það er góð festa: Munurinn á /jag/ og /mig/ er í grunninn sá sami og á
+nefnifalli og þolfalli.
+
+#+CAPTION: „Hundur“ í föllunum fjórum
+| Fall       | Íslenska | Sænska   | Þýska      |
+|------------+----------+----------+------------|
+| Nefnifall  | hundur   | en hund  | der Hund   |
+| Þolfall    | hund     | en hund  | den Hund   |
+| Þágufall   | hundi    | en hund  | dem Hund   |
+| Eignarfall | hunds    | en hunds | des Hundes |
+
+Í íslensku beygjast líka ákveðnu myndirnar: /hundurinn/, /hundinn/, /hundinum/ og
+/hundsins/. Það er mikið að bera, en þú hefur nú þegar þá beygingarhugsun sem þarf til að
+skilja þýsku.
+
+Í daglegu máli koma föllin helst fram í forsetningum. Hver forsetning krefst ákveðins
+falls og maður verður að læra hvaða. Sama hugmynd gefur sömu niðurstöðu í þýsku og íslensku
+fyrir mörg algeng orð.
+
+#+CAPTION: Forsetningar og föll þeirra
+| Íslenska      | Sænska     | Þýska        |
+|---------------+------------+--------------|
+| með hundinum  | med hunden | mit dem Hund |
+| fyrir hundinn | för hunden | für den Hund |
+
+/Með/ stjórnar þágufalli í bæði íslensku og þýsku, þess vegna sérðu /dem/ og /hundinum/.
+/Fyrir/ í merkingunni til góða stjórnar þolfalli í báðum, þess vegna sérðu /den/ og
+/hundinn/. Sænskan hefur einfaldlega /hunden/ í hvert skipti og lætur lesandann ráða
+hlutverkið af orðaröðinni.
+
+* Sagnir
+
+Sænskar sagnir hafa eina og sömu nútíðarmynd fyrir allar persónur, og það er munaður sem
+hin málin tvö deila ekki. Íslenska og þýska breyta endingunni eftir því hver gerir. Sögnin
+/vera/ sýnir það greinilega.
+
+#+CAPTION: „Að vera“ í nútíð
+| Íslenska | Sænska | Þýska    |
+|----------+--------+----------|
+| ég er    | jag är | ich bin  |
+| þú ert   | du är  | du bist  |
+| hann er  | han är | er ist   |
+| við erum | vi är  | wir sind |
+| þið eruð | ni är  | ihr seid |
+| þeir eru | de är  | sie sind |
+
+Regluleg sögn hegðar sér eins. Hér er /lesa/.
+
+#+CAPTION: „Að lesa“ í nútíð
+| Íslenska  | Sænska    | Þýska     |
+|-----------+-----------+-----------|
+| ég les    | jag läser | ich lese  |
+| þú lest   | du läser  | du liest  |
+| hann les  | han läser | er liest  |
+| við lesum | vi läser  | wir lesen |
+| þið lesið | ni läser  | ihr lest  |
+| þeir lesa | de läser  | sie lesen |
+
+Séð frá íslensku er sænskan léttir og þýskan kunnugleg: Þú þarft bara að læra eina mynd í
+sænsku.
+
+Öll þrjú hafa líka sterkar sagnir sem breyta sérhljóðanum í þátíð í stað þess að bæta við
+endingu. Þú þekkir þetta sem hljóðskipti: /drekka, drakk, drukkið/. Germönsku málin eiga
+mörg sömu sagnirnar og röð sérhljóða er oftast sú sama.
+
+#+CAPTION: Þrjár sterkar sagnir (nafnháttur, þátíð, lýsingarháttur þátíðar)
+| Íslenska               | Sænska                 | Þýska                     |
+|------------------------+------------------------+---------------------------|
+| drekka, drakk, drukkið | dricka, drack, druckit | trinken, trank, getrunken |
+| gefa, gaf, gefið       | ge, gav, gett          | geben, gab, gegeben       |
+| syngja, söng, sungið   | sjunga, sjöng, sjungit | singen, sang, gesungen    |
+
+Núliðin tíð er mynduð með /hafa/ og lýsingarhætti í öllum þremur.
+
+#+begin_example
+Ég hef lesið bókina.
+Jag har läst boken.
+Ich habe das Buch gelesen.
+#+end_example
+
+Þýskan setur lýsingarháttinn aftast í setninguna en íslenska og sænska setja hann beint á
+eftir hjálparsögninni. Taktu líka eftir að íslenska og sænska setja ákveðna greininn aftan
+við nafnorðið.
+
+* Orðaröð
+
+Öll þrjú setja sögnina í annað sæti í aðalsetningu. Þú þekkir þetta: Ef setningin byrjar á
+einhverju öðru en frumlaginu, til dæmis tímaákvörðun, færist frumlagið aftur fyrir
+sögnina.
+
+#+begin_example
+Í dag les ég bók.
+Idag läser jag en bok.
+Heute lese ich ein Buch.
+#+end_example
+
+Spurningar og neitun eru líka áþekkar. Spurning myndast með því að setja sögnina fyrst og
+neitunarorðið kemur á eftir sögninni.
+
+#+begin_example
+Lest þú? Ég les ekki.
+Läser du? Jag läser inte.
+Liest du? Ich lese nicht.
+#+end_example
+
+Í aukasetningum fer þýskan sína eigin leið. Í setningu sem byrjar á orði eins og /af því
+að/ sendir þýskan sögnina aftast. Íslenska og sænska skilja hana eftir í miðjunni, svo þetta
+er eitthvað sem þarf að læra upp á nýtt ef þú lærir þýsku.
+
+#+begin_example
+Ég er heima af því að ég er að lesa bók.
+Jag stannar hemma eftersom jag läser en bok.
+Ich bleibe zu Hause, weil ich ein Buch lese.
+#+end_example
+
+Þýska setningin endar á /lese/ en hinar tvær setja sögnina beint á eftir frumlaginu. Ef þú
+lærir aðeins eina þýska orðaröðvenju skaltu velja þessa.
+
+* Samsett orð
+
+Öll þrjú líma saman orð til að búa til ný, og íslenskan er sérlega góð í því. Langt orð er
+oftast bara setning sem hægt er að taka í sundur.
+
+#+CAPTION: Samsett orð
+| Íslenska     | Sænska       | Þýska         |
+|--------------+--------------+---------------|
+| vatnsflaska  | vattenflaska | Wasserflasche |
+| bókabúð      | bokhandel    | Buchhandlung  |
+| sólgleraugu  | solglasögon  | Sonnenbrille  |
+| afmælisdagur | födelsedag   | Geburtstag    |
+
+Horfðu á límið. Í /vatnsflaska/ er =-s= í miðjunni, eignarfall af /vatn/. Sænska og þýska
+hafa aðrar samsetningar eða engar. Ef þú getur skipt samsettu orði í hluta þess geturðu
+oftast giskað á merkingu orðs sem þú hefur aldrei séð.
+
+Íslenskan býr líka til samsett orð þar sem önnur mál taka lán. Þú þekkir /tölva/, blöndu
+af /tala/ og /völva/, og /sími/, gamalt orð yfir þráð, og /skjár/. Sænskan segir /dator/ og
+/telefon/ og /skärm/, og þýskan /Computer/ eða /Rechner/. Þetta er það sem málnefndir og
+orðanefndir eru til, og mörg nýyrðin festast. Það er eitt af því sem sænskir og þýskir
+nemendur öfunda íslenskuna af og eitt af því sem gerir hana að lifandi máli.
+
+* Tölur
+
+Tölurnar frá einum til tíu kenna margt um fjölskylduna. Flestar eru auðþekkjanlega sama
+orðið þrisvar, og /einn/ er undantekningin því hvert mál hefur sína eigin mynd.
+
+#+CAPTION: Einn til tíu
+| Tala | Íslenska | Sænska | Þýska  |
+|------+----------+--------+--------|
+| 1    | einn     | ett    | eins   |
+| 2    | tveir    | två    | zwei   |
+| 3    | þrír     | tre    | drei   |
+| 4    | fjórir   | fyra   | vier   |
+| 5    | fimm     | fem    | fünf   |
+| 6    | sex      | sex    | sechs  |
+| 7    | sjö      | sju    | sieben |
+| 8    | átta     | åtta   | acht   |
+| 9    | níu      | nio    | neun   |
+| 10   | tíu      | tio    | zehn   |
+
+Í íslensku breytast fyrstu fjórar tölurnar eftir kyni og falli. Það er eini staðurinn í
+töflunni þar sem íslenskan er greinilega erfiðari, og þú þekkir hugmyndina nú þegar úr
+/einn, ein, eitt/.
+
+* Vikudagar
+
+Vikudagarnir eru lítil sögustund og málin þrjú segja mismunandi hluta hennar. Þessi
+færsla birtist á þriðjudegi, svo ég byrja þar.
+
+#+CAPTION: Vikudagarnir
+| Íslenska     | Sænska  | Þýska      |
+|--------------+---------+------------|
+| mánudagur    | måndag  | Montag     |
+| þriðjudagur  | tisdag  | Dienstag   |
+| miðvikudagur | onsdag  | Mittwoch   |
+| fimmtudagur  | torsdag | Donnerstag |
+| föstudagur   | fredag  | Freitag    |
+| laugardagur  | lördag  | Samstag    |
+| sunnudagur   | söndag  | Sonntag    |
+
+Sænskan varðveitir gömlu guðina. /Tisdag/ kemur af Tý, /onsdag/ af Óðni, /torsdag/ af Þór og
+/fredag/ af Frigg. Í þýsku eru líka nokkrir: /Dienstag/ rekur uppruna sinn til stríðsguðsins
+Týs, /Donnerstag/ er dagur Donars, sem er þýska nafnið á Þór, og /Freitag/ er dagur Friggjar.
+Íslenskan lagði guðina að mestu af. /Þriðjudagur/ er þriðji dagurinn og /fimmtudagur/ sá
+fimmti, taldir frá sunnudegi. Þýskan gerði svipað með /Mittwoch/, miðja vikunnar, og
+íslenska /miðvikudagur/ er sama hugmynd. Bæði norrænu málin kenna laugardaginn við þvott,
+því /laug/ þýðir bað eða laug, svo /laugardagur/ og /lördag/ eru þvottadagurinn. Þýska
+/Samstag/ rekur uppruna sinn um grísku og latínu til hvíldardagsins.
+
+* Stuttur texti á öllum þremur
+
+Hér er stuttur texti á öllum þremur málum, með íslensku fyrst. Lestu hann einu sinni fyrir
+merkinguna og einu sinni fyrir muninn.
+
+#+begin_example
+Í dag er ég heima. Það er kalt og sólin er lág á lofti. Ég á stóra bók og
+heitan kaffibolla. Hundurinn sefur við dyrnar. Á morgun ætla ég að klára
+bókina.
+
+Idag stannar jag hemma. Det är kallt, och solen står lågt. Jag har en stor bok
+och en varm kopp kaffe. Hunden sover vid dörren. I morgon ska jag läsa klart
+boken.
+
+Heute bleibe ich zu Hause. Es ist kalt, und die Sonne steht tief. Ich habe ein
+großes Buch und eine heiße Tasse Kaffee. Der Hund schläft an der Tür. Morgen
+lese ich das Buch zu Ende.
+#+end_example
+
+Það er margt að finna í fimm stuttum setningum. Öll þrjú byrja fyrstu setninguna á
+/í dag/ og setja sögnina strax á eftir, sem er annars-sætis-reglan frá því áðan. Hundurinn
+er /hundurinn/, /hunden/ og /der Hund/, það er að segja ákveðinn greinir sem ending eða
+sem sérstakt orð. Stóra bókin er /stóra bók/, /en stor bok/ og /ein großes Buch/, og þú sérð
+lýsingarorðið laga sig að nafnorðinu: þolfallsendingu kvenkyns í íslensku, grunnmyndina
+/stor/ í sænsku og hvorugkynsendingu í þýsku.
+
+Dyrnar eru besta dæmið um föllin. Í íslensku setur /við dyrnar/ nafnorðið í þolfall, í
+sænsku er /vid dörren/ óbreytt og í þýsku setur /an der Tür/ það í þágufall. Þetta er
+sama hugmyndin sögð á þrjá vegu sem málin leyfa: sem ending í íslensku, sem breyttur
+greinir í þýsku og alls ekki í sænsku.
+
+Að lokum má sjá hvernig síðasta setningin skipuleggur framtíðina. Íslenskan segir /ætla
+að/, sænskan segir /ska/ sem svipar til ensku /shall/ og þýskan notar einfaldlega nútíð með
+/morgen/. Hvert mál velur sína leið til að tala um framtíðina.
+
+* Algengar setningar
+
+Stutt safn setninga nægir til að sýna hvernig málin þrjú finnast í notkun.
+
+#+CAPTION: Algeng orðasambönd
+| Íslenska        | Sænska              | Þýska                 |
+|-----------------+---------------------+-----------------------|
+| Halló           | Hej                 | Hallo                 |
+| Góðan daginn    | God morgon          | Guten Morgen          |
+| Takk            | Tack                | Danke                 |
+| Já              | Ja                  | Ja                    |
+| Nei             | Nej                 | Nein                  |
+| Ég skil ekki    | Jag förstår inte    | Ich verstehe nicht    |
+| Talar þú ensku? | Pratar du engelska? | Sprichst du Englisch? |
+| Skál            | Skål                | Prost                 |
+
+/Skál/ og /Skål/ eru sama orðið, nefnilega ílátið sem drukkið var úr. Þjóðverjar segja
+/Prost/ í staðinn. Íslenska /Góðan daginn/ er í þolfalli, eins og sagt væri /ég óska þér
+góðs dags/ og fyrri hlutinn felldur burt. Þýska /Guten Morgen/ gerir hið sama með sinni
+eigin þolfallsmynd.
+
+* Falskir vinir
+
+Sum orð líta eins út en þýða ólíkt. Þessi þrjú er gott að þekkja.
+
+#+CAPTION: Þrír falskir vinir
+| Orð   | Íslenska         | Sænska                       | Þýska          |
+|-------+------------------+------------------------------+----------------|
+| gift  | gift: giftur     | gift: giftur, eitur          | Gift: eitur    |
+| rólegur | rólegur: rólegur | rolig: skemmtilegur, fyndinn | ruhig: rólegur |
+| fast  | fastur: fastur   | fast: fastur, þótt           | fast: næstum   |
+
+Fyrsta er það fræga. /Gift/ þýðir /giftur/ í íslensku, eitur í þýsku og sænskan á báðar
+merkingarnar. Það er auðvelt að halda að maður skilji og þar byrja vandræðin.
+
+Annað er gildra, því íslenska orðið /rólegur/ lítur næstum eins út og sænska /rolig/ en
+þýðir allt annað. /Rolig/ er skemmtilegur eða fyndinn, ekki rólegur. Rólegt kvöld heitir
+/lugn/ í sænsku. Og /fast/ er ólíkt í hverju máli: Í þýsku þýðir það /næstum/, svo /fast fertig/
+er /næstum búinn/, í sænsku er það samtenging sem þýðir /þótt/ og í íslensku lýsingarorð
+sem þýðir /fastur/.
+
+* Að nota eitt mál til að læra annað
+
+Nokkrar venjur sem leiða af þessu öllu.
+
+1. Leitaðu að skyldu orði áður en þú lærir nýtt utan að. Oft er eitt til.
+2. Giskaðu á kyn í sænsku út frá íslensku. Þýskan bregst oftar.
+3. Notaðu fallatilfinninguna. Hver sem kann íslenska beygingu á þegar grindina fyrir
+   þýsku og forsetningar stjórna oft sama falli.
+4. Hafðu myndirnar þrjár saman. Ef þú heldur glósur skaltu skrifa þær í sömu færslu, því
+   mynstrin sjást þegar orðin standa hlið við hlið.
+5. Líttu á undantekningarnar sem gagnlega hlutann. /Bók/ og /epli/ hér að ofan eru þar
+   sem málin fóru sínar eigin leiðir og þær man maður.
+6. Segðu þrjár útgáfur setningar upphátt, hverja á eftir annarri. Eyrað tekur eftir
+   sameiginlegum hljómi fyrr en augað.
+7. Farðu varlega með falska vini og skrifaðu hvern niður um leið og hann gabbar þig í
+   fyrsta sinn.
+
+Ef þú vilt eitthvað til að æfa þig á eru hér þrjú lítil verkefni.
+
+- Veldu tíu íslensk nafnorð og giskaðu á kyn þeirra í sænsku og þýsku. Athugaðu svo svarið
+  og haltu strikalista.
+- Taktu setninguna /Ég hef lesið bókina/ og skrifaðu hana upp á hverju máli með öðru
+  nafnorði, til dæmis /eplið/ eða /sólin/. Fylgstu með hvernig greinir og fall breytast.
+- Veldu íslenskt samsett orð og reyndu að smíða sænsku og þýsku útgáfuna úr hlutum áður en
+  þú flettir upp.
+
+Ekkert af þessu tekur meira en tíu mínútur og hvert kennir þér eitthvað um öll málin þrjú í
+einu.
+
+* Hvernig þetta lítur út frá íslensku
+
+Fyrir Íslending er áhugaverðast hvað sænskan og þýskan sýna um okkar eigið mál. Við tökum föllin og kynin sem sjálfsagðan hlut, en í sænsku sér maður hvernig mál getur litið út án þeirra og í þýsku hvernig það getur haldið þeim eftir allt annarri leið. Þegar maður sér að sænskan þarf enga fallendingu á nafnorðum en notar orðaröð og forsetningar í staðinn, skilur maður betur hvers vegna orðaröðin í íslensku er sveigjanlegri en í hinum málunum. Föllin bera hlutverkið, svo orðin geta skipt um sæti.
+
+Annað sem vekur athygli er hve oft íslenskan á eigið orð þar sem hin málin hafa tökuorð. Við segjum /tölva/ og /sími/, en sænskan segir /dator/ í fyrra tilvikinu og þýskan /Computer/. Það er ekki tilviljun heldur stefna, og hún er hluti af ástæðunni fyrir því að íslenskur orðaforði er svo gagnsær. Sá sem kann hlutana skilur oft heildina, alveg eins og í þýskum samsetningum.
+
+Að lokum er gagnlegt að muna að sænskan er ekki einfaldari í öllum atriðum. Hún hefur tónhreim sem íslenska hefur ekki, og hún á fleiri fleirtölumynstur en margir búast við. Þýskan er heldur ekki bara íslenska með öðrum endingum. Hún hefur sínar eigin reglur um greini, orðaröð í aukasetningum og kurteisisform. Það er best að líta á málin þrjú sem þrjár ólíkar lausnir á sama gamla vandamáli, frekar en sem eitt mál í þremur búningum.
+
+* Hvað málin þrjú eiga sameiginlegt
+
+Þegar málin þrjú eru lögð hlið við hlið gæti maður búist við lista yfir mun. Það sem
+sker í augun er hve mikið þau eiga sameiginlegt og hve mikið af ágreiningnum snýst um það
+hvaða forna einkenni hvert þeirra hélt.
+
+Íslenskan er málið sem sýnir hvað sænskan átti áður. Hún hefur enn föllin, kynin þrjú og
+allar sagnendingarnar, og að lesa hana er eins og að sjá eldri útgáfu af sænsku. Sænskan
+sýnir hve langt mál getur einfaldast og samt virkað. Þýskan liggur handan hafsins og sýnir
+sömu hugmyndir sem koma fram á annarri leið, og hún gefur dæmin sem gera íslenska málfræði
+minna framandi.
+
+Ef þú kannt eitt þeirra eru hin tvö ókeypis hjálp. Ef þú lærir þau öll þrjú geturðu notað
+þau til að gera hvert um sig ögn auðveldara en það væri eitt og sér.

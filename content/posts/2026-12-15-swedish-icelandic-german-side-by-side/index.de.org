@@ -1,0 +1,592 @@
+#+TITLE: Schwedisch, Isländisch und Deutsch im Vergleich
+#+SUBTITLE: Drei germanische Sprachen und was jede anders macht
+#+DATE: <2026-12-15 09:00>
+#+TIMEZONE: America/Port_of_Spain
+#+LANGUAGE: de
+#+OPTIONS: toc:nil num:nil
+#+FILETAGS: :language-learning:swedish:icelandic:german:
+#+HERO: banner.de.svg
+#+HERO_ALT: Dunkles Banner mit dem Text „Schwedisch, Isländisch und Deutsch“ über den bernsteinfarbenen Wörtern hus, hús und Haus
+#+DESCRIPTION: Ein ausführlicher Vergleich aus deutscher Sicht: Wie viel Schwedisch und Isländisch man mit Deutsch schon im Gepäck hat, wo die Sprachen auseinandergehen und welche falschen Freunde lauern.
+
+Wer Deutsch spricht, hat bei Schwedisch und Isländisch einen größeren Vorsprung, als
+man denkt. Die drei Sprachen sind eng verwandt, und vieles, was an den beiden anderen
+fremd wirkt, kennt man aus dem eigenen Deutsch: drei Genera, vier Kasus, Verben mit
+Personenendungen, das Verb an zweiter Stelle. Bei mir kam Schwedisch zuerst, und
+Isländisch folgte, weil ich wissen wollte, woher das Schwedische kommt, wie ich im
+[[file:../2026-09-30-from-icelandic-notes-to-a-published-book/index.org][Beitrag über mein Buch]] erzählt habe. Deutsch ist die dritte Ecke des Dreiecks, und es
+erklärt erstaunlich viel über die beiden anderen.
+
+Dieser Beitrag legt die drei nebeneinander. In den Tabellen steht das Deutsche immer
+links, damit du von dem ausgehen kannst, was du schon weißt. Der Text ist mit Absicht
+lang, aber jede Tabelle ist klein genug, um sie auf einen Blick zu lesen, und ich sage
+jeweils in einfachen Worten, was sie zeigt. Du musst weder Schwedisch noch Isländisch
+können, um zu folgen.
+
+* Woher die drei kommen
+
+Alle drei gehören zum germanischen Zweig der indoeuropäischen Sprachfamilie, zu
+demselben Zweig wie Englisch, Niederländisch und Dänisch. Schwedisch und Isländisch
+sind nordgermanisch, also Nachfahren des Altnordischen, der Sprache der Wikinger.
+Deutsch ist westgermanisch. Es ist ein Vetter der nordischen Sprachen und enger mit
+Englisch und Niederländisch verwandt.
+
+Was danach mit den Sprachen geschah, ist die ganze Geschichte. Das Isländische blieb,
+wo es war. Island wurde im neunten und zehnten Jahrhundert besiedelt, überwiegend von
+Norwegen aus, und lag dann sehr lange weit weg von allen anderen. Die Sprache
+veränderte sich weniger als die ihrer Verwandten, und die Schriftsprache wird bis heute
+sorgfältig gepflegt. Isländer können mittelalterliche Sagas mit etwas Hilfe noch
+lesen. Deshalb hat das Isländische so viel von der altnordischen Grammatik behalten:
+die Kasus, die drei Genera und die vollen Verbendungen.
+
+Das Schwedische ging den anderen Weg. Es blieb im Austausch mit seinen Nachbarn und
+streifte im Lauf der Jahrhunderte die meisten alten Endungen ab. Die Kasus beim
+Substantiv verschwanden, aus drei Genera wurden zwei, und die Verben hörten auf, sich
+nach der Person zu richten. Dazu kamen viele Lehnwörter aus dem Niederdeutschen, als
+Kaufleute der Hanse rund um die Ostsee unterwegs waren. Deshalb klingt manches
+schwedische Alltagswort so vertraut: /betala/ ist unser /bezahlen/, /handla/ unser
+/handeln/.
+
+Das Deutsche ist keine nordische Sprache, seine Kasus und Genera stammen also aus dem
+eigenen Zweig. Es hat sie nie verloren und ist von einem ganz anderen Ausgangspunkt
+aus bei einer Grammatik gelandet, die der isländischen ähnelt. Deshalb fühlen sich die
+drei in mancher Hinsicht so ähnlich an und in anderer so verschieden.
+
+* Wörter, die du schon lesen kannst
+
+Am Anfang steht der Wortschatz, denn er bringt am schnellsten Gewinn. Fast alles in
+dieser Tabelle kann man als Deutschsprachiger beim ersten Hinsehen erraten.
+
+#+CAPTION: Zehn Wörter, die du wahrscheinlich schon lesen kannst
+| Deutsch | Schwedisch | Isländisch |
+|---------+------------+------------|
+| Haus    | hus        | hús        |
+| Buch    | bok        | bók        |
+| Wasser  | vatten     | vatn       |
+| Tag     | dag        | dagur      |
+| Nacht   | natt       | nótt       |
+| Hand    | hand       | hönd       |
+| Apfel   | äpple      | epli       |
+| Sonne   | sol        | sól        |
+| Fisch   | fisk       | fiskur     |
+| gut     | god        | góður      |
+
+Familienwörter sind eine gute zweite Runde, denn sie gehören zu den ältesten Wörtern
+jeder Sprache und verändern sich am wenigsten.
+
+#+CAPTION: Die Familie
+| Deutsch   | Schwedisch | Isländisch |
+|-----------+------------+------------|
+| Mutter    | mor        | móðir      |
+| Vater     | far        | faðir      |
+| Bruder    | bror       | bróðir     |
+| Schwester | syster     | systir     |
+| Sohn      | son        | sonur      |
+| Tochter   | dotter     | dóttir     |
+
+Hat man ein paar Dutzend solcher Wörter gesehen, merkt man, dass die Unterschiede nicht
+zufällig sind. Das Isländische behält oft eine Endung, die das Schwedische abgelegt
+hat, etwa das =-ur= bei /dagur/ und /fiskur/. Und zwischen dem Deutschen und den
+nordischen Sprachen verschieben sich einige Konsonanten nach festen Regeln. Das
+hängt mit der Zweiten Lautverschiebung zusammen, die man aus dem Sprachunterricht
+kennt: Das Hochdeutsche hat sie mitgemacht, die nordischen Sprachen nicht.
+
+#+CAPTION: Einige regelmäßige Lautentsprechungen
+| Muster                  | Deutsch       | Schwedisch   | Isländisch   |
+|-------------------------+---------------+--------------+--------------|
+| deutsch z, nordisch t   | zehn, zwei    | tio, två     | tíu, tveir   |
+| deutsch ch, nordisch k  | Kirche, Woche | kyrka, vecka | kirkja, vika |
+| deutsch d, isländisch þ | drei          | tre          | þrír         |
+| deutsch pf, nordisch p  | Pfund         | pund         | pund         |
+| deutsch ss, nordisch t  | Wasser        | vatten       | vatn         |
+
+Die Zeile für /drei/ gefällt mir am besten. Dasselbe alte Wort erscheint als /tre/,
+/þrír/ und /drei/, mit drei verschiedenen Anlauten. Der isländische Buchstabe =þ=,
+Thorn genannt, steht für den Laut am Anfang des englischen /thing/. Im Deutschen gibt es
+ihn nicht, und das Schwedische schreibt dafür ein einfaches =t=.
+
+Wer ein, zwei Tage lang auf diese Verschiebungen achtet, hat einen großen Teil des
+Wortschatzes schon halb gelernt, bevor er ein Lehrbuch aufschlägt.
+
+* Laute und Schreibung
+
+Hier ist das Wichtigste das, was für deutsche Ohren neu ist.
+
+Das Schwedische ergänzt das Alphabet um =å=, =ä= und =ö=. Das =ö= und das =ä= kennst du,
+das =å= klingt wie das lange /o/ in /Boot/. Dem deutschen =ü= entspricht im Schwedischen
+das =y=. Außerdem hat Schwedisch einen Tonakzent. Viele Wörter werden mit einer von
+zwei Melodien gesprochen, und ein paar Wortpaare unterscheiden sich nur in dieser
+Melodie. Die meisten Lernenden kommen lange ohne sie aus. Der berüchtigte Laut ist das
+=sj= in /sju/ (sieben), das es im Deutschen nicht gibt und das mit mehreren
+Schreibungen auftritt. Das weiche =ch= in deutsch /ich/ liegt dagegen nah am schwedischen
+=tj= in /tjock/.
+
+Das Isländische hat den größten Satz an Sonderbuchstaben. Die Vokale mit Akzent sind
+lang oder diphthongisch: =á= klingt wie /au/ in /Haus/, =æ= wie /ai/ in /Mai/. Dazu
+kommen =ö= wie im Deutschen und zwei Buchstaben, die das Englische aufgegeben hat, =þ=
+(Thorn) und =ð= (Eth). Thorn ist das stimmlose /th/ von englisch /thing/, Eth das
+stimmhafte /th/ von /this/. Ein paar Eigenheiten überraschen Lernende: Das doppelte
+=ll= klingt wie /tl/, sodass /fjall/ (Berg) fast wie /fjatl/ klingt. In den meisten
+Dialekten wird =hv= wie /kv/ gesprochen. Und in einem Wort wie /hattur/ (Hut) geht dem
+Doppelkonsonanten ein kleiner Hauch voraus. Tröstlich ist, dass die Betonung immer auf
+der ersten Silbe liegt, wie bei den meisten deutschen Wörtern.
+
+Für Lesende gibt es eine gute Nachricht: Die Schreibung ist in allen dreien ziemlich
+regelmäßig. Wer die Regeln kennt, kann jedes Wort richtig vorlesen.
+
+* Genus
+
+Du kennst drei Genera: maskulin, feminin, neutral. Das Isländische hat dieselben drei.
+Das Schwedische hat nur zwei, /en/ und /ett/, wobei /en/ das ist, was von Maskulinum und
+Femininum übrig blieb, als sie zusammenfielen.
+
+#+CAPTION: Genus (m = maskulin, f = feminin, n = neutral)
+| Deutsch    | Schwedisch | Isländisch |
+|------------+------------+------------|
+| das Haus   | ett hus    | hús (n)    |
+| das Wasser | ett vatten | vatn (n)   |
+| das Buch   | en bok     | bók (f)    |
+| die Sonne  | en sol     | sól (f)    |
+| die Hand   | en hand    | hönd (f)   |
+| der Tag    | en dag     | dagur (m)  |
+| der Fisch  | en fisk    | fiskur (m) |
+| der Apfel  | ett äpple  | epli (n)   |
+
+Für Deutschsprachige gibt es eine bequeme Faustregel: Neutra sind im Schwedischen
+meistens /ett/, Maskulina und Feminina meistens /en/. Das stimmt bei /Haus/, /Wasser/,
+/Sonne/, /Hand/, /Tag/ und /Fisch/. Es stimmt nicht bei /Buch/, das im Deutschen neutral
+ist, im Schwedischen aber /en bok/ heißt, und bei /Apfel/, das im Deutschen maskulin
+ist, im Schwedischen aber /ett äpple/. Die Ausnahmen lassen sich mit dem Isländischen
+auflösen. Dort ist /bók/ feminin und /epli/ neutral, und damit passt die Regel wieder.
+Das Isländische ist in dieser Hinsicht der verlässlichere Wegweiser für das
+Schwedische als das Deutsche.
+
+Das Genus ist wichtig, weil es sich ausbreitet. In allen drei Sprachen richten sich
+Artikel und Adjektiv nach dem Substantiv, und im Isländischen und Deutschen tut das
+auch das Pronomen, das dafür steht. Wer das Genus ignoriert, verbringt den Rest der
+Sprache damit, es zu reparieren. Deshalb lohnt es sich, jedes Substantiv von Anfang an
+mit seinem Artikel zu lernen, so wie du es vom Deutschen gewohnt bist.
+
+* Plural
+
+Beim Plural gehen die Sprachen am weitesten auseinander, weil jede mehrere Muster hat
+und keine einzige Regel. Die Tabelle zeigt jeweils Singular und Plural.
+
+#+CAPTION: Singular und Plural
+| Deutsch        | Schwedisch     | Isländisch      |
+|----------------+----------------+-----------------|
+| Haus → Häuser  | hus → hus      | hús → hús       |
+| Buch → Bücher  | bok → böcker   | bók → bækur     |
+| Tag → Tage     | dag → dagar    | dagur → dagar   |
+| Apfel → Äpfel  | äpple → äpplen | epli → epli     |
+| Hand → Hände   | hand → händer  | hönd → hendur   |
+| Fisch → Fische | fisk → fiskar  | fiskur → fiskar |
+
+Schwedisch hat fünf Hauptmuster für den Plural: =-or=, =-ar=, =-er=, =-n= und keine
+Veränderung. Das Isländische verteilt seine Plurale je nach Genus und Form des
+Substantivs auf noch mehr Muster. Das Deutsche kennt =-e=, =-er=, =-(e)n=, =-s= und oft
+einen Umlaut.
+
+Der Vokalwechsel in /Bücher/, /böcker/ und /bækur/ ist ein gemeinsames Erbe. Alle drei
+Sprachen hatten einmal einen Lautwandel, der einen Vokal färbte, wenn eine bestimmte
+Endung folgte. Was davon übrig blieb, ist ein anderer Vokal im Plural, bei /Hand/ und
+/Hände/ genauso wie bei /hand/ und /händer/ oder /hönd/ und /hendur/. Den Umlaut, den
+du aus dem Deutschen kennst, siehst du hier also in den nordischen Sprachen wieder.
+
+Mein Rat ist, den Plural zusammen mit dem Substantiv zu lernen, wie das Genus. Eine
+Abkürzung gibt es nicht, aber die gemeinsamen Vokalwechsel helfen, das Muster zu
+bemerken, wenn man ein neues Wort trifft.
+
+* Der bestimmte Artikel
+
+Hier trennen sich die Wege. Das Deutsche stellt den bestimmten Artikel als eigenes Wort
+davor. Schwedisch und Isländisch hängen ihn hinten an das Substantiv.
+
+#+CAPTION: „Der“ und „ein“
+| Deutsch  | Schwedisch | Isländisch |
+|----------+------------+------------|
+| das Haus | huset      | húsið      |
+| der Hund | hunden     | hundurinn  |
+| ein Haus | ett hus    | hús        |
+
+Das Isländische hat kein Wort für /ein/ oder /eine/, ein bloßes Substantiv übernimmt die
+Aufgabe. Schwedisch hat einen unbestimmten Artikel, so wie Deutsch.
+
+Das Schwedische bringt eine Besonderheit mit. Steht ein Adjektiv vor einem bestimmten
+Substantiv, benutzt es sowohl ein eigenes Artikelwort als auch die Endung: Aus /das
+große Haus/ wird /det stora huset/. Das Isländische braucht nur Adjektiv und Endung,
+/stóra húsið/. Drei Arten, dasselbe zu sagen, und jede ist regelmäßig, wenn man sie
+einmal gesehen hat.
+
+* Adjektive
+
+Auch die Adjektive kennst du: Sie richten sich in Genus, Kasus und Zahl nach dem
+Substantiv. Im Singular hängt die Form vom Genus ab.
+
+#+CAPTION: „Ein großer ...“ im Nominativ
+| Deutsch          | Schwedisch    | Isländisch  |
+|------------------+---------------+-------------|
+| ein großer Hund  | en stor hund  | stór hundur |
+| eine große Sonne | en stor sol   | stór sól    |
+| ein großes Haus  | ett stort hus | stórt hús   |
+
+Im Schwedischen und Isländischen endet die neutrale Form auf =-t=, /stort/ und /stórt/.
+Das Deutsche hat =-es=, /großes/. Das gemeinsame =-t= gehört zu den ältesten Teilen des
+Systems.
+
+Die Unterscheidung in starke und schwache Endungen kennst du aus dem Deutschen: Nach
+dem bestimmten Artikel stehen die schwachen, sonst die starken, also /ein großes Haus/,
+aber /das große Haus/. Das Isländische macht genau dasselbe mit /stórt hús/ und /stóra
+húsið/. Beim Schwedischen ist daran nur eine vereinfachte Fassung übrig.
+
+* Pronomen und Höflichkeit
+
+Die Personalpronomen sind enge Vettern.
+
+#+CAPTION: Die Subjektpronomen
+| Deutsch | Schwedisch | Isländisch |
+|---------+------------+------------|
+| ich     | jag        | ég         |
+| du      | du         | þú         |
+| er      | han        | hann       |
+| sie     | hon        | hún        |
+| wir     | vi         | við        |
+| ihr     | ni         | þið        |
+| sie     | de         | þeir       |
+
+Im Umgang ist der Unterschied größer. Du kennst das Nebeneinander von /du/ und /Sie/.
+Das Schwedische hat die förmliche Anrede im zwanzigsten Jahrhundert abgelegt, und /du/
+wird dort mit fast allen gebraucht, auch mit dem Chef. Das Isländische kannte im Alltag
+nie ein förmliches /Sie/, also gilt /þú/ für alle, vom Kind bis zur Präsidentin. Das ist
+eine Fehlerquelle weniger und ein gutes Beispiel dafür, wie Sprache und Gesellschaft
+sich gemeinsam bewegen.
+
+* Kasus
+
+Hier hast du den größten Vorsprung. Das Isländische hat dieselben vier Kasus wie das
+Deutsche: Nominativ, Akkusativ, Dativ und Genitiv. Die Endungen sind andere, aber die
+Idee ist dieselbe: Subjekt, Objekt, indirektes Objekt und Besitz werden am Substantiv
+markiert. Das Schwedische hat die Kasus beim Substantiv aufgegeben. Übrig sind das
+possessive =-s= und ein paar Spuren bei den Pronomen, etwa /jag/ und /mig/ oder /han/ und
+/honom/.
+
+#+CAPTION: „Hund“ in vier Kasus
+| Kasus     | Deutsch    | Schwedisch | Isländisch |
+|-----------+------------+------------+------------|
+| Nominativ | der Hund   | en hund    | hundur     |
+| Akkusativ | den Hund   | en hund    | hund       |
+| Dativ     | dem Hund   | en hund    | hundi      |
+| Genitiv   | des Hundes | en hunds   | hunds      |
+
+Im Isländischen werden auch die bestimmten Formen dekliniert: /hundurinn/, /hundinn/,
+/hundinum/ und /hundsins/. Das ist viel zu tragen, aber wer die deutsche Deklination
+beherrscht, hat dafür schon das Gerüst.
+
+Im Alltag zeigen sich die Kasus vor allem bei den Präpositionen. Jede Präposition
+verlangt einen bestimmten Kasus, und man muss lernen, welchen. Bei vielen häufigen
+Wörtern ergibt dieselbe Idee im Deutschen und im Isländischen dasselbe Ergebnis.
+
+#+CAPTION: Präpositionen und ihre Kasus
+| Deutsch      | Schwedisch | Isländisch    |
+|--------------+------------+---------------|
+| mit dem Hund | med hunden | með hundinum  |
+| für den Hund | för hunden | fyrir hundinn |
+
+/Mit/ verlangt im Deutschen wie im Isländischen den Dativ, deshalb sieht man /dem/ und
+/hundinum/. /Für/ verlangt in beiden den Akkusativ, deshalb sieht man /den/ und
+/hundinn/. Das Schwedische hat jedes Mal einfach /hunden/ und überlässt es dem Leser,
+die Rolle aus der Wortstellung zu erschließen.
+
+* Verben
+
+Im Schwedischen gibt es für jede Person dieselbe Präsensform. Isländisch und Deutsch
+ändern die Endung, je nachdem, wer handelt. Das Verb /sein/ zeigt es deutlich.
+
+#+CAPTION: „Sein“ im Präsens
+| Deutsch  | Schwedisch | Isländisch |
+|----------+------------+------------|
+| ich bin  | jag är     | ég er      |
+| du bist  | du är      | þú ert     |
+| er ist   | han är     | hann er    |
+| wir sind | vi är      | við erum   |
+| ihr seid | ni är      | þið eruð   |
+| sie sind | de är      | þeir eru   |
+
+Ein regelmäßiges Verb verhält sich genauso. Hier ist /lesen/.
+
+#+CAPTION: „Lesen“ im Präsens
+| Deutsch   | Schwedisch | Isländisch |
+|-----------+------------+------------|
+| ich lese  | jag läser  | ég les     |
+| du liest  | du läser   | þú lest    |
+| er liest  | han läser  | hann les   |
+| wir lesen | vi läser   | við lesum  |
+| ihr lest  | ni läser   | þið lesið  |
+| sie lesen | de läser   | þeir lesa  |
+
+Aus deutscher Sicht ist das Isländische also vertrautes Gelände und das Schwedische eine
+Erleichterung: Man muss nur eine einzige Form lernen.
+
+Alle drei haben außerdem starke Verben, die in der Vergangenheit den Vokal wechseln,
+statt eine Endung anzuhängen. Du kennst das als Ablaut: /trinken, trank, getrunken/. Die
+germanischen Sprachen teilen viele derselben Verben, und die Vokalfolge ist meistens
+dieselbe.
+
+#+CAPTION: Drei starke Verben (Infinitiv, Präteritum, Partizip)
+| Deutsch                   | Schwedisch             | Isländisch             |
+|---------------------------+------------------------+------------------------|
+| trinken, trank, getrunken | dricka, drack, druckit | drekka, drakk, drukkið |
+| geben, gab, gegeben       | ge, gav, gett          | gefa, gaf, gefið       |
+| singen, sang, gesungen    | sjunga, sjöng, sjungit | syngja, söng, sungið   |
+
+Das Perfekt wird in allen dreien mit /haben/ und einem Partizip gebildet.
+
+#+begin_example
+Ich habe das Buch gelesen.
+Jag har läst boken.
+Ég hef lesið bókina.
+#+end_example
+
+Das Deutsche stellt das Partizip ganz ans Ende des Satzes, die anderen beiden setzen es
+direkt hinter das Hilfsverb. Beachte außerdem, dass Schwedisch und Isländisch den
+bestimmten Artikel an das Substantiv hängen.
+
+* Wortstellung
+
+Alle drei setzen das Verb im Hauptsatz an die zweite Stelle. Das weißt du schon: Beginnt
+der Satz mit etwas anderem als dem Subjekt, etwa mit einer Zeitangabe, rutscht das
+Subjekt hinter das Verb.
+
+#+begin_example
+Heute lese ich ein Buch.
+Idag läser jag en bok.
+Í dag les ég bók.
+#+end_example
+
+Auch Fragen und Verneinung sind ähnlich. Eine Frage bildet man, indem man das Verb an den
+Anfang setzt, und das Wort für /nicht/ steht nach dem Verb.
+
+#+begin_example
+Liest du? Ich lese nicht.
+Läser du? Jag läser inte.
+Lest þú? Ég les ekki.
+#+end_example
+
+Bei Nebensätzen hilft dir dein Deutsch ausnahmsweise nicht. Im Deutschen geht das Verb
+ans Ende, im Schwedischen und Isländischen bleibt es hinter dem Subjekt.
+
+#+begin_example
+Ich bleibe zu Hause, weil ich ein Buch lese.
+Jag stannar hemma eftersom jag läser en bok.
+Ég er heima af því að ég er að lesa bók.
+#+end_example
+
+Wer gewohnt ist, im Nebensatz auf das Verb am Ende zu warten, muss sich hier umstellen.
+Dafür ist die nordische Variante einfacher: Das Verb folgt direkt dem Subjekt.
+
+* Komposita
+
+Alle drei kleben Wörter zusammen, um neue zu bilden, und hier bist du als
+Deutschsprachiger im Vorteil. Ein langes Wort ist meist nur ein Satz, den man
+auseinandernehmen kann.
+
+#+CAPTION: Zusammengesetzte Wörter
+| Deutsch       | Schwedisch   | Isländisch   |
+|---------------+--------------+--------------|
+| Wasserflasche | vattenflaska | vatnsflaska  |
+| Buchhandlung  | bokhandel    | bókabúð      |
+| Sonnenbrille  | solglasögon  | sólgleraugu  |
+| Geburtstag    | födelsedag   | afmælisdagur |
+
+Man schaue auf den Kitt. Im isländischen /vatnsflaska/ steht ein =-s= in der Mitte, der
+Genitiv von /vatn/, ganz wie das Fugen-s im Deutschen. Schwedisch und Deutsch haben
+andere Fugen oder keine. Wer Komposita in ihre Teile zerlegen kann, kann die Bedeutung
+eines nie gesehenen Wortes meist erraten.
+
+Das Isländische bildet auch dort Komposita, wo andere Sprachen entlehnen. Das Wort für
+/Computer/ ist /tölva/, eine Mischung aus /tala/, Zahl, und /völva/, einem alten Wort für
+eine Seherin. Das Wort für /Telefon/ ist /sími/, ein altes Wort für einen Faden, und der
+/Bildschirm/ heißt /skjár/. Schwedisch sagt /dator/, Deutsch /Computer/ oder /Rechner/.
+Die Isländer haben Ausschüsse und Institute, die einheimische Wörter für neue Dinge
+vorschlagen, und viele davon setzen sich durch.
+
+* Zahlen
+
+Die Zahlen von eins bis zehn lehren viel über die Familie. Die meisten sind erkennbar
+dreimal dasselbe Wort, nur die Eins macht eigene Wege.
+
+#+CAPTION: Eins bis zehn
+| Zahl | Deutsch | Schwedisch | Isländisch |
+|------+---------+------------+------------|
+| 1    | eins    | ett        | einn       |
+| 2    | zwei    | två        | tveir      |
+| 3    | drei    | tre        | þrír       |
+| 4    | vier    | fyra       | fjórir     |
+| 5    | fünf    | fem        | fimm       |
+| 6    | sechs   | sex        | sex        |
+| 7    | sieben  | sju        | sjö        |
+| 8    | acht    | åtta       | átta       |
+| 9    | neun    | nio        | níu        |
+| 10   | zehn    | tio        | tíu        |
+
+Im Isländischen ändern sich die ersten vier Zahlen nach Genus und Kasus. Das ist die
+einzige Stelle in der Tabelle, an der das Isländische klar schwerer ist, und du kennst
+das Prinzip schon aus /ein, eine, einem/.
+
+* Wochentage
+
+Die Wochentage sind eine kleine Geschichtsstunde, und die drei Sprachen erzählen
+unterschiedliche Teile davon. Dieser Beitrag erscheint an einem Dienstag, also beginne
+ich dort.
+
+#+CAPTION: Die Wochentage
+| Deutsch    | Schwedisch | Isländisch   |
+|------------+------------+--------------|
+| Montag     | måndag     | mánudagur    |
+| Dienstag   | tisdag     | þriðjudagur  |
+| Mittwoch   | onsdag     | miðvikudagur |
+| Donnerstag | torsdag    | fimmtudagur  |
+| Freitag    | fredag     | föstudagur   |
+| Samstag    | lördag     | laugardagur  |
+| Sonntag    | söndag     | sunnudagur   |
+
+Das Schwedische bewahrt die alten Götter. /Tisdag/ kommt von Tyr, /onsdag/ von Odin,
+/torsdag/ von Thor und /fredag/ von Frigg. Auch im Deutschen stecken einige: Der
+/Dienstag/ geht auf den Kriegsgott Tyr zurück, /Donnerstag/ ist Donars Tag, Donar ist
+der deutsche Name für Thor, und der /Freitag/ gehört Frigg. Das Isländische hat die
+Götter weitgehend abgelegt. Der /þriðjudagur/ ist der dritte Tag und der /fimmtudagur/ der
+fünfte, von Sonntag an gezählt. Etwas Ähnliches hat das Deutsche mit dem /Mittwoch/
+gemacht, der Wochenmitte. Beide nordischen Sprachen benennen den Samstag nach dem
+Waschen, denn /laug/ heißt Bad oder Becken, also sind /laugardagur/ und /lördag/ der
+Waschtag. Der deutsche /Samstag/ geht über das Griechische und Lateinische auf den
+Sabbat zurück.
+
+* Ein kurzer Text in allen dreien
+
+Hier ist ein kleiner Text in allen drei Sprachen, zuerst auf Deutsch. Lies ihn einmal für
+die Bedeutung und einmal für die Unterschiede.
+
+#+begin_example
+Heute bleibe ich zu Hause. Es ist kalt, und die Sonne steht tief. Ich habe ein
+großes Buch und eine heiße Tasse Kaffee. Der Hund schläft an der Tür. Morgen
+lese ich das Buch zu Ende.
+
+Idag stannar jag hemma. Det är kallt, och solen står lågt. Jag har en stor bok
+och en varm kopp kaffe. Hunden sover vid dörren. I morgon ska jag läsa klart
+boken.
+
+Í dag er ég heima. Það er kalt og sólin er lág á lofti. Ég á stóra bók og
+heitan kaffibolla. Hundurinn sefur við dyrnar. Á morgun ætla ég að klára
+bókina.
+#+end_example
+
+In fünf kurzen Sätzen steckt viel zu entdecken. Alle drei beginnen den ersten Satz mit
+/heute/ und setzen das Verb direkt dahinter, die Zweitstellungsregel von vorhin. Der Hund
+ist /der Hund/, /hunden/ und /hundurinn/, also der bestimmte Artikel getrennt oder
+angehängt. Das große Buch ist /ein großes Buch/, /en stor bok/ und /stóra bók/, und man
+sieht, wie das Adjektiv dem Substantiv folgt: die neutrale Endung im Deutschen, /stor/ für
+das schwedische Wort mit gemeinsamem Genus und die feminine Akkusativendung im
+Isländischen.
+
+Die Tür ist das beste Beispiel für Kasus. Im Deutschen steht /an der Tür/ im Dativ. Im
+Isländischen steht /við dyrnar/ im Akkusativ, das Schwedische hat /vid dörren/ ohne jede
+Änderung. Es ist dieselbe Idee, auf die drei Weisen ausgedrückt, die die Sprachen
+erlauben: als geänderter Artikel im Deutschen, als Endung im Isländischen und gar nicht
+im Schwedischen.
+
+Schließlich sieht man am letzten Satz, wie vorausgeplant wird. Das Deutsche benutzt
+einfach das Präsens mit /morgen/, das Schwedische sagt /ska/, das dem englischen /shall/
+nahekommt, und das Isländische sagt /ætla að/, also /beabsichtigen/. Jede Sprache wählt
+einen anderen Weg, über die Zukunft zu sprechen.
+
+* Alltägliche Wendungen
+
+Ein kurzer Satz an Wendungen reicht, um zu zeigen, wie sich die drei im Gebrauch
+anfühlen.
+
+#+CAPTION: Alltägliche Wendungen
+| Deutsch               | Schwedisch          | Isländisch      |
+|-----------------------+---------------------+-----------------|
+| Hallo                 | Hej                 | Halló           |
+| Guten Morgen          | God morgon          | Góðan daginn    |
+| Danke                 | Tack                | Takk            |
+| Ja                    | Ja                  | Já              |
+| Nein                  | Nej                 | Nei             |
+| Ich verstehe nicht    | Jag förstår inte    | Ég skil ekki    |
+| Sprichst du Englisch? | Pratar du engelska? | Talar þú ensku? |
+| Prost                 | Skål                | Skál            |
+
+/Prost/ hat im Schwedischen und Isländischen keine Entsprechung, dort sagt man /skål/ und
+/skál/, und das ist dasselbe Wort, nämlich die Schale, aus der man trank. Das isländische
+/Góðan daginn/ heißt wörtlich /guten Tag/ im Akkusativ, als sagte man /ich wünsche dir
+einen guten Tag/ und ließe den ersten Teil weg. Das deutsche /Guten Morgen/ macht
+dasselbe mit seinem eigenen Akkusativ.
+
+* Falsche Freunde
+
+Manche Wörter sehen gleich aus und bedeuten Verschiedenes. Diese drei sollte man kennen.
+
+#+CAPTION: Drei falsche Freunde
+| Wort  | Deutsch                 | Schwedisch                  | Isländisch        |
+|-------+-------------------------+-----------------------------+-------------------|
+| gift  | Gift: Giftstoff         | gift: verheiratet, Giftstoff | gift: verheiratet |
+| ruhig | ruhig: still, friedlich | rolig: lustig, spaßig       | rólegur: ruhig    |
+| fast  | fast: beinahe           | fast: fest, obwohl          | fastur: fest      |
+
+Das erste ist das berühmte. /Gift/ bedeutet im Deutschen einen schädlichen Stoff, im
+Isländischen /verheiratet/, und das Schwedische bringt beides unter ein Dach.
+
+Das zweite ist eine Falle, weil es für deutsche Ohren so vertraut klingt. Isländisch
+/rólegur/ ist unser /ruhig/. Das schwedische /rolig/ klingt ähnlich, heißt aber lustig, und
+ein ruhiger Abend heißt dort /lugn/. Und /fast/ ist in jeder Sprache anders: Im Deutschen
+heißt es /beinahe/, wie in /fast fertig/, im Schwedischen ist es eine Konjunktion mit der
+Bedeutung /obwohl/ und im Isländischen ein Adjektiv für /fest/.
+
+* Die eine Sprache für die andere nutzen
+
+Ein paar Gewohnheiten, die sich aus alldem ergeben.
+
+1. Such nach einem Verwandten, bevor du ein neues Wort auswendig lernst. Oft gibt es
+   einen.
+2. Rate das schwedische Genus am besten aus dem Isländischen. Das Deutsche liegt öfter
+   daneben.
+3. Nutze dein Kasusgefühl. Wer die deutsche Deklination beherrscht, hat für das
+   Isländische schon das Gerüst. Bei Präpositionen gilt oft dasselbe wie im Deutschen.
+4. Halte die drei Formen eines Wortes zusammen. Wenn du Notizen führst, schreib sie in
+   einen Eintrag, denn die Muster zeigen sich, wenn die Wörter nebeneinanderstehen.
+5. Behandle die Ausnahmen als den nützlichen Teil. /Buch/ und /Apfel/ oben sind die
+   Stellen, an denen die Sprachen eigene Wege gingen, und an sie erinnert man sich.
+6. Sprich die drei Fassungen eines Satzes nacheinander laut. Das Ohr bemerkt die
+   gemeinsame Melodie schneller als das Auge.
+7. Sei vorsichtig mit falschen Freunden, und schreib jeden auf, sobald er dich das
+   erste Mal reingelegt hat.
+
+Wenn du etwas zum Üben möchtest, hier sind drei kleine Aufgaben.
+
+- Nimm zehn deutsche Substantive und rate ihr schwedisches Genus. Dann prüfe nach, und
+  rate danach noch einmal mithilfe des Isländischen. Führe eine Strichliste.
+- Nimm den Satz /Ich habe das Buch gelesen/ und schreib ihn in jeder Sprache mit einem
+  anderen Substantiv um, etwa /der Apfel/ oder /die Sonne/. Beobachte, wie sich Artikel
+  und Kasus ändern.
+- Such dir ein deutsches Kompositum aus und versuche, die schwedische und die
+  isländische Fassung aus Teilen zu bauen, bevor du nachschlägst.
+
+Keine davon dauert länger als zehn Minuten, und jede lehrt etwas über alle drei Sprachen
+auf einmal.
+
+* Was die drei gemeinsam haben
+
+Stellt man die drei nebeneinander, könnte man eine Liste von Unterschieden erwarten. Was
+auffällt, ist, wie viel die Sprachen gemeinsam haben und wie sehr sich der Rest als
+Frage entpuppt, welches alte Merkmal jede behalten hat.
+
+Das Isländische ist die Sprache, die zeigt, was die anderen früher hatten. Es hat noch
+die Kasus, die drei Genera und die vollen Verbendungen, und es zu lesen ist, als sähe man
+eine ältere Fassung des Schwedischen. Das Schwedische zeigt, wie weit eine Sprache sich
+vereinfachen kann und trotzdem funktioniert, und es ist die freundlichste der drei für
+Anfänger. Das Deutsche liegt jenseits des Wassers und zeigt dieselben Ideen, die auf
+einem anderen Weg ankommen, und es liefert die Beispiele, die die isländische Grammatik
+weniger fremd wirken lassen.
+
+Wer eine davon kann, bekommt die anderen beiden als kostenlose Hilfe. Wer alle drei
+lernt, kann mit ihnen jede einzelne ein bisschen leichter machen, als sie allein wäre.
