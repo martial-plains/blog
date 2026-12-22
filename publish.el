@@ -41,6 +41,10 @@
     (blog-ensure-package 'rust-mode)
   (error (message "rust-mode not available (%s): Rust blocks will not be coloured"
                   (error-message-string err))))
+(condition-case err
+    (blog-ensure-package 'lua-mode)
+  (error (message "lua-mode not available (%s): using built-in Lua highlighting"
+                  (error-message-string err))))
 
 (add-to-list 'load-path
              (expand-file-name "lisp" (file-name-directory load-file-name)))
@@ -99,9 +103,41 @@
               '(blog-rust-font-lock-keywords nil nil nil nil
                 (font-lock-syntactic-face-function . blog-rust-syntactic-face))))
 
+;; A small built-in Lua mode, used only when lua-mode is not installed, so Lua
+;; source blocks are always coloured.
+(defvar blog-lua-mode-syntax-table
+  (let ((st (make-syntax-table)))
+    (modify-syntax-entry ?- ". 12" st)
+    (modify-syntax-entry ?\n "> " st)
+    (modify-syntax-entry ?\" "\"" st)
+    (modify-syntax-entry ?\' "\"" st)
+    (modify-syntax-entry ?\\ "\\" st)
+    (modify-syntax-entry ?_ "_" st)
+    st))
+
+(defvar blog-lua-font-lock-keywords
+  `((,(regexp-opt '("and" "break" "do" "else" "elseif" "end" "false" "for"
+                    "function" "goto" "if" "in" "local" "nil" "not" "or"
+                    "repeat" "return" "then" "true" "until" "while")
+                  'symbols)
+     0 font-lock-keyword-face)
+    ("\\_<function[ \t]+\\([A-Za-z_][A-Za-z0-9_.:]*\\)" 1 font-lock-function-name-face)
+    ("\\_<\\([A-Za-z_][A-Za-z0-9_]*\\)[ \t]*=[ \t]*function\\_>" 1 font-lock-function-name-face)
+    (,(regexp-opt '("self" "_G" "_VERSION") 'symbols) 0 font-lock-builtin-face)
+    ("\\_<[0-9]+\\(?:\\.[0-9]+\\)?\\(?:[eE][+-]?[0-9]+\\)?\\_>" 0 font-lock-constant-face)
+    ("\\_<0[xX][0-9A-Fa-f]+\\(?:\\.[0-9A-Fa-f]+\\)?\\(?:[pP][+-]?[0-9]+\\)?\\_>" 0 font-lock-constant-face)))
+
+(define-derived-mode blog-lua-mode prog-mode "Lua"
+  "Minimal Lua mode for colouring source blocks."
+  :syntax-table blog-lua-mode-syntax-table
+  (setq-local comment-start "-- ")
+  (setq-local font-lock-defaults '(blog-lua-font-lock-keywords nil nil nil nil)))
+
 (with-eval-after-load 'org-src
   (unless (fboundp 'rust-mode)
-    (add-to-list 'org-src-lang-modes '("rust" . blog-rust))))
+    (add-to-list 'org-src-lang-modes '("rust" . blog-rust)))
+  (unless (fboundp 'lua-mode)
+    (add-to-list 'org-src-lang-modes '("lua" . blog-lua))))
 
 ;; Colour source blocks with CSS classes (org-keyword, org-string, ...);
 ;; the colours themselves live in content/css/style.css.
