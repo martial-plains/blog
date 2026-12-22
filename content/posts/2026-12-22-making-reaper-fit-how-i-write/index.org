@@ -1,0 +1,678 @@
+#+TITLE: Making Reaper fit the way I write
+#+SUBTITLE: Flexible tracks, one new shortcut, a minimap of my own, and notes that update together
+#+DATE: <2026-12-22 08:00>
+#+TIMEZONE: America/Port_of_Spain
+#+LANGUAGE: en-GB
+#+OPTIONS: toc:nil num:nil ^:{}
+#+FILETAGS: :music:audio:reaper:daw:lua:
+#+HERO: banner.svg
+#+HERO_ALT: A dark banner reading Making Reaper fit the way I write, above a miniature arrangement with a blue box around part of it
+#+DESCRIPTION: A few weeks into using Reaper, I started shaping it around the way I write music: tracks that take anything, automation on a single key, an Ableton-style overview written in Lua, and looped and pooled MIDI.
+
+Earlier this month [[file:../2026-12-08-first-week-with-reaper/index.org][I wrote about trying Reaper for the first time]]. I said it was
+like changing text editors: the things I knew were all there, only in different
+places. I complained about how it looked, about its very long menus and about
+the rack it doesn't have. I also said that customisation is a loan against your
+own time.
+
+This week I took out the loan.
+
+I kept making things in Reaper, and somewhere along the way the question changed.
+It stopped being 'where has Reaper put this?' and became 'where would /I/ put
+this?' That is a much better question to be able to ask, and not every program
+lets you ask it. I found that I could build Reaper up to suit the way I write
+music.
+
+This post is about what that has meant so far. None of it is exotic. There is
+the way tracks work, what I do about automation, one keyboard shortcut, one script
+that I wrote myself, and two kinds of MIDI item that save me from doing the same
+edit several times. Together they have changed how the program feels more than
+any theme could.
+
+* The piece on the screen
+
+It helps to have something concrete to point at. The screenshots here all come
+from one project, /The Night I Let You Go/. I'm planning to release it on Spotify early
+next year, so for now here is just a 30-second preview:
+
+#+begin_export html
+<audio controls preload="metadata" src="the-night-i-let-you-go-preview.mp3"></audio>
+#+end_export
+
+#+CAPTION: The project in Reaper, playing. The thin strip under the transport is the subject of a large part of this post.
+#+ATTR_HTML: :alt A Reaper arrangement with a piano folder and a strings folder, coloured MIDI items, named regions along the top and a thin overview strip above them :style width:100%;max-width:100%
+[[file:arrange.png]]
+
+It is in G minor, in 4/4, and it starts at a slow 54 beats per minute. The
+markers along the top record the plan: rubato early on, an accelerando to 64 BPM later, and then a marker that simply says CLIMAX. The regions have names too:
+/Before Midnight/, /The Motif, Sinking/, /The Machines Keep Counting/, /The
+Cello, Pleading/, /Don't Go/, and /Climax - The Moment/. That is as far as the
+screen reaches. The song carries on to the right.
+
+The tracks are in two folders. One is the piano, split into a melody track and
+an accompaniment track. The other is the strings: solo violin, solo cello, first
+violins, second violins, violas and more below the edge of the window. Each
+folder is also a bus, so I can treat the piano or the whole string section as
+one sound. The individual tracks have sends to two shared spaces, named Concert
+Hall and Infinite Space.
+
+I like naming regions as if they were scenes. 'Bars 25 to 32' tells me where
+something is. /The Cello, Pleading/ tells me what it is for, and that is the
+thing I am likely to forget when I open the project again.
+
+This is not a huge project. It is about sixty-six bars, and about thirty tracks. But it is already big enough that I can't see all of it at once, and
+most of what follows comes from that.
+
+* Tracks that will take anything
+
+The first thing I liked, and the one I noticed with no effort at all, is that a
+Reaper track is not a particular kind of track. You make a track, and then you
+put things on it. It can hold MIDI items, it can hold audio, and you don't have
+to decide which when you create it.
+
+If you have only used programs where this is true, it may sound like nothing to
+remark on. If you have used ones where it isn't, you know the small ceremony:
+do I want a MIDI track or an audio track? Choose wrong and you make another one.
+It is a question about the program's filing system, asked at the moment when you
+are trying to think about music.
+
+Two of the programs I already like get around this in their own ways. In FL
+Studio, the tracks in the playlist are general-purpose lanes, where pattern
+clips, audio clips and automation clips can all go. You can pretty much put
+anything anywhere. Bitwig has hybrid tracks, which can hold note clips and audio
+clips side by side on the same track. Reaper feels to me like it sits between
+those two. A track is a real channel with its own effects and routing, as in
+Bitwig, and it is relaxed about what you drop on it, as in FL Studio.
+
+I should be straight about how far I have taken this. I don't currently have a
+single project that uses MIDI and audio on the same track. The project above is
+MIDI from end to end. So this is not a story about a clever hybrid arrangement
+that Reaper made possible. It is about something more modest: I liked knowing
+that the option was there, and that I wouldn't have to rebuild anything if I
+wanted it.
+
+That counts for something when you are writing. A part often starts as one thing
+and turns into another. You draw a phrase as notes, and later you might want the
+rendered sound of it so that you can cut it up, reverse the end or fade it in
+from nothing. It is pleasant to think that the result could live in the same
+lane as the notes it came from.
+
+It also goes for folders. A folder in Reaper is a track with other tracks inside
+it, so the thing that groups my strings is itself something I can put effects
+on. It can be folded shut when I'm working on the piano. In the screenshot, the child tracks' notes are also drawn faintly across the folder
+track's own lane, so the folder is not just a blank stripe.
+
+Using one general idea for several jobs seems to be a recurring theme in Reaper:
+there are fewer kinds of thing to learn, and each does more. The price is that the
+program won't stop you from doing something odd, such as putting a part
+somewhere it will be hard to find. I'll take that trade.
+
+* Automation: useful and in the way
+
+Under the string tracks in this project there is automation. Automation, if you
+haven't met it, is a record of a control moving over time. Instead of setting a
+knob once, you draw what it should do through the song, and the program moves it
+for you. Reaper calls these lines envelopes.
+
+On the solo violin and solo cello there are two of them each, labelled Dynamics
+(CC1) and Expression (CC11). Those numbers are MIDI controller numbers. With
+sampled strings, controls like these are a large part of what separates a phrase
+that breathes from one that sits at a single level. A held note on a string
+instrument is rarely the same from start to finish. It swells, leans and backs
+away, and on a keyboard or a piano roll nothing does that for you.
+
+So the lanes matter. Each one appears underneath its track, with its own little
+panel on the left and its own strip of points on the timeline. I liked that. It
+is organised. There is no hunting for where the dynamics of the cello live,
+because they live directly below the cello. Each lane belongs visibly to one
+track, and each has one job.
+
+Here is the same view with them showing:
+
+#+CAPTION: Envelopes shown. The two solo strings have gained two lanes each.
+#+ATTR_HTML: :alt The arrangement with automation lanes for Dynamics and Expression under the solo violin and solo cello, pushing the other tracks down :style width:100%;max-width:100%
+[[file:envelopes-shown.png]]
+
+And here they are hidden:
+
+#+CAPTION: The same position with envelopes hidden.
+#+ATTR_HTML: :alt The same arrangement without automation lanes, with many more instrument tracks visible :style width:100%;max-width:100%
+[[file:envelopes-hidden.png]]
+
+Count the tracks. With the lanes open, the list stops at the first violins. With
+them closed, it reaches the violas, and the second violins are on screen in
+full. The automation for just two instruments costs about two tracks' worth of
+height. If every string part had its own pair, I would be scrolling constantly
+and seeing very little of the song.
+
+That is the tension. While I am editing an envelope, the lane is the most
+important thing on the screen. The rest of the time it is clutter. It is still
+true and still doing its work, but I don't need to look at it in order to write
+a melody.
+
+The answer is not to choose between seeing automation and hiding it. It is to
+make changing between the two cost almost nothing.
+
+* One key: A
+
+Reaper has an action list, which I mentioned last time as the place to look
+things up. It is also the place where keys are assigned. Every command is a row,
+with its shortcut in the first column. Select a row, add a key, and that key now
+does that thing.
+
+#+CAPTION: The action list filtered on 'toggle'. The one with A beside it is the one I use.
+#+ATTR_HTML: :alt Reaper's Actions window listing envelope toggle commands, with the key A bound to Toggle show all active envelopes for all tracks :style width:100%;max-width:100%
+[[file:actions.png]]
+
+The action I wanted is called /Envelope: Toggle show all active envelopes for
+all tracks/. I bound it to =A=. A for automation: there is nothing to memorise.
+
+The wording is worth reading slowly, because the list has several neighbours
+that look nearly the same. In the screenshot there are four of them, counting mine:
+
+| Action                                          | Which envelopes | Which tracks |
+|-------------------------------------------------+-----------------+--------------|
+| Toggle show all active envelopes for all tracks | Active ones     | Every track  |
+| Toggle show all active envelopes for tracks     | Active ones     | Selected     |
+| Toggle show all envelopes for all tracks        | All of them     | Every track  |
+| Toggle show all envelopes for tracks            | All of them     | Selected     |
+
+Two choices are hiding in those names. The first is /all tracks/ against
+/tracks/: the shorter one works on the tracks you have selected. The second is
+/active/ envelopes against /all/ envelopes. An active envelope is one that is
+switched on and doing something. 'All envelopes' can bring up lanes that exist
+but aren't currently in use, which is more than I want when the whole point is
+to see less.
+
+So =A= shows me the automation that is actually affecting the song, everywhere,
+and pressing it again puts it away. I can go from writing notes to shaping
+dynamics and back without opening a menu or clicking a small button on each
+track.
+
+This is a tiny thing. It is one key. But it changed my attitude to the lanes
+from mild annoyance to none at all. They stopped being something the screen did
+to me and became something I ask for.
+
+** The keys I didn't bind
+
+=A= is the only key I have bound so far.
+
+I could have spent an evening with the action list, giving everything a
+shortcut. There is certainly enough in there to fill one. But I don't yet know
+which things I do often enough to deserve a key, and a shortcut I assign on a
+guess is one I will have forgotten by next week. Worse, it might sit on a key
+that already did something useful.
+
+What I like is that the choice goes both ways. I get to decide which things have
+a key and which things don't. Something I run once a month can stay in the list,
+where I can search for it by name. Something I do every few minutes earns a key.
+The envelope toggle earned one almost immediately, because I could feel the cost
+each time: the lanes were either in my way or missing.
+
+That seems a good test in general. Don't bind what you think you will need. Bind
+what has just annoyed you twice.
+
+It is the same habit I have with any tool I care about. In Emacs I did not
+arrive with a full set of my own bindings. They accumulated, each one from a
+particular irritation, and that is why I remember them.
+
+* The overview I missed
+
+Now the larger change.
+
+Ableton Live has a strip across the top of its arrangement called the
+Arrangement Overview. It is the whole song in miniature: every clip as a sliver
+of colour, and a box around the part you are currently looking at. Drag the box
+to move along the song. Drag up and down to zoom. Drag an edge of the box to
+change how much you see. Bitwig and FL Studio have their own ways of getting a
+bird's-eye view, but it is Ableton's that I really like the look of.
+
+It is partly practical. In a long arrangement, zooming in to edit means losing
+your sense of where you are. The overview gives that back all the time, without
+asking you to zoom out and then find your place again.
+
+And it is partly just aesthetic. A song drawn that small becomes a shape. You
+can see that the opening is thin, that things pile up later, that one section is
+all one colour. I wrote last time that you spend hours looking at a DAW, so the
+looking matters.
+
+I wanted that in Reaper, so I wrote it. It is a Lua script called *ReaMinimap*,
+and it is the strip you can see between the transport and the timeline:
+
+#+CAPTION: ReaMinimap. Each thin line is a track, the colours are the items' own, the blue box is the part on screen and the white line is the play position.
+#+ATTR_HTML: :alt A wide, very thin strip showing coloured bars for the whole song with a blue rectangle around the first two thirds and a white vertical line :style width:100%;max-width:100%
+[[file:overview.png]]
+
+It is not large, in any sense. It is one file of under four hundred lines. It
+needs no extensions, and it runs as an ordinary Reaper action: run it and the
+strip appears, run it again and it closes.
+
+** What it does
+
+The controls follow what my hands expect from Ableton, with a few additions.
+
+- Drag the box to scroll.
+- Drag the box up or down to zoom.
+- Drag either edge of the box to resize the view.
+- Click anywhere else to jump there.
+- Double-click to show the whole project.
+- Use the mouse wheel to scroll, or hold Ctrl (Cmd on a Mac) to zoom.
+- Right-click for a menu: dock it, show regions, choose how to treat tracks, or
+  close it.
+- Press space, and playback starts or stops as usual.
+
+That last one sounds too small to list. It isn't. A script's window can take
+keyboard focus, and a minimap that swallowed the space bar after you clicked it
+would be a minimap you learned not to click. So the script watches for the space
+key and passes it on to Reaper's own play/stop action.
+
+** Why Reaper lets you do this
+
+ReaScript is Reaper's scripting system. It accepts Lua, Python and EEL2. ReaMinimap is written in Lua, which, like EEL2 but
+unlike Python, can draw its own interface. ReaScript gives it two things that
+matter here.
+
+The first is a way to ask about the project: how many tracks there are, what is
+on each, where each item starts, how long it is, what colour it is, and which
+stretch of time the arrange view is showing. The same interface can change that
+view.
+
+The second is =gfx=, a small drawing library. It opens a window, draws
+rectangles and lines in it, and reports where the mouse is and which buttons are
+held. There is no widget toolkit here. No slider or scrollbar comes ready-made.
+If you want something that behaves like a draggable box, you draw a box and work
+out the dragging yourself.
+
+For this job that is ideal. A minimap is nothing but rectangles.
+
+One habit of ReaScript takes a moment to get used to. A script doesn't sit in an
+endless loop, because that would freeze Reaper. Instead the main function does
+one round of work and then asks to be run again shortly:
+
+#+begin_src lua
+local function loop()
+  local ch = gfx.getchar()
+  if ch < 0 then return end          -- window closed
+  -- ...look at the project, draw, handle the mouse...
+  gfx.update()
+  r.defer(loop)
+end
+#+end_src
+
+=r.defer(loop)= means 'call me again, after you have had a turn'. (The =r= is
+just a short name for =reaper=.) Between calls Reaper gets on with being Reaper,
+and playback carries on while the strip follows it.
+
+** Gathering the song
+
+The first real job is to collect what needs drawing. The script walks through the
+tracks and keeps those that are visible and have at least one item. Each becomes
+one row, and each item in it is reduced to four facts: position, length, colour
+and whether it is muted.
+
+#+begin_src lua
+for t = 0, r.CountTracks(0) - 1 do
+  local tr = r.GetTrack(0, t)
+  local n = r.CountTrackMediaItems(tr)
+  if n > 0 and r.IsTrackVisible(tr, false) then
+    local row = { track = t, mute = r.GetMediaTrackInfo_Value(tr, "B_MUTE") > 0 }
+    local tc = r.GetTrackColor(tr)
+    for i = 0, n - 1 do
+      local it = r.GetTrackMediaItem(tr, i)
+      local c = r.GetDisplayedMediaItemColor(it)
+      if c == 0 then c = tc end
+      -- store position, length, colour, mute
+    end
+    rows[#rows + 1] = row
+  end
+end
+#+end_src
+
+The 'at least one item' rule does some quiet work. My two folder tracks have no
+items of their own, so they don't get an empty stripe in the overview.
+
+The colour comes from what Reaper is displaying for the item, falling back to the
+track's colour. That is why the strip looks like my project and not like a
+generic one: the piano is the same yellow and the strings the same red. Muted
+items and muted tracks are drawn faintly, so they are still there but clearly not
+sounding.
+
+Note what is /not/ collected. There are no notes, no waveforms and no fades. At
+this size they would be noise. A minimap is useful because of what it leaves
+out.
+
+** Draw once, show often
+
+The strip is redrawn many times a second, because the play position moves and the
+mouse moves. But the song itself changes rarely by comparison. Going through
+every item on every frame, to draw exactly the same picture as before, would be
+wasted effort that grows with the size of the project.
+
+So the script draws the arrangement into an off-screen image, and on each frame
+copies that image to the window in one go. Only the things that move are drawn on
+top: the dimming outside the view, the box, the edit cursor and the play line.
+
+To know when the picture is out of date, it builds a short string out of the
+things that could change it:
+
+#+begin_src lua
+local key = table.concat({
+  r.GetProjectStateChangeCount(0), r.CountTracks(0), r.CountMediaItems(0),
+  w, h, string.format("%.3f", total), tostring((r.EnumProjects(-1)))
+}, "|")
+#+end_src
+
+Reaper keeps a counter that goes up when the project changes, which does most of
+the work. The rest covers the size of the window, the length being shown and
+which project is in front. If the string is the same as last time, the old
+picture is still good. If anything differs, it collects and draws again.
+
+I like this pattern because it doesn't try to be clever about /what/ changed. It
+only asks whether anything did. Redrawing a few hundred rectangles after an edit
+costs very little. The thing to avoid was doing it when nothing had happened.
+
+** Fitting a song into a sliver
+
+The strip is very slim. The window in my screenshots gives it only a few dozen
+pixels of height, and a project can easily have more tracks than that can show
+as separate lines.
+
+The script deals with this by deciding how many lanes will fit, with a minimum
+thickness for each. If there are fewer tracks than lanes, every track gets its
+own. If there are more, neighbouring tracks share one:
+
+#+begin_src lua
+local lanes = math.min(#rows, math.max(1, math.floor(avail / (3 * scale))))
+-- ...
+local lane = math.floor((k - 1) * lanes / #rows)
+#+end_src
+
+The second line spreads the rows evenly over the lanes. Sharing loses
+information, but a readable bar for two tracks is worth more than two
+invisible ones.
+
+The same care shows up in small places. Every item is drawn at least one pixel
+wide, so that a very short one doesn't vanish from a long song. Colours are
+brightened a little, because thin dark bars on a dark background disappear.
+Sizes are multiplied by =scale=, which comes from the display's pixel density, so
+that the lines don't turn into hairs on a Retina screen.
+
+Along the top of the strip there is a thinner band for regions, in their own
+colours. For a piece organised like this one, that is the most useful part:
+I can aim for /The Cello, Pleading/ without reading any text, once I know which
+colour it is.
+
+** Dragging the box
+
+Most of what makes this feel like a control, rather than a picture, is the mouse
+code.
+
+Everything rests on one number: how many pixels represent a second of music. It
+is the width of the strip divided by the length of the project. With that, the
+view's start and end become the left and right sides of the box, and a mouse
+position becomes a time.
+
+When the button goes down, the script asks where the pointer is. Within a few
+pixels of the left side of the box means resize from the left, and the same on
+the right. Anywhere in the middle means move. Anywhere else means jump: centre
+the view on that point, then carry on as a move, so you can click and keep
+dragging in one gesture. The cursor changes shape as you hover, to say which of
+these you are about to get.
+
+One detail I'd point out is what happens when you zoom a long way in. The box
+gets very narrow, so narrow that the two edge zones would cover all of it and
+there would be nowhere left to grab the middle. In that case the script stops
+offering the edges and treats the whole box as something to move.
+
+Vertical dragging zooms:
+
+#+begin_src lua
+local dy = my - drag.my
+if math.abs(dy) > 8 * scale then drag.zoom = true end
+local sp = drag.zoom
+  and clamp(drag.span * math.exp(-dy / (70 * scale)), MIN_SPAN, drag.total)
+  or drag.span
+local mid = (drag.s + drag.e) / 2 + dt
+set_view(mid - sp / 2, sp, drag.total)
+#+end_src
+
+There are two decisions in there. The first is a small dead zone: the vertical
+movement has to pass a threshold before zooming starts. Nobody drags perfectly
+sideways, and without this every scroll would also change the zoom a little.
+
+The second is =math.exp=. Zoom is a matter of ratios. Going from four bars to two
+feels like the same step as going from forty to twenty. An exponential gives that:
+equal distances of the mouse multiply the span by equal factors. A linear version
+would be uselessly coarse when zoomed in and painfully slow when zoomed out.
+
+And because =mid= still follows the horizontal movement, you can scroll and zoom
+in a single drag, which is the thing I wanted from Ableton's version.
+
+The project length is also frozen for as long as a drag lasts. The length the
+strip shows includes wherever the view currently ends, so without this, dragging
+past the end could change the scale under your own pointer while you were using
+it.
+
+** Which tracks am I looking at?
+
+Horizontal position is easy, because Reaper will tell a script exactly which
+stretch of time is on screen. Vertical position is another matter, and the code
+for it is the longest piece of reasoning in the script.
+
+The reason to care is that the overview can do more than show the whole project
+equally. There are three settings in the right-click menu: highlight the tracks
+you have scrolled to, show only those tracks, or show all of them the same. The
+default is to show only what is on screen, so that as I scroll down from the
+piano into the strings, the strip follows.
+
+Reaper will say how tall each track is and where its top sits. A track scrolled
+above the window is easy to rule out, since even its bottom edge is higher than the top of
+the view. A track
+below the window is the awkward case, because the script also needs to know how
+tall the window is.
+
+There is an optional extension, js_ReaScriptAPI, that can simply report that
+height. The script uses it if it is installed. I didn't want the minimap to
+require it, though, so there is a second method, which amounts to asking: what is
+on screen at the spot where this track's panel should be? If Reaper answers with
+that track, the track is visible. If it answers with something else, it is off the
+bottom. The script works down the list and gives up after three misses in a row.
+
+Then there are the special cases. Tracks inside a closed folder have no height,
+so they count as being wherever their folder is. Pinned tracks stay put while the
+others scroll. Screen coordinates on macOS run upwards, the opposite of what you
+might assume, so the probe tries points that work in either direction. Asking all
+of this on every frame would be wasteful, so the answer is reused until a track
+moves or half a second passes.
+
+And if none of it works, the script doesn't guess. It shows every track, and adds
+a greyed-out line to the menu saying that Reaper didn't report which tracks are
+on screen. I would rather have a feature that admits it is unavailable than one
+that highlights the wrong strings with great confidence.
+
+** Making it behave like part of the program
+
+The last stretch of the script is about manners.
+
+It remembers how you left it: its size, where it was docked, whether regions are
+shown and which track setting you chose. The first time you dock it, it looks for
+a dock at the top of the window, since that is where an overview belongs, and
+otherwise takes one that isn't in use. It tells Reaper that running it a second
+time should close it, and it marks itself as switched on so that a toolbar button
+can light up.
+
+#+begin_src lua
+r.atexit(function()
+  save()
+  if r.set_action_options then r.set_action_options(8) end
+  gfx.quit()
+end)
+
+if r.set_action_options then r.set_action_options(1 | 4) end
+#+end_src
+
+None of this draws anything. All of it decides whether a script feels like a
+tool or like an experiment you have to set up again every morning.
+
+The colours are matched to Nordlys, the theme in these screenshots, which is a
+large part of why the strip looks as though it belongs there.
+
+** What it doesn't do
+
+It is a navigator, not an editor. You can't move an item in it, select one or
+rename a region. It doesn't draw notes or waveforms. When lanes are shared, you
+can't tell which of the two tracks a bar belongs to.
+
+None of those bothers me. Each would make it more like a second arrange view,
+and I already have one of those, directly underneath.
+
+It is also tied to the things it was built around. The colours are written into
+the top of the file, so with a very different theme it might look out of place
+until they are changed. That is a few lines of editing.
+
+Writing it was also a good answer to my own warning about customisation. The risk
+is that shaping the tool replaces using it. A script with one clear job, copied
+from a behaviour I already knew I liked, is a fairly safe kind of project. I knew when it was done: it behaved like Ableton's Arrangement Overview.
+
+* Loops and pooling
+
+The last thing is not something I built. It is something Reaper already does,
+and I have been loving it: MIDI items can be looped, and they can be pooled.
+Between them they remind me of both FL Studio and Ableton.
+
+These sound similar and solve different problems.
+
+** Looping: one item that repeats
+
+A looped item has some content, say a two-bar figure, and you drag its right edge
+to make it longer. Instead of adding silence, Reaper starts the content again
+from the top, as many times as you like, and marks each repeat with a small notch
+on the item. It is one item. Edit a note and every repeat changes, because there
+was only ever one copy of the note.
+
+If you have dragged out a looping clip in Ableton, you know this gesture
+already. It is the natural tool for something that repeats back to back, such as
+an ostinato, a drum pattern or a left-hand figure that stays the same while
+things change above it.
+
+The setting that governs it is called /Loop source/, in the item's properties.
+When an item refuses to repeat and gives you empty space instead, that is the
+first place to look.
+
+** Pooling: several items that share their notes
+
+Pooled items are separate items, in separate places, that all point at the same
+MIDI data. Put one in the verse, another twenty bars later and a third at the
+end. Change a note in any of them and it changes in all of them.
+
+The FL Studio user in me recognises this immediately. There, you write a pattern
+once and place it wherever you want it, and editing the pattern edits every
+place it appears. Reaper's pooled items give me that way of thinking without
+turning the whole arrangement into patterns. Most items stay independent, and I
+pool only the ones that are supposed to be the same thing.
+
+You can make a pooled copy by holding modifier keys while dragging an item (on
+Windows it is Ctrl+Alt+Shift; on a Mac, check your mouse modifiers), or with the
+action that pastes items as pooled MIDI. Searching the action list for 'pool'
+turns up the related commands.
+
+The practical difference this has made is simple. I no longer have to make the same change in several
+places. If a phrase comes back three times and I
+want to alter one note of it, I alter one note. I don't have to remember where
+the other two copies are, and I can't update two and miss the third.
+
+That last mistake is a nasty one, because nothing looks wrong. The song has a
+slightly different note in one place, and you may listen past it many times
+before you notice. Then you have to work out which version you meant.
+
+** Same notes, different weight
+
+In the project above, several of the piano items carry a small icon next to their
+mute button, which is how Reaper marks them as pooled. Look at the melody: the
+phrase in /The Motif, Sinking/ comes back in /The Machines Keep Counting/, and
+both carry it.
+
+But the second one is also labelled =[Vel x1.24]=, and one of the accompaniment
+items says =[Vel x1.30]=. That is what Reaper shows when you turn up the volume
+knob on a MIDI item: it scales the velocities, the force of the notes, for that
+item. The adjustment belongs to the item and not to the shared notes. So the
+phrase can return with the same pitches and rhythm, struck harder.
+
+I find this the most useful combination in the whole arrangement. Repetition is
+most of how a slow piece holds together. You state something, and then you state
+it again, and the second time should not be a photocopy. Pooling keeps the notes
+honest with each other while the item's own settings let each appearance have
+its own weight.
+
+The thing to remember is that pooling is a promise you might later want to break.
+If the third appearance of a phrase needs a different ending, editing it in
+place will change all of them. Take that item out of the pool first, so that it
+has its own copy, and then edit. There is an action for that. It is also worth
+checking Reaper's preference for whether pasting or duplicating MIDI pools it by
+default, so that you are never surprised in either direction.
+
+My rule of thumb is this. If I would be annoyed to find the copies had drifted
+apart, pool them. If I expect them to drift, copy them. If it just needs to go
+round again right here, loop it.
+
+* What I still miss
+
+Last time the rack was my main complaint. Ableton and Bitwig show a track's
+devices as a chain you can read across the screen, while Reaper keeps them in a
+list in a window you open.
+
+I still miss it, but not as much.
+
+I don't have a grand explanation. Reaper has not grown a rack since then. Some of
+it is surely familiarity: once you know where the effects are, going to them
+stops feeling like a detour. And in a project like this one, a lot of the work is
+notes and envelopes, with the two shared reverbs set up once and then fed by
+sends. I'm not forever reaching into a device chain.
+
+The long menus, on the other hand, don't bother me any more. That complaint has simply gone. I said then that they could be overwhelming, and they are still long.
+What changed is what I need from them. When I didn't know where anything was, a
+menu was something I had to read from top to bottom. Now I mostly go to a menu
+already knowing what I'm after, and between the action list and the one key I've
+added, I visit them less.
+
+It is a useful reminder about first impressions. I blamed the program for two of the things I disliked in
+the first week, and at least one of them turned out to be me not knowing it yet. I couldn't have told you which was which at the
+time.
+
+* Where this leaves me
+
+Looking back over the week, the changes are small enough to list in a few lines.
+Tracks that accept whatever I put on them. Automation that appears when I press
+=A= and leaves when I press it again. A thin strip at the top that shows me where
+I am. Items that repeat themselves, and others that stay in step with each other.
+
+But they add up to something I didn't have in the first week, which is the sense
+that the program is taking my side. When something was in the way, there turned
+out to be a way to move it. When something was missing, I could make it. Ableton
+has an overview that I love, and now Reaper has one too, because I wanted it to.
+
+That has a cost, as I said before. Every change is mine to remember and mine to
+repair. If I move to another machine, the key binding and the script have to
+come with me. A program with everything built in asks none of that of you. But
+so far the list is short, each item on it came from a real irritation, and I
+understand all of it, since I either chose it or wrote it.
+
+If you are in your own first weeks with Reaper, here is what I would suggest, on
+top of what I said last time:
+
+1. Use it for real work before changing anything. Your irritations are the best
+   list of things to customise.
+2. Change one thing at a time. A single well-chosen key is worth more than fifty
+   you won't remember.
+3. When you miss something from another DAW, say precisely what you miss. 'The
+   overview strip' is a project you can finish. 'Make it feel like Ableton' is
+   not.
+4. Check whether the thing already exists as an action before you write it.
+5. Try pooled items on any phrase that comes back.
+
+I'm still not choosing a winner. I like Ableton Live, Bitwig and FL Studio, and
+a fair amount of what I have enjoyed this week is Reaper reminding me of one or
+another of them. What Reaper offers is the chance to collect those reminders in
+one place, a piece at a time, in whatever order my own writing asks for them.
+
+The next piece will probably be whatever annoys me twice.

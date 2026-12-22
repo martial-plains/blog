@@ -1,0 +1,647 @@
+#+TITLE: Att få Reaper att passa mitt sätt att skriva musik
+#+SUBTITLE: Spår som tar emot vad som helst, ett nytt kortkommando, en egen minikarta och noter som ändras tillsammans
+#+DATE: <2026-12-22 08:00>
+#+TIMEZONE: America/Port_of_Spain
+#+LANGUAGE: sv
+#+OPTIONS: toc:nil num:nil ^:{}
+#+FILETAGS: :music:audio:reaper:daw:lua:
+#+HERO: banner.sv.svg
+#+HERO_ALT: En mörk banner med texten Reaper på mitt sätt ovanför ett arrangemang i miniatyr med en blå ram runt en del av det
+#+DESCRIPTION: Några veckor efter att allt i Reaper kändes främmande började jag böja det efter hur jag skriver musik: spår som tar emot vad som helst, automation på en tangent, en översikt à la Ableton skriven i Lua och MIDI-klipp som loopar eller delar noter.
+
+Tidigare i månaden [[file:../2026-12-08-first-week-with-reaper/index.org][skrev jag om mina första dagar med Reaper]]. Det var lite som att
+byta textredigerare: allt jag var van vid fanns, bara inte där jag letade. Jag
+klagade på utseendet, på de ändlösa menyerna och på racket som inte finns. Och
+jag sa att varje anpassning är ett lån man tar på sin egen tid.
+
+Den här veckan tog jag lånet.
+
+Jag fortsatte göra saker i Reaper, och någonstans på vägen bytte jag fråga. Från
+”var har Reaper lagt den här?” till ”var vill /jag/ ha den?”. Det är en betydligt
+roligare fråga, och alla program låter en inte ställa den. Det visade sig att jag
+kunde bygga om Reaper efter hur jag faktiskt skriver musik.
+
+Här är vad det har blivit hittills. Inget av det är särskilt märkvärdigt: hur
+spåren fungerar, vad jag gör med automationen, ett kortkommando, ett skript
+jag har skrivit själv och två sorters MIDI-klipp som gör att jag slipper göra
+samma ändring flera gånger. Ihop har det förändrat känslan mer än något tema
+hade kunnat.
+
+* Låten på skärmen
+
+Det är lättare om det finns något konkret att peka på. Alla skärmbilder kommer
+från samma projekt, /The Night I Let You Go/. Jag tänker släppa den på Spotify i
+början av nästa år, så tills vidare får du bara 30 sekunder:
+
+#+begin_export html
+<audio controls preload="metadata" src="the-night-i-let-you-go-preview.mp3"></audio>
+#+end_export
+
+#+CAPTION: Projektet under uppspelning. Den smala remsan under transportknapparna kommer att få en rejäl del av det här inlägget.
+#+ATTR_HTML: :alt Ett arrangemang i Reaper med en pianomapp och en stråkmapp, färgade MIDI-klipp, namngivna regioner överst och en smal översiktsremsa ovanför :style width:100%;max-width:100%
+[[file:arrange.png]]
+
+Låten går i g-moll, 4/4, och börjar i makliga 54 slag i minuten. Markörerna
+längst upp är själva planen: rubato i början, accelerando upp till 64 BPM längre
+fram, och sedan en markör där det bara står CLIMAX. Regionerna har också namn:
+/Before Midnight/, /The Motif, Sinking/, /The Machines Keep Counting/, /The Cello,
+Pleading/, /Don't Go/ och /Climax - The Moment/. Längre än så räcker inte skärmen,
+men låten fortsätter åt höger.
+
+Spåren ligger i två mappar. Den ena är pianot, uppdelat i melodi och
+ackompanjemang. Den andra är stråkarna: soloviolin, solocello, förstafioler,
+andrafioler, violor och lite till nedanför fönsterkanten. Varje mapp är också en
+buss, så jag kan behandla pianot eller hela stråksektionen som ett enda ljud.
+Spåren har dessutom sends till två gemensamma rum, Concert Hall och Infinite
+Space.
+
+Jag döper gärna regioner som om de vore scener. ”Takt 25–32” talar om var något
+ligger. /The Cello, Pleading/ talar om vad det är till för, och det är just det jag
+lär ha glömt nästa gång jag öppnar projektet.
+
+Något jättebygge är det inte: omkring sextiosex takter och ett trettiotal spår.
+Men det är redan för stort för att få plats på en gång, och därifrån kommer det
+mesta av det här.
+
+* Spår som tar emot vad som helst
+
+Det första jag gillade, och som jag inte behövde anstränga mig det minsta för att
+upptäcka, är att ett spår i Reaper inte är någon särskild sorts spår. Man skapar
+det och lägger saker på det. MIDI går bra, ljud går bra, och man behöver inte
+bestämma sig i förväg.
+
+Har man bara använt program där det är så, låter det knappast värt att nämna. Har
+man använt andra känner man igen den lilla ceremonin: ska det vara ett MIDI-spår
+eller ett ljudspår? Väljer man fel får man göra ett nytt. Det är en fråga om
+programmets arkivsystem, ställd just när man försöker tänka på musik.
+
+Två program jag redan gillar löser det på var sitt sätt. I FL Studio är spåren i
+spellistan allmänna banor där mönsterklipp, ljudklipp och automationsklipp får
+samsas. Man kan lägga i princip vad som helst var som helst. Bitwig har
+hybridspår, som rymmer både notklipp och ljudklipp sida vid sida. Reaper hamnar
+för mig någonstans mittemellan. Spåret är en riktig kanal med egna effekter och
+egen routing, som i Bitwig, men bryr sig inte nämnvärt om vad man släpper där,
+som i FL Studio.
+
+Jag ska vara ärlig med hur långt jag har utnyttjat det. Just nu har jag inte ett
+enda projekt med både MIDI och ljud på samma spår. Låten ovan är MIDI från början
+till slut. Det här är alltså ingen berättelse om ett finurligt hybridarrangemang,
+utan något mer blygsamt: det kändes bra att möjligheten finns, och att jag inte
+skulle behöva bygga om något den dag jag vill använda den.
+
+Det spelar roll när man skriver. En idé börjar ofta som en sak och slutar som en
+annan. Man ritar en fras som noter och vill senare ha den som ljud, för att
+klippa sönder den, vända slutet bakochfram eller tona in den ur tystnaden. Det är
+skönt att veta att resultatet kan bo på samma bana som noterna det kom ifrån.
+
+Samma tänk gäller mappar. En mapp i Reaper är ett spår med andra spår inuti, så
+det som håller ihop stråkarna kan självt ha effekter. Det går att fälla ihop
+medan jag jobbar med pianot. På skärmbilden syns också att noterna från
+underspåren ritas svagt på mappens egen bana, så den är inte bara en tom rand.
+
+En allmän idé som får göra flera jobb – det verkar vara ett ledmotiv i Reaper.
+Det finns färre sorters saker att lära sig, och var och en kan mer. Priset är att
+programmet inte hindrar en från att göra något märkligt, som att lägga en stämma
+där man aldrig hittar den igen. Det priset betalar jag gärna.
+
+* Automationen: till nytta och i vägen
+
+Under stråkspåren i projektet ligger automation. Om ordet är nytt: det är en
+inspelning av hur ett reglage rör sig över tid. I stället för att ställa in en
+ratt en gång ritar man vad den ska göra genom låten, och programmet vrider på den
+åt en. Reaper kallar kurvorna envelopes.
+
+Soloviolinen och solocellon har två var, märkta Dynamics (CC1) och Expression
+(CC11). Siffrorna är MIDI-kontrollernummer. Med samplade stråkar är det till stor
+del sådana reglage som avgör om en fras andas eller ligger platt. En lång ton på
+ett stråkinstrument låter sällan likadant från början till slut. Den sväller,
+lutar sig fram och drar sig undan, och varken klaviatur eller pianorulle gör det
+av sig själv.
+
+Banorna behövs alltså. Varje kurva dyker upp under sitt spår, med en liten panel
+till vänster och en egen rad punkter på tidslinjen. Det gillade jag. Ordning och
+reda. Jag behöver aldrig leta efter cellons dynamik, den ligger precis under
+cellon. Man ser tydligt vilket spår varje bana hör till, och var och en har en
+enda uppgift.
+
+Så här ser det ut med kurvorna framme:
+
+#+CAPTION: Envelopes synliga. De två soloinstrumenten har fått två banor var.
+#+ATTR_HTML: :alt Arrangemanget med automationsbanor för Dynamics och Expression under soloviolin och solocello, som trycker ner de andra spåren :style width:100%;max-width:100%
+[[file:envelopes-shown.png]]
+
+Och så här med dem gömda:
+
+#+CAPTION: Samma ställe med envelopes dolda.
+#+ATTR_HTML: :alt Samma arrangemang utan automationsbanor, med betydligt fler instrumentspår synliga :style width:100%;max-width:100%
+[[file:envelopes-hidden.png]]
+
+Räkna spåren. Med banorna öppna tar listan slut vid förstafiolerna. Med dem
+stängda når den ner till violorna, och andrafiolerna syns i sin helhet.
+Automationen för bara två instrument kostar ungefär två spår i höjdled. Hade
+varje stråkstämma haft sitt eget par skulle jag skrolla hela tiden och knappt se
+något av låten.
+
+Där sitter konflikten. När jag redigerar en kurva är banan det viktigaste på
+skärmen. Resten av tiden är den skräp. Den stämmer fortfarande och gör sitt jobb,
+men jag behöver inte titta på den för att skriva en melodi.
+
+Lösningen är inte att välja mellan att se automationen och att gömma den. Den är
+att göra bytet nästan gratis.
+
+* En tangent: A
+
+Reaper har en åtgärdslista, som jag förra gången nämnde som stället där man slår
+upp saker. Det är också där man delar ut tangenter. Varje kommando är en rad med
+kortkommandot i första kolumnen. Markera raden, lägg till en tangent, klart.
+
+#+CAPTION: Åtgärdslistan filtrerad på ”toggle”. Raden med A är den jag använder.
+#+ATTR_HTML: :alt Reapers Actions-fönster med kommandon för att visa och dölja envelopes, tangenten A kopplad till Toggle show all active envelopes for all tracks :style width:100%;max-width:100%
+[[file:actions.png]]
+
+Kommandot jag var ute efter heter /Envelope: Toggle show all active envelopes for
+all tracks/. Det fick =A=. A som i automation – inget att lägga på minnet.
+
+Det lönar sig att läsa namnet långsamt, för grannarna i listan är nästan
+likadana. På bilden syns fyra, min inräknad:
+
+| Kommando                                        | Vilka kurvor | Vilka spår |
+|-------------------------------------------------+--------------+------------|
+| Toggle show all active envelopes for all tracks | Aktiva       | Alla       |
+| Toggle show all active envelopes for tracks     | Aktiva       | Markerade  |
+| Toggle show all envelopes for all tracks        | Samtliga     | Alla       |
+| Toggle show all envelopes for tracks            | Samtliga     | Markerade  |
+
+I namnen gömmer sig två val. Dels /all tracks/ mot /tracks/: den kortare varianten
+gäller de spår du har markerat. Dels /active/ mot /all/: en aktiv envelope är
+påslagen och gör något. Med ”alla” kan banor dyka upp som finns men inte används,
+och det är mer än jag vill ha när hela poängen är att se mindre.
+
+=A= visar alltså den automation som faktiskt påverkar låten, överallt, och ett
+tryck till stoppar undan den. Jag kan gå från att skriva noter till att forma
+dynamik och tillbaka utan att öppna en meny eller pricka en liten knapp på varje
+spår.
+
+Det är en pytteliten sak. En tangent. Ändå gick min inställning till banorna från
+lätt irritation till ingen alls. De slutade vara något skärmen utsatte mig för och
+blev något jag ber om.
+
+** Tangenterna jag lät vara
+
+Än så länge är =A= den enda tangent jag har bundit.
+
+Jag hade kunnat ägna en kväll åt listan och gett allt ett kortkommando. Det finns
+att ta av. Men jag vet inte än vad jag gör så ofta att det förtjänar en tangent,
+och ett kortkommando jag sätter på en gissning har jag glömt nästa vecka. Eller
+värre: det hamnar på en tangent som redan gjorde något bra.
+
+Jag gillar att valet går åt båda håll. Jag bestämmer vad som får en tangent och
+vad som inte får det. Sådant jag gör en gång i månaden kan ligga kvar i listan,
+där jag söker på namnet. Sådant jag gör med några minuters mellanrum får förtjäna
+sin plats. Envelope-växlingen gjorde det nästan direkt, för jag märkte kostnaden
+varje gång: antingen var banorna i vägen eller så saknades de.
+
+Det duger nog som allmän regel: bind inte det du tror att du kommer att behöva.
+Bind det som redan har stört dig två gånger.
+
+Så gör jag med andra verktyg jag bryr mig om. I Emacs kom jag inte med en färdig
+uppsättning egna bindningar. De har kommit till en efter en, var och en på
+grund av något som retade mig, och det är därför jag minns dem.
+
+* Översikten jag saknade
+
+Så till den större förändringen.
+
+Ableton Live har en remsa högst upp i arrangemanget som heter Arrangement
+Overview. Det är hela låten i miniatyr: varje klipp som en färgflisa, och en ram
+runt det man tittar på just nu. Dra i ramen för att förflytta dig. Dra upp eller
+ner för att zooma. Dra i kanterna för att se mer eller mindre. Bitwig och FL
+Studio har sina sätt att ge överblick, men det är Abletons utseende jag verkligen
+gillar.
+
+Delvis är det praktiskt. I ett långt arrangemang tappar man orienteringen så fort
+man zoomar in för att peta i något. Översikten ger den tillbaka hela tiden, utan
+att man måste zooma ut och sedan hitta tillbaka.
+
+Och delvis är det ren estetik. Så liten blir en låt till en form. Man ser att
+början är gles, att det tätnar längre fram, att ett parti går i en enda färg. Jag
+skrev förra gången att man glor på sin DAW i timmar, så det spelar roll vad man
+glor på.
+
+Det ville jag ha i Reaper, så jag skrev det. Det är ett Lua-skript som heter
+*ReaMinimap*, och det är remsan mellan transportknapparna och tidslinjen:
+
+#+CAPTION: ReaMinimap. Varje tunn linje är ett spår, färgerna kommer från klippen, den blå ramen är det som syns och det vita strecket är uppspelningsläget.
+#+ATTR_HTML: :alt En bred, mycket tunn remsa med färgade streck för hela låten, en blå rektangel runt de första två tredjedelarna och en vit lodrät linje :style width:100%;max-width:100%
+[[file:overview.png]]
+
+Stort är det inte på något vis: en fil på under fyrahundra rader. Inga tillägg
+krävs, och det körs som vilken Reaper-åtgärd som helst. Kör en gång så kommer
+remsan fram, kör igen så stängs den.
+
+** Vad det gör
+
+Styrningen följer vad händerna väntar sig från Ableton, plus lite till.
+
+- Dra i ramen för att skrolla.
+- Dra ramen uppåt eller nedåt för att zooma.
+- Dra i någon av kanterna för att ändra bredden.
+- Klicka någon annanstans för att hoppa dit.
+- Dubbelklicka för att se hela projektet.
+- Mushjulet skrollar; med Ctrl (Cmd på Mac) zoomar det.
+- Högerklicka för menyn: docka, visa regioner, välj hur spåren ska hanteras eller
+  stäng.
+- Mellanslag startar och stoppar som vanligt.
+
+Den sista punkten låter för liten för att nämna. Det är den inte. Ett
+skriptfönster kan ta tangentbordsfokus, och en minikarta som sväljer mellanslaget
+efter ett klick är en minikarta man snart lär sig att inte klicka på. Därför
+fångar skriptet upp mellanslaget och skickar det vidare till Reapers vanliga
+play/stop.
+
+** Varför Reaper går med på det
+
+Reapers skriptsystem heter ReaScript. Det tar Lua, Python och EEL2. ReaMinimap är skrivet i Lua, som till skillnad från
+Python kan rita ett eget gränssnitt, vilket även EEL2 kan. ReaScript ger skriptet
+två saker som behövs här.
+
+Den första är möjligheten att fråga ut projektet: hur många spår det finns, vad
+som ligger på dem, var varje klipp börjar, hur långt det är, vilken färg det har
+och vilket tidsavsnitt arrangemanget visar. Samma gränssnitt kan också ändra den
+vyn.
+
+Den andra är =gfx=, ett litet ritbibliotek. Det öppnar ett fönster, ritar
+rektanglar och linjer och berättar var musen är och vilka knappar som hålls nere.
+Några färdiga kontroller finns inte, varken skjutreglage eller rullist. Vill man
+ha något som beter sig som en dragbar ruta får man rita en ruta och räkna ut
+dragandet själv.
+
+För det här passar det perfekt. En minikarta är bara rektanglar.
+
+En ReaScript-vana tar en stund att vänja sig vid. Ett skript får inte snurra i en
+evig loop, för då fryser Reaper. I stället gör huvudfunktionen ett varv och ber
+sedan att få bli anropad igen om en liten stund:
+
+#+begin_src lua
+local function loop()
+  local ch = gfx.getchar()
+  if ch < 0 then return end          -- fönstret stängt
+  -- ...titta på projektet, rita, ta hand om musen...
+  gfx.update()
+  r.defer(loop)
+end
+#+end_src
+
+=r.defer(loop)= betyder ungefär ”ring mig igen när du har gjort ditt”. (=r= är bara
+kort för =reaper=.) Däremellan får Reaper vara Reaper, och uppspelningen rullar på
+medan remsan hänger med.
+
+** Att samla ihop låten
+
+Första riktiga jobbet är att plocka fram det som ska ritas. Skriptet går igenom
+spåren och behåller de synliga som har minst ett klipp. Vart och ett blir en rad,
+och varje klipp kokas ner till fyra uppgifter: position, längd, färg och om det är
+tystat.
+
+#+begin_src lua
+for t = 0, r.CountTracks(0) - 1 do
+  local tr = r.GetTrack(0, t)
+  local n = r.CountTrackMediaItems(tr)
+  if n > 0 and r.IsTrackVisible(tr, false) then
+    local row = { track = t, mute = r.GetMediaTrackInfo_Value(tr, "B_MUTE") > 0 }
+    local tc = r.GetTrackColor(tr)
+    for i = 0, n - 1 do
+      local it = r.GetTrackMediaItem(tr, i)
+      local c = r.GetDisplayedMediaItemColor(it)
+      if c == 0 then c = tc end
+      -- spara position, längd, färg och mute
+    end
+    rows[#rows + 1] = row
+  end
+end
+#+end_src
+
+Kravet på minst ett klipp gör tyst nytta. Mina två mappspår har inga egna klipp
+och slipper därför bli tomma ränder i översikten.
+
+Färgen är den Reaper visar på klippet, annars spårets. Därför ser remsan ut som
+mitt projekt och inte som vilket som helst: pianot är lika gult och stråkarna lika
+röda. Tystade klipp och spår ritas svagt – de finns, men hörs uppenbart inte.
+
+Lägg märke till vad som /inte/ samlas in. Inga noter, inga vågformer, inga toningar.
+I den här storleken vore det bara brus. En minikarta är användbar tack vare det den
+utelämnar.
+
+** Rita en gång, visa många gånger
+
+Remsan ritas om många gånger i sekunden, eftersom uppspelningsläget och musen rör
+sig. Låten själv ändras sällan i jämförelse. Att gå igenom vartenda klipp i varje
+bildruta för att rita exakt samma bild vore slöseri som dessutom växer med
+projektet.
+
+Så arrangemanget ritas till en bild utanför skärmen, och i varje bildruta kopieras
+den bilden till fönstret i ett svep. Ovanpå ritas bara det som rör sig:
+skuggningen utanför vyn, ramen, redigeringsmarkören och spellinjen.
+
+För att veta när bilden är inaktuell byggs en kort sträng av allt som kan påverka
+den:
+
+#+begin_src lua
+local key = table.concat({
+  r.GetProjectStateChangeCount(0), r.CountTracks(0), r.CountMediaItems(0),
+  w, h, string.format("%.3f", total), tostring((r.EnumProjects(-1)))
+}, "|")
+#+end_src
+
+Reaper har en räknare som tickar upp när projektet ändras, och den gör grovjobbet.
+Resten täcker fönstrets storlek, längden som visas och vilket projekt som ligger
+främst. Är strängen oförändrad duger den gamla bilden, annars samlar och ritar
+skriptet på nytt.
+
+Jag gillar mönstret för att det inte försöker vara smart med /vad/ som ändrades. Det
+frågar bara om något gjorde det. Några hundra rektanglar efter en redigering kostar
+nästan ingenting. Det man ville undvika var att rita dem när inget hade hänt.
+
+** En hel låt på en strimma
+
+Remsan är väldigt smal. Fönstret på mina bilder är bara några tiotal pixlar högt,
+och ett projekt kan lätt ha fler spår än det finns plats för som egna linjer.
+
+Skriptet räknar därför ut hur många banor som ryms med en viss minsta tjocklek.
+Finns det färre spår får alla en egen. Finns det fler får grannar dela:
+
+#+begin_src lua
+local lanes = math.min(#rows, math.max(1, math.floor(avail / (3 * scale))))
+-- ...
+local lane = math.floor((k - 1) * lanes / #rows)
+#+end_src
+
+Andra raden sprider raderna jämnt över banorna. Delning tappar information, men ett
+läsbart streck för två spår slår två osynliga.
+
+Samma omtanke syns i smådetaljerna. Varje klipp ritas minst en pixel brett, så att
+ett kort klipp inte försvinner i en lång låt. Färgerna ljusas upp en aning, för
+tunna mörka streck syns inte mot mörk bakgrund. Måtten multipliceras med =scale=,
+som kommer från skärmens pixeltäthet, så att linjerna inte blir hårstrån på en
+Retina-skärm.
+
+Längst upp i remsan går ett ännu tunnare band för regionerna, i deras egna färger.
+I en låt upplagd som den här är det nog den nyttigaste delen: när man väl vet vilken
+färg /The Cello, Pleading/ har kan man sikta på den utan att läsa ett ord.
+
+** Att dra i rutan
+
+Det som får det hela att kännas som ett reglage och inte en bild är mest muskoden.
+
+Allt vilar på ett enda tal: hur många pixlar en sekund musik motsvarar, alltså
+remsans bredd delat med projektets längd. Med det blir vyns början och slut rutans
+vänster- och högersida, och en musposition blir en tidpunkt.
+
+När knappen trycks ner frågar skriptet var pekaren är. Inom några pixlar från
+vänsterkanten betyder ändra storlek därifrån, likadant till höger. Mitt i rutan
+betyder flytta. Överallt annars betyder hoppa: centrera vyn där och fortsätt sedan
+som en flytt, så att man kan klicka och dra i samma rörelse. Muspekaren byter form
+när man svävar över, så man vet vad man är på väg att få.
+
+En detalj om vad som händer när man zoomat in långt förtjänar att lyftas fram.
+Rutan blir då så smal att de två kantzonerna skulle täcka hela, och det vore
+omöjligt att få tag i mitten. Då slutar skriptet erbjuda kanterna och behandlar
+hela rutan som flyttbar.
+
+Lodrätt drag zoomar:
+
+#+begin_src lua
+local dy = my - drag.my
+if math.abs(dy) > 8 * scale then drag.zoom = true end
+local sp = drag.zoom
+  and clamp(drag.span * math.exp(-dy / (70 * scale)), MIN_SPAN, drag.total)
+  or drag.span
+local mid = (drag.s + drag.e) / 2 + dt
+set_view(mid - sp / 2, sp, drag.total)
+#+end_src
+
+Här ryms två beslut. Det första är en liten dödzon: den lodräta rörelsen måste
+passera en tröskel innan zoomen går igång. Ingen drar spikrakt i sidled, och utan
+den skulle varje skroll också pilla lite på zoomen.
+
+Det andra är =math.exp=. Zoom handlar om förhållanden. Att gå från fyra takter till
+två känns som samma steg som från fyrtio till tjugo. En exponentialfunktion ger
+just det: lika långa musrörelser multiplicerar spannet med samma faktor. En linjär
+variant hade varit hopplöst grov inzoomad och plågsamt trög utzoomad.
+
+Och eftersom =mid= fortfarande följer sidledsrörelsen kan man skrolla och zooma i ett
+enda drag, vilket var precis det jag ville ha från Abletons version.
+
+Projektlängden fryses dessutom så länge draget pågår. Längden remsan visar tar
+hänsyn till var vyn slutar, så utan det skulle skalan kunna ändras under pekaren om
+man drog förbi slutet.
+
+** Vilka spår tittar jag på?
+
+Läget i sidled är enkelt, för Reaper berättar exakt vilket tidsavsnitt som syns.
+Läget i höjdled är en helt annan historia, och koden för det är skriptets längsta
+resonemang.
+
+Det spelar roll eftersom översikten kan mer än att visa allt lika. I
+högerklicksmenyn finns tre lägen: framhäv spåren du har skrollat till, visa bara
+dem eller visa alla likadant. Förvalet är att bara visa det som syns, så att remsan
+följer med när jag rör mig från pianot ner till stråkarna.
+
+Reaper talar om hur högt varje spår är och var överkanten ligger. Ett spår som
+skrollats ut uppåt är lätt att räkna bort, eftersom även underkanten ligger högre än vyns överkant.
+Ett spår nedanför fönstret är knepigare, för då måste man också veta hur högt
+fönstret är.
+
+Det finns ett frivilligt tillägg, js_ReaScriptAPI, som helt enkelt kan uppge höjden.
+Skriptet använder det om det finns. Jag ville ändå inte kräva det, så det finns en
+reservmetod som går ut på att fråga: vad ligger på skärmen där det här spårets panel
+borde vara? Svarar Reaper med spåret syns det. Svarar det något annat ligger spåret
+utanför. Skriptet betar av listan nedåt och ger upp efter tre bommar i rad.
+
+Så har vi specialfallen. Spår i en stängd mapp saknar höjd och räknas som att de
+ligger där mappen är. Fastnålade spår står still när resten skrollar. Skärmkoordinater
+i macOS går uppåt, tvärtemot vad man kunde tro, så testet provar punkter som funkar
+åt båda hållen. Att fråga om allt detta i varje bildruta vore slöseri, så svaret
+återanvänds tills ett spår flyttas eller en halv sekund har gått.
+
+Och går inget av det så gissar skriptet inte. Det visar alla spår och lägger en grå
+rad i menyn om att Reaper inte uppgav vilka spår som syns. Hellre en funktion som
+erkänner att den inte går att använda än en som med stor säkerhet lyser upp fel
+stråkar.
+
+** Att uppföra sig som en del av programmet
+
+Sista biten av skriptet handlar om hyfs.
+
+Det minns hur man lämnade det: storlek, var det var dockat, om regioner visas och
+vilket spårläge man valt. Första gången man dockar det letar det efter en docka
+överst i fönstret, där en översikt hör hemma, och tar annars en ledig. Det
+meddelar Reaper att en andra körning ska stänga det och markerar sig som påslaget,
+så att en verktygsfältsknapp kan tändas.
+
+#+begin_src lua
+r.atexit(function()
+  save()
+  if r.set_action_options then r.set_action_options(8) end
+  gfx.quit()
+end)
+
+if r.set_action_options then r.set_action_options(1 | 4) end
+#+end_src
+
+Inget av det här ritar något. Allt avgör om ett skript känns som ett verktyg eller
+som ett experiment man får rigga på nytt varje morgon.
+
+Färgerna är matchade mot Nordlys, temat på skärmbilderna, vilket gör mycket för att
+remsan ska se ut att höra hemma där.
+
+** Vad det inte gör
+
+Det är en navigator, ingen redigerare. Man kan inte flytta ett klipp i den, markera
+det eller döpa om en region. Varken noter eller vågformer ritas. När spår delar bana
+går det inte att se vilket av dem ett streck hör till.
+
+Inget av det stör mig. Varje tillägg skulle göra den mer lik ett andra
+arrangemangsfönster, och ett sådant har jag redan, precis under.
+
+Den är också bunden till miljön den byggdes i. Färgerna står överst i filen, så med
+ett helt annat tema kan den sticka ut tills man ändrar dem. Det är några rader.
+
+Att skriva det var dessutom ett bra svar på min egen varning om anpassningar. Risken
+är att man bygger på verktyget i stället för att använda det. Ett skript med en
+tydlig uppgift, efter en förlaga jag redan visste att jag gillade, är ett ganska
+ofarligt projekt. Jag visste när det var klart: när det gjorde samma sak som Abletons översikt.
+
+* Loopar och poolade klipp
+
+Det sista har jag inte byggt. Det kan Reaper redan, och jag älskar det: MIDI-klipp
+kan loopas och de kan poolas, det vill säga dela innehåll. Ihop påminner de mig om
+både FL Studio och Ableton.
+
+Det låter som samma sak men löser olika problem.
+
+** Loop: ett klipp som går runt
+
+Ett loopat klipp har ett innehåll, säg en figur på två takter, och man drar i
+högerkanten för att förlänga det. I stället för tystnad börjar Reaper om från
+början, så många gånger man vill, och markerar varje varv med ett litet hack i
+klippet. Det är fortfarande ett klipp. Ändra en not och alla varv ändras, för noten
+fanns bara en gång.
+
+Har du dragit ut ett loopklipp i Ableton kan du redan greppet. Det är rätt verktyg
+för sådant som upprepas rygg mot rygg: ett ostinato, ett trumkomp eller en
+vänsterhand som ligger kvar medan saker händer ovanför.
+
+Inställningen heter /Loop source/ och finns i klippets egenskaper. Vägrar ett klipp
+att gå runt och bara ger tomrum är det där man tittar först.
+
+** Poolning: flera klipp, samma noter
+
+Poolade klipp är separata klipp på olika ställen som alla pekar på samma MIDI-data.
+Ett i versen, ett tjugo takter senare och ett i slutet. Ändrar du en not i ett av
+dem ändras den i alla.
+
+FL Studio-användaren i mig nickar direkt. Där skriver man ett mönster en gång, lägger
+ut det där man vill ha det och ändrar överallt genom att ändra mönstret. Reapers
+poolade klipp ger mig samma tänk utan att hela arrangemanget måste bli mönster. De
+flesta klipp förblir självständiga, och jag poolar bara dem som ska vara samma sak.
+
+En poolad kopia får man genom att hålla modifieringstangenter medan man drar ett
+klipp (i Windows Ctrl+Alt+Shift; på Mac får man kika bland musmodifierarna), eller
+med åtgärden som klistrar in klipp som poolad MIDI. Sök på ”pool” i åtgärdslistan så
+dyker kommandona upp.
+
+Skillnaden i praktiken är enkel. Jag behöver inte längre göra samma ändring på flera ställen. Kommer en fras tre gånger och jag vill byta en not, så byter
+jag en not. Jag behöver inte minnas var de andra kopiorna ligger, och jag kan inte
+uppdatera två och glömma den tredje.
+
+Det misstaget är lömskt, för inget ser fel ut. Någonstans har låten en lite annan
+ton, och den kan slinka förbi många gånger innan man hör den. Sedan får man lista ut
+vilken version det var tänkt att vara.
+
+** Samma noter, annan tyngd
+
+I projektet ovan har flera pianoklipp en liten ikon bredvid mute-knappen, vilket är
+Reapers sätt att säga att de är poolade. Titta på melodin: frasen i /The Motif,
+Sinking/ återkommer i /The Machines Keep Counting/, och båda bär ikonen.
+
+Men den andra är också märkt =[Vel x1.24]=, och ett av ackompanjemangsklippen
+=[Vel x1.30]=. Så skriver Reaper när man har vridit upp volymratten på ett MIDI-klipp:
+då skalas velocity, anslagsstyrkan, för just det klippet. Justeringen hör till
+klippet, inte till de delade noterna. Frasen kan alltså komma tillbaka med samma
+toner och rytm, men slagen hårdare.
+
+Det här tycker jag är den nyttigaste kombinationen i hela arrangemanget. Ett
+långsamt stycke hålls till stor del ihop av upprepning. Man säger något och säger det
+igen, och andra gången ska det inte vara en fotostatkopia. Poolningen håller noterna
+eniga med varandra, medan klippets egna inställningar ger varje framträdande sin
+tyngd.
+
+Det man får komma ihåg är att poolning är ett löfte man kan vilja bryta. Ska frasen
+ha ett annat slut tredje gången ändrar en direkt redigering alla tre. Lyft först ut
+klippet ur poolen, så att det får en egen kopia, och redigera sedan. Det finns en
+åtgärd för det. Kolla också Reapers inställning för om inklistrad eller duplicerad
+MIDI poolas automatiskt, så slipper du överraskningar åt båda håll.
+
+Min tumregel: skulle jag bli sur om kopiorna hade glidit isär, poola. Väntar jag mig
+att de ska glida isär, kopiera. Ska något bara gå ett varv till på samma ställe,
+loopa.
+
+* Det jag fortfarande saknar
+
+Racket var förra gångens största klagomål. Ableton och Bitwig visar spårets enheter
+som en kedja man läser tvärs över skärmen, medan Reaper har dem i en lista i ett
+fönster man får öppna.
+
+Jag saknar det fortfarande, men inte lika mycket.
+
+Någon storslagen förklaring har jag inte. Reaper har inte fått något rack sedan dess.
+En del är säkert vana: när man vet var effekterna finns slutar turen dit att kännas
+som en omväg. Och i ett projekt som det här går mycket av tiden till noter och
+kurvor, medan de två gemensamma reverben ställs in en gång och sedan bara matas via
+sends. Jag rotar inte i någon enhetskedja stup i kvarten.
+
+De långa menyerna bryr jag mig däremot inte om längre. Det klagomålet är helt enkelt
+borta. Jag kallade dem överväldigande, och de är lika långa som då. Det som har
+ändrats är vad jag behöver dem till. När jag inte visste var något fanns fick jag
+läsa dem uppifrån och ner. Nu öppnar jag dem oftast med ett mål, och med
+åtgärdslistan och min enda tangent hamnar jag där mer sällan.
+
+En nyttig påminnelse om första intryck. Två av sakerna jag ogillade första veckan
+skyllde jag på programmet, och åtminstone en visade sig bero på att jag inte
+kände det än. Då hade jag inte kunnat säga vilken som var vilken.
+
+* Var jag står nu
+
+Veckans förändringar får plats på några rader. Spår som tar emot vad jag än lägger
+där. Automation som kommer fram när jag trycker =A= och försvinner när jag trycker
+igen. En smal remsa överst som visar var jag är. Klipp som upprepar sig själva och
+andra som håller sig i takt med varandra.
+
+Men tillsammans ger de något jag inte hade första veckan: känslan av att programmet är
+på min sida. När något var i vägen gick det att flytta. När något saknades kunde jag
+göra det. Ableton har en översikt jag älskar, och nu har Reaper det också, för att jag
+ville det.
+
+Det kostar, som jag sa förra gången. Varje ändring får jag själv hålla reda på och laga. Byter
+jag dator måste kortkommandot och skriptet följa med. Ett program med allt inbyggt
+kräver inget sådant. Men än så länge är listan kort, varje punkt har uppstått ur en
+verklig irritation, och jag förstår dem alla, eftersom jag antingen har valt dem eller
+skrivit dem.
+
+Är du själv i dina första veckor med Reaper? Då föreslår jag det här, utöver det jag
+sa sist:
+
+1. Gör riktiga saker i programmet innan du ändrar något. Irritationerna är den bästa
+   att-göra-listan du kan få.
+2. Ändra en sak i taget. En välvald tangent är mer värd än femtio du inte minns.
+3. Saknar du något från en annan DAW, säg exakt vad. ”Översiktsremsan” är ett projekt
+   man kan bli klar med. ”Få det att kännas som Ableton” är det inte.
+4. Kolla om det redan finns som åtgärd innan du skriver det.
+5. Testa poolade klipp på varje fras som kommer tillbaka.
+
+Någon vinnare utser jag fortfarande inte. Jag gillar Ableton Live, Bitwig och FL
+Studio, och mycket av veckans glädje var Reaper som påminde mig om något av dem. Reaper ger mig möjligheten att samla allt det där på ett ställe, en sak i taget, i
+den ordning mitt eget skrivande ber om dem.
+
+Nästa punkt blir förmodligen det som stör mig två gånger.

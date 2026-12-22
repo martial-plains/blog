@@ -1,0 +1,678 @@
+#+TITLE: Reaper so zurechtbiegen, wie ich Musik schreibe
+#+SUBTITLE: Spuren, die alles schlucken, ein neues Tastenkürzel, eine eigene Minimap und Noten, die sich gemeinsam ändern
+#+DATE: <2026-12-22 08:00>
+#+TIMEZONE: America/Port_of_Spain
+#+LANGUAGE: de
+#+OPTIONS: toc:nil num:nil ^:{}
+#+FILETAGS: :music:audio:reaper:daw:lua:
+#+HERO: banner.de.svg
+#+HERO_ALT: Dunkles Banner mit dem Text „Reaper nach meinem Geschmack“ über einem Miniatur-Arrangement, ein Teil davon blau eingerahmt
+#+DESCRIPTION: Nach ein paar Wochen mit Reaper habe ich angefangen, es an meine Arbeitsweise anzupassen: Spuren für alles, Automation auf einer Taste, eine Übersicht im Ableton-Stil in Lua und MIDI-Items, die loopen oder sich Noten teilen.
+
+Anfang des Monats habe ich [[file:../2026-12-08-first-week-with-reaper/index.org][von meinen ersten Gehversuchen mit Reaper erzählt]]. Es war
+wie ein Editorwechsel: Alles Vertraute war da, nur nie dort, wo ich gesucht habe.
+Ich habe über das Aussehen gemeckert, über die endlosen Menüs und über das
+fehlende Rack. Und ich habe behauptet, jede Anpassung sei ein Kredit auf die
+eigene Zeit.
+
+Diese Woche habe ich den Kredit aufgenommen.
+
+Ich habe in Reaper weitergebastelt, und irgendwann hat sich die Frage gedreht.
+Aus „Wo hat Reaper das versteckt?“ wurde „Wo will /ich/ das haben?“. Die zweite
+Frage macht deutlich mehr Spaß, und längst nicht jedes Programm lässt sie zu. Wie
+sich herausstellte, kann ich mir Reaper so bauen, wie es zu meiner Art, Musik zu
+schreiben, passt.
+
+Darum geht es hier. Nichts davon ist Hexerei: wie die Spuren funktionieren, was
+ich mit der Automation anstelle, ein einziges Tastenkürzel, ein selbst
+geschriebenes Skript und zwei Sorten von MIDI-Items, die mir ersparen, dieselbe
+Änderung mehrfach zu machen. Zusammen ändert das am Arbeitsgefühl mehr, als jedes
+Theme könnte.
+
+* Das Stück auf dem Bildschirm
+
+Am besten zeige ich es an etwas Konkretem. Alle Screenshots stammen aus einem
+Projekt, /The Night I Let You Go/. Ich will den Song Anfang nächsten Jahres auf
+Spotify veröffentlichen, deshalb gibt es hier vorerst nur 30 Sekunden:
+
+#+begin_export html
+<audio controls preload="metadata" src="the-night-i-let-you-go-preview.mp3"></audio>
+#+end_export
+
+#+CAPTION: Das Projekt bei laufender Wiedergabe. Der schmale Streifen unter der Transportleiste wird in diesem Text noch ordentlich Platz bekommen.
+#+ATTR_HTML: :alt Ein Arrangement in Reaper mit Klavier- und Streicherordner, farbigen MIDI-Items, benannten Regionen am oberen Rand und darüber ein schmaler Übersichtsstreifen :style width:100%;max-width:100%
+[[file:arrange.png]]
+
+Das Stück steht in g-Moll, im Viervierteltakt, und beginnt gemächlich bei 54 BPM.
+Die Marker oben sind der Fahrplan: erst rubato, später ein Accelerando auf 64 BPM und
+dann ein Marker, auf dem schlicht CLIMAX steht. Auch die Regionen haben Namen:
+/Before Midnight/, /The Motif, Sinking/, /The Machines Keep Counting/, /The Cello,
+Pleading/, /Don't Go/ und /Climax - The Moment/. Weiter reicht der Bildschirm nicht,
+der Song schon.
+
+Die Spuren liegen in zwei Ordnern. Der eine ist das Klavier, aufgeteilt in Melodie
+und Begleitung. Der andere sind die Streicher: Solovioline, Solocello, erste und
+zweite Geigen, Bratschen und noch einiges unterhalb des Fensterrands. Jeder Ordner
+ist zugleich ein Bus, ich kann also das Klavier oder den ganzen Streichersatz wie
+einen einzigen Klang behandeln. Die einzelnen Spuren schicken außerdem per Send in
+zwei gemeinsame Räume namens Concert Hall und Infinite Space.
+
+Regionen benenne ich gern wie Filmszenen. „Takt 25 bis 32“ sagt mir, wo etwas ist.
+/The Cello, Pleading/ sagt mir, wozu es da ist, und genau das habe ich
+wahrscheinlich vergessen, wenn ich das Projekt das nächste Mal öffne.
+
+Ein Mammutprojekt ist das nicht: gut sechzig Takte und an die dreißig Spuren. Trotzdem
+passt es schon nicht mehr auf einen Blick, und daher rührt das meiste, was jetzt
+kommt.
+
+* Spuren, die alles schlucken
+
+Das Erste, was mir gefallen hat, und wofür ich mich kein bisschen anstrengen
+musste: Eine Spur in Reaper ist keine bestimmte Sorte Spur. Man legt eine an und
+packt etwas drauf. MIDI geht, Audio geht, und entscheiden muss man sich vorher
+nicht.
+
+Wer nur solche Programme kennt, wird mit den Schultern zucken. Wer andere kennt,
+kennt auch das kleine Ritual: MIDI-Spur oder Audiospur? Falsch gewählt, also eine
+neue anlegen. Das ist eine Frage nach der Ablage des Programms, gestellt genau in
+dem Moment, in dem man eigentlich an Musik denken will.
+
+Zwei Programme, die ich ohnehin mag, lösen das jeweils auf ihre Art. In FL Studio
+sind die Spuren der Playlist Allzweckbahnen, auf denen Pattern-, Audio- und
+Automationsclips landen dürfen, so ziemlich alles überall. Bitwig hat
+Hybridspuren, die Notenclips und Audioclips nebeneinander aufnehmen. Reaper liegt
+für mein Gefühl dazwischen: Die Spur ist ein vollwertiger Kanal mit eigenen
+Effekten und eigenem Routing wie in Bitwig, und zugleich ist es ihr herzlich egal,
+was man darauf fallen lässt, wie in FL Studio.
+
+Ehrlicherweise muss ich dazusagen, wie weit ich das bisher ausgereizt habe: gar
+nicht. Ich habe derzeit kein einziges Projekt, in dem MIDI und Audio auf derselben
+Spur liegen. Der Song oben ist MIDI von vorne bis hinten. Von einem raffinierten
+Hybrid-Arrangement kann ich also nicht berichten, nur von etwas Bescheidenerem: Es
+ist angenehm zu wissen, dass die Möglichkeit da ist und ich nichts umbauen müsste,
+wenn ich sie nutzen will.
+
+Beim Komponieren zählt das durchaus. Eine Idee fängt oft als das eine an und endet
+als etwas anderes. Man zeichnet eine Phrase als Noten und will sie später als
+Audio, um sie zu zerschneiden, das Ende rückwärtslaufen zu lassen oder sie aus dem
+Nichts einzublenden. Schön, wenn das Ergebnis auf derselben Bahn wohnen darf wie
+die Noten, aus denen es entstanden ist.
+
+Für Ordner gilt dasselbe Prinzip. Ein Ordner ist in Reaper eine Spur mit Spuren
+darin; was meine Streicher bündelt, kann also selbst Effekte tragen. Zuklappen
+lässt er sich auch, solange ich am Klavier sitze. Im Screenshot sieht man, dass die
+Noten der Unterspuren blass auf der Ordnerspur mitgezeichnet werden. Sie ist also
+nicht bloß ein leerer Balken.
+
+Eine allgemeine Idee für mehrere Aufgaben, das scheint bei Reaper Methode zu haben.
+Man lernt weniger Sorten von Dingen, und jede kann mehr. Der Haken: Das Programm
+hält einen nicht davon ab, Merkwürdiges zu tun, etwa eine Stimme dort abzulegen, wo
+man sie nie wiederfindet. Den Haken nehme ich gern.
+
+* Automation: nützlich und im Weg
+
+Unter den Streicherspuren liegt in diesem Projekt Automation. Falls der Begriff neu
+ist: Das ist die Aufzeichnung, wie sich ein Regler über die Zeit bewegt. Statt
+einen Knopf einmal einzustellen, zeichnet man, was er im Verlauf des Songs tun soll,
+und das Programm dreht für einen. Reaper nennt diese Linien Envelopes, auf Deutsch
+Hüllkurven.
+
+Solovioline und Solocello haben je zwei davon, beschriftet mit Dynamics (CC1) und
+Expression (CC11). Die Zahlen sind MIDI-Controllernummern. Bei gesampelten
+Streichern entscheiden solche Regler maßgeblich darüber, ob eine Phrase atmet oder
+wie festgenagelt klingt. Ein langer Streicherton bleibt selten von Anfang bis Ende
+gleich. Er schwillt an, lehnt sich vor, zieht sich zurück, und weder eine Tastatur
+noch eine Piano Roll macht das von allein.
+
+Die Bahnen braucht man also. Jede Kurve erscheint unter ihrer Spur, links mit einem
+kleinen Bedienfeld, rechts mit ihrer eigenen Punktreihe auf der Zeitleiste. Das hat
+mir gefallen. Aufgeräumt. Die Dynamik des Cellos muss ich nicht suchen, sie liegt
+direkt unterm Cello. Jede Bahn gehört sichtbar zu einer Spur, und jede hat genau
+eine Aufgabe.
+
+So sieht es mit eingeblendeten Kurven aus:
+
+#+CAPTION: Envelopes sichtbar. Die beiden Soloinstrumente haben je zwei Bahnen dazubekommen.
+#+ATTR_HTML: :alt Das Arrangement mit Automationsbahnen für Dynamics und Expression unter Solovioline und Solocello, die die übrigen Spuren nach unten schieben :style width:100%;max-width:100%
+[[file:envelopes-shown.png]]
+
+Und so ohne:
+
+#+CAPTION: Dieselbe Stelle mit ausgeblendeten Envelopes.
+#+ATTR_HTML: :alt Dasselbe Arrangement ohne Automationsbahnen, mit deutlich mehr sichtbaren Instrumentenspuren :style width:100%;max-width:100%
+[[file:envelopes-hidden.png]]
+
+Einmal nachzählen: Mit offenen Bahnen ist bei den ersten Geigen Schluss. Ohne sie
+reicht die Liste bis zu den Bratschen, und die zweiten Geigen sind ganz zu sehen.
+Die Automation von nur zwei Instrumenten kostet rund zwei Spuren an Höhe. Hätte jede
+Streicherstimme ihr eigenes Paar, wäre ich nur noch am Scrollen und sähe vom Song
+kaum etwas.
+
+Genau da klemmt es. Während ich eine Kurve bearbeite, ist ihre Bahn das Wichtigste
+auf dem Bildschirm. Sonst ist sie Gerümpel. Sie stimmt noch und tut ihren Dienst,
+aber um eine Melodie zu schreiben, muss ich sie nicht anschauen.
+
+Die Lösung ist nicht, sich zwischen Zeigen und Verstecken zu entscheiden, sondern
+den Wechsel praktisch kostenlos zu machen.
+
+* Eine Taste: A
+
+Reaper hat die Action List, die ich letztes Mal als Nachschlagewerk erwähnt habe.
+Dort vergibt man auch Tasten. Jeder Befehl ist eine Zeile, vorne steht das Kürzel.
+Zeile markieren, Taste hinzufügen, fertig.
+
+#+CAPTION: Die Action List, gefiltert nach „toggle“. Die Zeile mit dem A davor ist meine.
+#+ATTR_HTML: :alt Reapers Actions-Fenster mit Befehlen zum Ein- und Ausblenden von Envelopes, die Taste A ist mit Toggle show all active envelopes for all tracks belegt :style width:100%;max-width:100%
+[[file:actions.png]]
+
+Der gesuchte Befehl heißt /Envelope: Toggle show all active envelopes for all
+tracks/. Er liegt jetzt auf =A=. A wie Automation, da gibt es nichts auswendig zu
+lernen.
+
+Den Namen sollte man langsam lesen, denn die Nachbarn in der Liste sehen fast
+gleich aus. Im Bild sind es mit meinem vier:
+
+| Befehl                                          | Welche Kurven | Welche Spuren |
+|-------------------------------------------------+---------------+---------------|
+| Toggle show all active envelopes for all tracks | Aktive        | Alle          |
+| Toggle show all active envelopes for tracks     | Aktive        | Ausgewählte   |
+| Toggle show all envelopes for all tracks        | Sämtliche     | Alle          |
+| Toggle show all envelopes for tracks            | Sämtliche     | Ausgewählte   |
+
+In den Namen stecken zwei Entscheidungen. Erstens /all tracks/ oder /tracks/: Die
+kurze Variante wirkt auf die ausgewählten Spuren. Zweitens /active/ oder /all/: Aktiv
+ist eine Kurve, die eingeschaltet ist und etwas bewirkt. Mit „alle“ tauchen unter
+Umständen auch Bahnen auf, die zwar existieren, aber brachliegen, und das ist mehr,
+als ich will, wenn es ums Weniger-Sehen geht.
+
+=A= zeigt mir also die Automation, die tatsächlich auf den Song wirkt, überall, und
+ein zweiter Druck räumt sie wieder weg. Ich wechsle vom Notenschreiben zum
+Dynamikformen und zurück, ohne ein Menü zu öffnen oder auf jeder Spur ein Knöpfchen
+zu treffen.
+
+Eine winzige Sache, eine Taste. Aber aus leichtem Genervtsein über die Bahnen wurde
+gar keines mehr. Sie sind nicht länger etwas, das mir der Bildschirm antut, sondern
+etwas, das ich anfordere.
+
+** Die Tasten, die ich nicht belegt habe
+
+Bisher ist =A= meine einzige eigene Belegung.
+
+Ich hätte einen Abend in der Liste versenken und allem ein Kürzel geben können.
+Stoff gäbe es genug. Nur weiß ich noch nicht, was ich oft genug tue, um eine Taste
+zu rechtfertigen, und ein auf Verdacht vergebenes Kürzel ist nächste Woche
+vergessen. Schlimmstenfalls sitzt es auf einer Taste, die schon etwas Nützliches
+konnte.
+
+Mir gefällt, dass die Wahl in beide Richtungen geht: Ich bestimme, was eine Taste
+bekommt und was nicht. Was ich einmal im Monat brauche, darf in der Liste bleiben,
+dort finde ich es über den Namen. Was ich alle paar Minuten brauche, verdient sich
+eine Taste. Das Ein- und Ausblenden verdiente sie sich fast sofort, weil ich
+den Preis jedes Mal gespürt habe: Entweder waren die Bahnen im Weg, oder sie
+fehlten.
+
+Als Faustregel taugt das wohl allgemein: Belege nicht, was du vielleicht brauchen
+wirst. Belege, was dich schon zweimal geärgert hat.
+
+So halte ich es auch mit anderen Werkzeugen, die mir am Herzen liegen. In Emacs bin
+ich nicht mit einem fertigen Satz eigener Keybindings angetreten. Die sind
+angewachsen, jedes aus einem konkreten Ärgernis heraus, und deshalb weiß ich sie
+noch.
+
+* Die Übersicht, die mir gefehlt hat
+
+Jetzt zum größeren Umbau.
+
+Ableton Live hat oben im Arrangement einen Streifen namens Arrangement Overview:
+den ganzen Song in Miniatur, jeder Clip ein Farbsplitter, und ein Rahmen um das,
+was man gerade sieht. Rahmen ziehen heißt durch den Song wandern, hoch und runter
+ziehen heißt zoomen, an den Kanten ziehen heißt mehr oder weniger zeigen. Bitwig
+und FL Studio haben ihre eigenen Wege zum Überblick, aber der Look von Ableton hat
+es mir wirklich angetan.
+
+Zum Teil ist das praktisch. In einem langen Arrangement verliert man die
+Orientierung, sobald man zum Feilen hineinzoomt. Die Übersicht gibt sie einem
+dauerhaft zurück, ohne dass man herauszoomen und die Stelle wiedersuchen muss.
+
+Zum Teil ist es schlicht Ästhetik. So klein wird ein Song zur Gestalt. Man sieht,
+dass der Anfang luftig ist, dass es sich später türmt, dass ein Abschnitt komplett
+in einer Farbe steht. Wie gesagt: Auf eine DAW starrt man stundenlang, da ist nicht
+egal, worauf.
+
+Das wollte ich in Reaper haben, also habe ich es geschrieben. Ein Lua-Skript namens
+*ReaMinimap*, nämlich der Streifen zwischen Transportleiste und Zeitleiste:
+
+#+CAPTION: ReaMinimap. Jede dünne Linie ist eine Spur, die Farben stammen von den Items, der blaue Rahmen ist der sichtbare Ausschnitt, der weiße Strich die Wiedergabeposition.
+#+ATTR_HTML: :alt Ein breiter, sehr flacher Streifen mit farbigen Balken für den ganzen Song, einem blauen Rechteck um die ersten zwei Drittel und einer weißen senkrechten Linie :style width:100%;max-width:100%
+[[file:overview.png]]
+
+Groß ist daran nichts: eine Datei mit nicht einmal vierhundert Zeilen. Es sind keine Erweiterungen nötig; das Skript läuft als ganz normale Reaper-Action. Einmal ausführen,
+Streifen da; noch einmal, Streifen weg.
+
+** Was es kann
+
+Bedient wird es so, wie es die Hände von Ableton erwarten, mit ein paar Zugaben.
+
+- Rahmen ziehen: scrollen.
+- Rahmen hoch oder runter ziehen: zoomen.
+- An einer Kante ziehen: Ausschnitt verbreitern oder verschmälern.
+- Woanders klicken: dorthin springen.
+- Doppelklick: das ganze Projekt zeigen.
+- Mausrad: scrollen, mit Strg (auf dem Mac Cmd) zoomen.
+- Rechtsklick: Menü zum Andocken, für Regionen, für die Spurdarstellung und zum
+  Schließen.
+- Leertaste: Start und Stopp wie gewohnt.
+
+Der letzte Punkt klingt zu banal zum Erwähnen, ist es aber nicht. Ein
+Skriptfenster kann den Tastaturfokus an sich ziehen, und eine Minimap, die nach
+einem Klick die Leertaste verschluckt, klickt man bald nicht mehr an. Deshalb fängt
+das Skript die Leertaste ab und reicht sie an Reapers Play/Stop weiter.
+
+** Warum Reaper das mitmacht
+
+Reapers Skriptsystem heißt ReaScript. Es spricht Lua, Python und EEL2. ReaMinimap ist in Lua geschrieben, das wie EEL2,
+aber anders als Python, eine eigene Oberfläche zeichnen kann. ReaScript gibt dem
+Skript zwei Dinge, auf die es hier ankommt.
+
+Erstens kann man das Projekt ausfragen: wie viele Spuren es gibt, was darauf liegt,
+wo jedes Item beginnt, wie lang es ist, welche Farbe es hat und welchen
+Zeitabschnitt das Arrangement gerade zeigt. Ändern lässt sich dieser Ausschnitt über
+dieselbe Schnittstelle.
+
+Zweitens gibt es =gfx=, eine kleine Zeichenbibliothek. Sie öffnet ein Fenster, malt
+Rechtecke und Linien und verrät, wo die Maus ist und welche Tasten gedrückt sind.
+Fertige Bedienelemente gibt es nicht, weder Schieberegler noch Scrollbalken. Will
+man etwas, das sich wie ein ziehbarer Rahmen verhält, malt man einen Rahmen und
+rechnet das Ziehen selbst aus.
+
+Für diesen Zweck ist das ideal. Eine Minimap besteht aus nichts als Rechtecken.
+
+An eine Eigenheit von ReaScript muss man sich kurz gewöhnen. Ein Skript darf nicht
+in einer Endlosschleife hocken, sonst friert Reaper ein. Stattdessen dreht die
+Hauptfunktion eine Runde und bittet dann darum, gleich wieder aufgerufen zu werden:
+
+#+begin_src lua
+local function loop()
+  local ch = gfx.getchar()
+  if ch < 0 then return end          -- Fenster geschlossen
+  -- ...Projekt ansehen, zeichnen, Maus auswerten...
+  gfx.update()
+  r.defer(loop)
+end
+#+end_src
+
+=r.defer(loop)= heißt sinngemäß: „Ruf mich noch mal auf, wenn du dran warst.“ (=r= ist
+nur die Abkürzung für =reaper=.) Dazwischen darf Reaper in Ruhe Reaper sein, die
+Wiedergabe läuft weiter, und der Streifen läuft mit.
+
+** Den Song einsammeln
+
+Die erste richtige Arbeit ist, zusammenzutragen, was gezeichnet werden soll. Das
+Skript geht die Spuren durch und behält die sichtbaren mit mindestens einem Item.
+Jede wird zu einer Zeile, und jedes Item schrumpft auf vier Angaben: Position,
+Länge, Farbe und ob es stummgeschaltet ist.
+
+#+begin_src lua
+for t = 0, r.CountTracks(0) - 1 do
+  local tr = r.GetTrack(0, t)
+  local n = r.CountTrackMediaItems(tr)
+  if n > 0 and r.IsTrackVisible(tr, false) then
+    local row = { track = t, mute = r.GetMediaTrackInfo_Value(tr, "B_MUTE") > 0 }
+    local tc = r.GetTrackColor(tr)
+    for i = 0, n - 1 do
+      local it = r.GetTrackMediaItem(tr, i)
+      local c = r.GetDisplayedMediaItemColor(it)
+      if c == 0 then c = tc end
+      -- Position, Länge, Farbe und Mute merken
+    end
+    rows[#rows + 1] = row
+  end
+end
+#+end_src
+
+Die Bedingung „mindestens ein Item“ leistet stille Dienste. Meine beiden
+Ordnerspuren haben keine eigenen Items und hinterlassen deshalb keine leeren
+Streifen.
+
+Als Farbe gilt die, mit der Reaper das Item anzeigt, ersatzweise die der Spur.
+Darum sieht der Streifen nach meinem Projekt aus und nicht nach irgendeinem: Das
+Klavier ist genauso gelb, die Streicher genauso rot. Stumme Items und Spuren
+erscheinen blass, da, aber hörbar unbeteiligt.
+
+Bemerkenswert ist, was /nicht/ eingesammelt wird: keine Noten, keine Wellenformen,
+keine Fades. In dieser Größe wäre das nur Rauschen. Eine Minimap taugt durch das,
+was sie weglässt.
+
+** Einmal zeichnen, oft zeigen
+
+Der Streifen wird viele Male pro Sekunde erneuert, weil sich Wiedergabeposition und
+Maus bewegen. Der Song selbst ändert sich dagegen selten. In jedem Bild jedes Item
+abzuklappern, um exakt dasselbe zu malen, wäre Verschwendung, die auch noch mit dem
+Projekt wächst.
+
+Das Arrangement wandert deshalb in ein Bild abseits des Schirms, und pro Frame wird
+dieses Bild in einem Rutsch ins Fenster kopiert. Obendrauf kommt nur, was sich
+bewegt: die Abdunkelung außerhalb des Ausschnitts, der Rahmen, der Edit-Cursor und
+die Abspiellinie.
+
+Ob das Bild veraltet ist, verrät eine kurze Zeichenkette aus allem, was es ändern
+könnte:
+
+#+begin_src lua
+local key = table.concat({
+  r.GetProjectStateChangeCount(0), r.CountTracks(0), r.CountMediaItems(0),
+  w, h, string.format("%.3f", total), tostring((r.EnumProjects(-1)))
+}, "|")
+#+end_src
+
+Reaper führt einen Zähler, der bei Änderungen am Projekt hochgeht; der erledigt das
+meiste. Der Rest deckt Fenstergröße, dargestellte Länge und das Projekt im
+Vordergrund ab. Gleiche Zeichenkette, altes Bild. Sonst wird neu gesammelt und
+gezeichnet.
+
+Ich mag dieses Muster, weil es gar nicht erst schlau sein will, /was/ sich geändert
+hat. Es fragt nur, ob. Ein paar Hundert Rechtecke nach einer Bearbeitung kosten fast
+nichts. Vermeiden musste man nur, sie zu malen, wenn nichts passiert ist.
+
+** Ein Song auf Schmalspur
+
+Der Streifen ist sehr flach. In meinem Fenster sind es nur ein paar Dutzend Pixel
+Höhe, und ein Projekt hat schnell mehr Spuren, als darin als eigene Linien Platz
+finden.
+
+Also rechnet das Skript aus, wie viele Bahnen bei einer Mindestdicke hineinpassen.
+Gibt es weniger Spuren, bekommt jede ihre eigene. Gibt es mehr, rücken Nachbarn
+zusammen:
+
+#+begin_src lua
+local lanes = math.min(#rows, math.max(1, math.floor(avail / (3 * scale))))
+-- ...
+local lane = math.floor((k - 1) * lanes / #rows)
+#+end_src
+
+Die zweite Zeile verteilt die Zeilen gleichmäßig auf die Bahnen. Beim Teilen geht
+Information verloren, aber ein lesbarer Balken für zwei Spuren schlägt zwei
+unsichtbare.
+
+Dieselbe Sorgfalt steckt in Kleinigkeiten. Jedes Item ist mindestens ein Pixel
+breit, damit kurze nicht in langen Songs verschwinden. Die Farben werden etwas
+aufgehellt, weil dünne dunkle Balken auf dunklem Grund untergehen. Alle Maße werden
+mit =scale= multipliziert, abgeleitet von der Pixeldichte, damit die Linien auf
+einem Retina-Display nicht zu Härchen werden.
+
+Ganz oben verläuft ein noch schmaleres Band für die Regionen in ihren Farben. Bei
+einem so gegliederten Stück ist das vielleicht der nützlichste Teil: Kennt man die
+Farbe von /The Cello, Pleading/, zielt man darauf, ohne ein Wort zu lesen.
+
+** Am Rahmen ziehen
+
+Dass sich das Ganze wie ein Bedienelement anfühlt und nicht wie ein Bildchen, liegt
+vor allem am Mauscode.
+
+Alles hängt an einer Zahl: wie viele Pixel einer Sekunde Musik entsprechen, also
+Breite des Streifens durch Länge des Projekts. Damit werden Anfang und Ende des
+Ausschnitts zur linken und rechten Seite des Rahmens und eine Mausposition zu einem
+Zeitpunkt.
+
+Beim Drücken der Maustaste fragt das Skript, wo der Zeiger steht. Wenige Pixel an der
+linken Seite heißt: von links skalieren, rechts entsprechend. Mitten im Rahmen
+heißt verschieben. Überall sonst heißt springen: Ausschnitt dort zentrieren und
+dann wie beim Verschieben weitermachen, sodass Klicken und Ziehen eine einzige
+Bewegung ist. Der Mauszeiger ändert beim Überfahren die Form und kündigt an, was
+kommt.
+
+Ein Detail zum starken Hineinzoomen: Dann wird der Rahmen so schmal, dass die beiden
+Kantenzonen ihn komplett abdecken würden und man die Mitte nirgends mehr zu fassen
+bekäme. In dem Fall bietet das Skript die Kanten nicht mehr an und behandelt den ganzen Rahmen als verschiebbar.
+
+Senkrechtes Ziehen zoomt:
+
+#+begin_src lua
+local dy = my - drag.my
+if math.abs(dy) > 8 * scale then drag.zoom = true end
+local sp = drag.zoom
+  and clamp(drag.span * math.exp(-dy / (70 * scale)), MIN_SPAN, drag.total)
+  or drag.span
+local mid = (drag.s + drag.e) / 2 + dt
+set_view(mid - sp / 2, sp, drag.total)
+#+end_src
+
+Darin stecken zwei Entscheidungen. Erstens eine kleine Totzone: Die senkrechte
+Bewegung muss eine Schwelle überschreiten, bevor gezoomt wird. Niemand zieht exakt
+waagerecht, und ohne die Schwelle würde jedes Scrollen nebenbei am Zoom drehen.
+
+Zweitens =math.exp=. Zoomen ist eine Sache von Verhältnissen. Von vier Takten auf
+zwei fühlt sich wie derselbe Schritt an wie von vierzig auf zwanzig. Eine
+Exponentialfunktion liefert genau das: Gleiche Mauswege multiplizieren die Spanne
+mit dem gleichen Faktor. Linear wäre es nah dran viel zu grob und weit draußen
+quälend träge.
+
+Und weil =mid= weiterhin der waagerechten Bewegung folgt, kann man in einem Zug
+scrollen und zoomen. Genau das wollte ich von Abletons Version haben.
+
+Außerdem wird die Projektlänge eingefroren, solange man zieht. Die dargestellte
+Länge berücksichtigt nämlich, wo der Ausschnitt endet; sonst könnte sich beim Ziehen
+über das Ende hinaus der Maßstab unter dem Zeiger verschieben.
+
+** Welche Spuren sehe ich gerade?
+
+Waagerecht ist einfach, denn Reaper sagt einem Skript genau, welcher Zeitabschnitt
+sichtbar ist. Senkrecht ist eine ganz andere Geschichte, und der Code dafür ist die
+längste Gedankenkette im ganzen Skript.
+
+Wichtig ist das, weil die Übersicht mehr kann, als alles gleich zu zeigen. Im
+Rechtsklickmenü gibt es drei Einstellungen: die angescrollten Spuren hervorheben,
+nur diese zeigen oder alle gleich behandeln. Voreingestellt ist „nur das Sichtbare“,
+damit der Streifen mitgeht, wenn ich vom Klavier zu den Streichern hinunterfahre.
+
+Reaper nennt für jede Spur Höhe und Oberkante. Was oben hinausgescrollt ist, lässt
+sich leicht aussortieren, weil selbst die Unterkante höher liegt als der obere
+Rand der Ansicht. Schwieriger sind die
+Spuren unterhalb des Fensters, denn dafür muss man wissen, wie hoch das Fenster ist.
+
+Die optionale Erweiterung js_ReaScriptAPI kann diese Höhe einfach nennen. Ist sie
+installiert, nutzt das Skript sie. Voraussetzen wollte ich sie aber nicht, deshalb
+gibt es einen zweiten Weg, der im Grunde fragt: Was liegt an der Stelle, wo das
+Bedienfeld dieser Spur sein müsste? Antwortet Reaper mit der Spur, ist sie
+sichtbar. Antwortet es mit etwas anderem, liegt sie außerhalb. Das Skript arbeitet
+sich nach unten vor und gibt nach drei Fehlschlägen in Folge auf.
+
+Dann die Sonderfälle. Spuren in zugeklappten Ordnern haben keine Höhe und gelten als
+dort, wo der Ordner ist. Angepinnte Spuren bleiben stehen, während der Rest scrollt.
+Unter macOS wachsen Bildschirmkoordinaten nach oben, anders als man denkt, deshalb
+probiert der Test Punkte, die in beiden Richtungen funktionieren. Das alles in jedem
+Frame abzufragen wäre Verschwendung, also gilt die Antwort, bis sich eine Spur bewegt
+oder eine halbe Sekunde um ist.
+
+Und wenn nichts davon klappt, wird nicht geraten. Das Skript zeigt alle Spuren und
+ergänzt im Menü eine ausgegraute Zeile, dass Reaper nicht mitgeteilt hat, welche
+Spuren sichtbar sind. Lieber eine Funktion, die zugibt, dass sie gerade nicht geht,
+als eine, die voller Überzeugung die falschen Streicher hervorhebt.
+
+** Sich benehmen wie ein Teil des Programms
+
+Der letzte Abschnitt des Skripts ist eine Frage der Manieren.
+
+Es merkt sich, wie man es zurückgelassen hat: Größe, Dock, Regionen an oder aus und
+die gewählte Spureinstellung. Beim ersten Andocken sucht es ein Dock am oberen
+Fensterrand, wo eine Übersicht hingehört, und nimmt sonst ein freies. Es sagt
+Reaper, dass ein zweiter Aufruf es schließen soll, und meldet sich als aktiv, damit
+ein Toolbar-Knopf leuchten kann.
+
+#+begin_src lua
+r.atexit(function()
+  save()
+  if r.set_action_options then r.set_action_options(8) end
+  gfx.quit()
+end)
+
+if r.set_action_options then r.set_action_options(1 | 4) end
+#+end_src
+
+Gezeichnet wird hier nichts. Aber all das entscheidet, ob sich ein Skript wie ein
+Werkzeug anfühlt oder wie ein Experiment, das man jeden Morgen neu aufbauen muss.
+
+Die Farben sind auf Nordlys abgestimmt, das Theme in den Screenshots. Das trägt viel
+dazu bei, dass der Streifen aussieht, als gehöre er dorthin.
+
+** Was es nicht kann
+
+Es ist ein Navigator, kein Editor. Man kann darin kein Item verschieben oder
+auswählen und keine Region umbenennen. Noten und Wellenformen zeichnet es nicht.
+Teilen sich Spuren eine Bahn, sieht man nicht, zu welcher ein Balken gehört.
+
+Nichts davon stört mich. Jedes dieser Extras würde es einem zweiten
+Arrangement-Fenster ähnlicher machen, und davon habe ich schon eins, direkt
+darunter.
+
+Es hängt auch an der Umgebung, für die es gebaut wurde. Die Farben stehen oben in der
+Datei; mit einem ganz anderen Theme fällt es womöglich aus dem Rahmen, bis man sie
+ändert. Das sind ein paar Zeilen.
+
+Es zu schreiben war nebenbei eine brauchbare Antwort auf meine eigene Warnung vor dem
+Anpassen. Die Gefahr ist, dass das Basteln am Werkzeug das Benutzen ersetzt. Ein
+Skript mit einer klaren Aufgabe, nach einem Vorbild, das ich nachweislich mag, ist
+ein ziemlich ungefährliches Projekt. Wann es fertig war, wusste ich: als es tat, was
+Abletons Übersicht tut.
+
+* Loops und Pools
+
+Das Letzte habe ich nicht gebaut. Das bringt Reaper mit, und ich bin begeistert:
+MIDI-Items lassen sich loopen, und sie lassen sich „poolen“, also an einen
+gemeinsamen Inhalt hängen. Zusammen erinnern sie mich an FL Studio und Ableton
+zugleich.
+
+Klingt ähnlich, löst aber verschiedene Probleme.
+
+** Loop: ein Item, das sich wiederholt
+
+Ein Item im Loop hat einen Inhalt, sagen wir eine Figur von zwei Takten, und man
+zieht den rechten Rand, um es zu verlängern. Statt Stille fängt Reaper von vorn an,
+so oft man will, und markiert jeden Durchlauf mit einer kleinen Kerbe. Es bleibt ein
+Item. Ändert man eine Note, ändern sich alle Wiederholungen, denn die Note gab es
+ohnehin nur einmal.
+
+Wer in Ableton schon einen Loop aufgezogen hat, kennt den Handgriff. Das richtige
+Werkzeug für alles, was sich Schlag auf Schlag wiederholt: ein Ostinato, ein
+Drumpattern, eine linke Hand, die stur weiterläuft, während oben etwas passiert.
+
+Die zuständige Einstellung heißt /Loop source/ und steht in den Item-Eigenschaften.
+Weigert sich ein Item, sich zu wiederholen, und liefert nur Leerraum, schaut man
+zuerst dort nach.
+
+** Pooling: mehrere Items, dieselben Noten
+
+Gepoolte Items sind eigenständige Items an verschiedenen Stellen, die alle auf
+dieselben MIDI-Daten zeigen. Eins in der Strophe, eins zwanzig Takte später, eins am
+Schluss. Ändert man in einem eine Note, ändert sie sich in allen.
+
+Der FL-Studio-Nutzer in mir nickt sofort. Dort schreibt man ein Pattern einmal, setzt
+es, wohin man will, und eine Änderung am Pattern gilt überall. Reapers Pools geben mir
+diese Denkweise, ohne dass das ganze Arrangement aus Patterns bestehen muss. Die
+meisten Items bleiben unabhängig; gepoolt wird nur, was wirklich dasselbe sein soll.
+
+Eine gepoolte Kopie bekommt man, indem man beim Ziehen eines Items Zusatztasten hält
+(unter Windows Strg+Alt+Umschalt, auf dem Mac lohnt ein Blick in die Mouse Modifiers),
+oder mit der Action, die Items als gepooltes MIDI einfügt. Eine Suche nach „pool“ in
+der Action List fördert die Befehle zutage.
+
+Der praktische Unterschied ist schnell erklärt: Ich muss dieselbe Änderung nicht mehr an mehreren Stellen
+machen. Kommt eine Phrase dreimal vor und
+ich will eine Note ändern, ändere ich eine Note. Ich muss nicht wissen, wo die
+anderen Kopien liegen, und kann nicht zwei aktualisieren und die dritte vergessen.
+
+Gerade dieser Fehler ist tückisch, weil nichts falsch aussieht. Irgendwo hat der Song
+einen leicht anderen Ton, und man hört oft darüber hinweg, bis es auffällt. Dann darf
+man rekonstruieren, welche Fassung eigentlich gemeint war.
+
+** Gleiche Noten, anderes Gewicht
+
+Im Projekt oben tragen mehrere Klavier-Items neben dem Mute-Knopf ein kleines Symbol,
+Reapers Zeichen für „gepoolt“. Ein Blick auf die Melodie: Die Phrase aus /The Motif,
+Sinking/ kehrt in /The Machines Keep Counting/ wieder, und beide haben das Symbol.
+
+Die zweite ist aber zusätzlich mit =[Vel x1.24]= beschriftet, eines der
+Begleitungs-Items mit =[Vel x1.30]=. Das zeigt Reaper an, wenn man den Lautstärkeknopf
+eines MIDI-Items aufdreht: Dann wird die Velocity, die Anschlagstärke, für dieses Item
+skaliert. Die Einstellung gehört zum Item, nicht zu den geteilten Noten. Die Phrase
+kann also mit denselben Tönen und demselben Rhythmus zurückkommen, nur kräftiger
+angeschlagen.
+
+Für mich ist das die nützlichste Kombination im ganzen Arrangement. Ein langsames
+Stück hält zu einem guten Teil durch Wiederholung zusammen. Man sagt etwas und sagt es
+noch einmal, und beim zweiten Mal soll es keine Fotokopie sein. Der Pool sorgt dafür,
+dass sich die Noten einig bleiben, die Einstellungen des Items geben jedem Auftritt
+sein eigenes Gewicht.
+
+Man sollte nur im Kopf behalten, dass ein Pool ein Versprechen ist, das man vielleicht
+brechen will. Braucht die Phrase beim dritten Mal einen anderen Schluss, ändert direktes
+Bearbeiten alle drei. Also erst das Item aus dem Pool lösen, damit es eine eigene Kopie
+bekommt, und dann ändern. Dafür gibt es eine Action. Ein Blick in die Einstellung, ob
+Einfügen und Duplizieren von MIDI automatisch poolt, lohnt sich ebenfalls, dann gibt es
+in keiner Richtung Überraschungen.
+
+Meine Faustregel: Würde es mich ärgern, wenn die Kopien auseinanderliefen, wird
+gepoolt. Sollen sie auseinanderlaufen, wird kopiert. Soll etwas an Ort und Stelle noch
+eine Runde drehen, wird geloopt.
+
+* Was mir noch fehlt
+
+Letztes Mal war das Rack mein größter Kritikpunkt. Ableton und Bitwig zeigen die Geräte
+einer Spur als Kette, die man quer über den Bildschirm liest; Reaper führt sie als
+Liste in einem Fenster, das man erst öffnen muss.
+
+Es fehlt mir immer noch, aber weniger.
+
+Eine große Erklärung habe ich nicht. Ein Rack hat Reaper seitdem nicht bekommen. Viel
+ist sicher Gewohnheit: Weiß man, wo die Effekte stecken, ist der Weg dorthin kein Umweg
+mehr. Und bei einem Projekt wie diesem geht viel Zeit in Noten und Kurven, die beiden
+Hallräume werden einmal eingestellt und dann nur noch per Send gefüttert. Ich greife
+nicht dauernd in eine Effektkette.
+
+Die langen Menüs dagegen stören mich nicht mehr. Der Punkt hat sich schlicht erledigt.
+Ich hatte sie überwältigend genannt, und kürzer sind sie nicht geworden. Geändert hat
+sich, was ich von ihnen brauche. Solange ich nichts fand, musste ich sie von oben bis
+unten lesen. Jetzt öffne ich sie meist mit einem Ziel, und dank Action List und meiner
+einen Taste lande ich seltener dort.
+
+Eine heilsame Erinnerung an erste Eindrücke. Zwei Dinge, die mich in der ersten Woche gestört haben, habe ich dem
+Programm angelastet, und mindestens eins lag daran, dass ich es noch nicht kannte. Welches
+welches war, hätte ich damals nicht sagen können.
+
+* Wo ich jetzt stehe
+
+Die Änderungen der Woche passen in wenige Zeilen. Spuren, die nehmen, was ich ihnen
+gebe. Automation, die auf =A= erscheint und auf =A= wieder verschwindet. Ein schmaler
+Streifen oben, der mir zeigt, wo ich bin. Items, die sich selbst wiederholen, und
+andere, die im Gleichschritt bleiben.
+
+Zusammen ergeben sie etwas, das ich in der ersten Woche nicht hatte: das Gefühl, dass
+das Programm auf meiner Seite ist. War etwas im Weg, ließ es sich wegräumen. Fehlte
+etwas, konnte ich es bauen. Ableton hat eine Übersicht, die ich liebe, und jetzt hat
+Reaper auch eine, weil ich es so wollte.
+
+Umsonst ist das nicht, wie gesagt. Jede Änderung muss ich selbst im Kopf behalten und
+reparieren. Auf einem neuen Rechner müssen Kürzel und Skript mit umziehen. Ein Programm,
+das alles eingebaut hat, verlangt nichts davon. Aber noch ist die Liste kurz, jeder
+Punkt stammt von einem echten Ärgernis, und ich verstehe jeden einzelnen, weil ich ihn
+entweder ausgesucht oder geschrieben habe.
+
+Falls du selbst gerade in den ersten Reaper-Wochen steckst, hier zusätzlich zu den Tipps
+vom letzten Mal:
+
+1. Arbeite erst ernsthaft damit, bevor du etwas änderst. Was dich nervt, ist die beste
+   Wunschliste.
+2. Ändere immer nur eine Sache. Eine gut gewählte Taste ist mehr wert als fünfzig
+   vergessene.
+3. Vermisst du etwas aus einer anderen DAW, benenne es genau. „Der Übersichtsstreifen“
+   ist ein Projekt, das man auch fertig bekommt. „Soll sich wie Ableton anfühlen“ nicht.
+4. Sieh nach, ob es schon eine Action dafür gibt, bevor du sie selbst schreibst.
+5. Probier Pools bei jeder Phrase aus, die wiederkommt.
+
+Einen Sieger küre ich weiterhin nicht. Ich mag Ableton Live, Bitwig und FL Studio,
+und vieles, was mir diese Woche Freude gemacht hat, war Reaper, das mich an eines davon
+erinnert hat. Was Reaper bietet, ist die Chance, diese Erinnerungen an einem Ort zu
+sammeln, Stück für Stück, in der Reihenfolge, in der mein eigenes Schreiben danach
+verlangt.
+
+Als Nächstes kommt vermutlich dran, was mich zweimal ärgert.

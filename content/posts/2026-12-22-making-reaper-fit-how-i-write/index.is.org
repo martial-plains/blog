@@ -1,0 +1,640 @@
+#+TITLE: Reaper sniðið að því hvernig ég sem
+#+SUBTITLE: Rásir sem taka við öllu, einn nýr flýtilykill, heimasmíðað yfirlit og nótur sem uppfærast saman
+#+DATE: <2026-12-22 08:00>
+#+TIMEZONE: America/Port_of_Spain
+#+LANGUAGE: is
+#+OPTIONS: toc:nil num:nil ^:{}
+#+FILETAGS: :music:audio:reaper:daw:lua:
+#+HERO: banner.is.svg
+#+HERO_ALT: Dökkur borði með textanum „Reaper sniðið að mér“ yfir smækkaðri útsetningu þar sem blár rammi er utan um hluta hennar
+#+DESCRIPTION: Nokkrum vikum eftir að mér fannst allt framandi í Reaper var ég farinn að sveigja það að mínu vinnulagi: rásir sem taka við hverju sem er, sjálfvirkni með einum flýtilykli, yfirlitsrönd í anda Ableton skrifuð í Lua og MIDI-klippur sem fara í lykkju eða deila nótum.
+
+Fyrr í mánuðinum [[file:../2026-12-08-first-week-with-reaper/index.org][sagði ég frá fyrstu kynnum mínum af Reaper]]. Mér fannst þetta
+eins og að skipta um textaritil: allt sem ég þekkti var þarna, bara ekki þar sem
+ég leitaði. Ég kvartaði undan útlitinu, undan endalausum valmyndum og undan
+rekkanum sem vantar. Og ég sagði að hver sérstilling væri lán sem maður tekur af
+eigin tíma.
+
+Í þessari viku tók ég lánið.
+
+Ég hélt áfram að búa eitthvað til í Reaper og einhvers staðar á leiðinni breyttist
+spurningin. Í stað þess að spyrja hvar Reaper geymdi hlutina fór ég að spyrja hvar
+/ég/ vildi hafa þá. Það er miklu skemmtilegri spurning, og það leyfa ekki öll
+forrit manni að spyrja hennar. Í ljós kom að ég gat mótað Reaper eftir því hvernig
+ég sem tónlist.
+
+Hér segi ég frá því sem komið er. Ekkert af þessu er framandlegt: hvernig rásirnar
+virka, hvað ég geri við sjálfvirknina, einn flýtilykill, eitt Lua-forrit sem ég skrifaði
+sjálfur og tvenns konar MIDI-klippur sem spara mér að gera sömu breytinguna aftur
+og aftur. Samanlagt hefur þetta breytt upplifuninni meira en nokkurt þema gæti.
+
+* Verkið á skjánum
+
+Það er betra að hafa eitthvað áþreifanlegt að benda á. Allar skjámyndirnar eru úr
+sama verkefninu, /The Night I Let You Go/. Ég stefni á að gefa lagið út á Spotify
+snemma á næsta ári, svo hér fær bara að hljóma 30 sekúndna brot:
+
+#+begin_export html
+<audio controls preload="metadata" src="the-night-i-let-you-go-preview.mp3"></audio>
+#+end_export
+
+#+CAPTION: Verkefnið í spilun. Mjóa röndin undir stjórnhnöppunum á eftir að fá drjúgan hluta af þessari færslu.
+#+ATTR_HTML: :alt Útsetning í Reaper með píanómöppu og strengjamöppu, lituðum MIDI-klippum, nefndum köflum efst og mjórri yfirlitsrönd þar fyrir ofan :style width:100%;max-width:100%
+[[file:arrange.png]]
+
+Lagið er í g-moll, í 4/4, og byrjar rólega, á 54 slögum á mínútu. Merkin efst geyma
+áætlunina: rubato framan af, síðan hraðað upp í 64 BPM, og loks merki þar sem stendur
+einfaldlega CLIMAX. Kaflarnir heita líka eitthvað: /Before Midnight/, /The Motif,
+Sinking/, /The Machines Keep Counting/, /The Cello, Pleading/, /Don't Go/ og /Climax -
+The Moment/. Lengra nær skjárinn ekki, en lagið heldur áfram til hægri.
+
+Möppurnar eru tvær. Önnur geymir píanóið, sem skiptist í laglínu og
+undirleik. Hin geymir strengina: einleiksfiðlu, einleiksselló, fyrstu fiðlur, aðrar
+fiðlur, víólur og fleira neðan við gluggann. Hvor mappa er um leið safnrás, svo ég
+get meðhöndlað píanóið eða alla strengjasveitina sem eitt hljóð. Hver rás um sig sendir svo í tvö sameiginleg rými sem heita Concert Hall og Infinite Space.
+
+Mér finnst gott að nefna kafla eins og atriði í kvikmynd. „Taktar 25 til 32“ segir
+mér hvar eitthvað er. /The Cello, Pleading/ segir mér til hvers það er, og það er
+einmitt það sem ég er líklegur til að vera búinn að gleyma næst þegar ég opna
+verkefnið.
+
+Þetta er ekkert stórvirki, um sextíu og sex taktar og um þrjátíu rásir. Samt er það
+þegar orðið nógu stórt til að ég sjái það ekki allt í einu, og þaðan er flest
+sprottið sem hér fer á eftir.
+
+* Rásir sem taka við öllu
+
+Það fyrsta sem mér líkaði, og það sem ég þurfti ekkert að hafa fyrir að taka eftir,
+er að rás í Reaper er ekki af neinni sérstakri tegund. Maður býr til rás og setur
+svo eitthvað á hana. Þar geta verið MIDI-klippur, þar getur verið hljóð, og maður
+þarf ekki að ákveða neitt fyrirfram.
+
+Þeim sem hafa bara kynnst þessu þannig finnst þetta kannski ekki í frásögur
+færandi. Hinir þekkja litlu seremóníuna: á þetta að vera MIDI-rás eða hljóðrás?
+Ef maður velur vitlaust býr maður til aðra. Þetta er spurning um skjalakerfi
+forritsins, borin upp einmitt þegar maður er að reyna að hugsa um tónlist.
+
+Tvö af forritunum sem mér líkar vel við leysa þetta hvort á sinn hátt. Í FL Studio
+eru rásirnar í playlist-glugganum almennar brautir þar sem mynsturklippur,
+hljóðklippur og sjálfvirkniklippur eiga allar heima. Þar má setja nánast hvað sem
+er hvar sem er. Bitwig er með blendingsrásir sem geyma bæði nótur og hljóð hlið við
+hlið. Mér finnst Reaper liggja þarna á milli. Rásin er fullgild mixerrás með eigin
+effektum og leiðarvali, eins og í Bitwig, en henni er alveg sama hvað maður lætur
+detta á hana, eins og í FL Studio.
+
+Ég verð að vera heiðarlegur um hversu langt ég hef gengið með þetta. Sem stendur á
+ég ekkert verkefni þar sem MIDI og hljóð eru á sömu rás. Lagið hér að ofan er MIDI
+frá upphafi til enda. Þetta er því ekki saga um snjalla blöndu sem Reaper gerði
+mögulega, heldur eitthvað hógværara: mér fannst gott að vita af möguleikanum og að
+ég þyrfti ekki að umbylta neinu ef ég vildi nýta hann.
+
+Það skiptir máli þegar maður er að semja. Hugmynd byrjar oft sem eitt og endar sem
+annað. Maður teiknar hendingu sem nótur og vill seinna fá hana sem hljóð til að
+klippa niður, snúa endanum við eða láta hana læðast inn úr þögninni. Það er
+notalegt til þess að hugsa að útkoman gæti búið á sömu braut og nóturnar.
+
+Sama hugsun gildir um möppur. Mappa í Reaper er rás með öðrum rásum inni í, svo það
+sem heldur strengjunum saman getur sjálft borið effekta. Það má líka brjóta hana
+saman á meðan ég vinn í píanóinu. Á skjámyndinni sést að daufri smámynd af nótunum
+úr undirrásunum er teiknuð á braut möppunnar, svo hún er ekki bara auð rönd.
+
+Ein almenn hugmynd nýtt til margra hluta: það virðist vera rauður þráður í Reaper.
+Tegundirnar sem þarf að læra eru færri og hver þeirra getur meira. Gjaldið er að
+forritið stoppar mann ekki þótt maður geri eitthvað skrýtið, til dæmis feli
+hendingu þar sem erfitt er að finna hana. Það gjald borga ég glaður.
+
+* Sjálfvirkni: gagnleg en til ama
+
+Undir strengjarásunum í þessu verkefni er sjálfvirkni. Fyrir þá sem þekkja ekki
+orðið: þetta er skráning á því hvernig stilling hreyfist með tímanum. Í stað þess
+að stilla takka einu sinni teiknar maður hvað hann á að gera í gegnum lagið og
+forritið hreyfir hann fyrir mann. Reaper kallar þessar línur /envelopes/, sem ég kalla
+hér bara ferla.
+
+Einleiksfiðlan og einleikssellóið hafa tvo ferla hvort, merkta Dynamics (CC1) og
+Expression (CC11). Tölurnar eru númer á MIDI-stýringum. Í strengjahljóðfærum sem
+byggja á upptökum ráða svona stýringar miklu um hvort hending andar eða liggur flöt.
+Langur tónn á strengjahljóðfæri er sjaldan eins frá upphafi til enda. Hann þrútnar,
+hallar sér fram og dregur sig í hlé, og ekkert hljómborð eða nótnarúlla gerir það
+fyrir mann.
+
+Brautirnar skipta því máli. Hver ferill birtist undir sinni rás, með lítið
+stjórnborð vinstra megin og sína eigin punktaröð á tímalínunni. Mér líkaði það.
+Allt er á sínum stað. Ég þarf ekki að leita að styrkleikabreytingum sellósins, þær
+eru beint undir sellóinu. Það sést strax hvaða rás hver braut tilheyrir og hver
+þeirra hefur eitt hlutverk.
+
+Svona lítur þetta út með ferlana sýnilega:
+
+#+CAPTION: Ferlarnir sýndir. Einleikshljóðfærin tvö hafa fengið tvær brautir hvort.
+#+ATTR_HTML: :alt Útsetningin með sjálfvirknibrautum fyrir Dynamics og Expression undir einleiksfiðlu og einleikssellói, sem ýta hinum rásunum niður :style width:100%;max-width:100%
+[[file:envelopes-shown.png]]
+
+Og svona með þá falda:
+
+#+CAPTION: Sami staður með ferlana falda.
+#+ATTR_HTML: :alt Sama útsetning án sjálfvirknibrauta, miklu fleiri hljóðfærarásir sjást :style width:100%;max-width:100%
+[[file:envelopes-hidden.png]]
+
+Teldu rásirnar. Með brautirnar opnar endar listinn á fyrstu fiðlum. Með þær
+lokaðar nær hann niður að víólum og aðrar fiðlur sjást í heild. Sjálfvirknin fyrir
+aðeins tvö hljóðfæri kostar hátt í tvær rásir af skjáhæð. Ef allir strengirnir
+fengju sitt parið hver væri ég sífellt að skruna og sæi sáralítið af laginu.
+
+Þarna togast tvennt á. Á meðan ég móta feril er brautin það mikilvægasta á
+skjánum. Annars er hún drasl. Hún er enn rétt og vinnur sitt verk, en ég þarf ekki
+að horfa á hana til að semja laglínu.
+
+Lausnin er ekki að velja á milli þess að sjá sjálfvirknina eða fela hana, heldur að
+láta skiptin kosta sama og ekkert.
+
+* Einn flýtilykill: A
+
+Reaper er með aðgerðalista sem ég nefndi síðast sem staðinn til að fletta hlutum
+upp. Þar úthlutar maður líka flýtilyklum. Hver skipun er ein lína með flýtilyklinum
+fremst. Maður velur línu, bætir við takka og þar með gerir takkinn þetta.
+
+#+CAPTION: Aðgerðalistinn síaður á „toggle“. Línan með A er sú sem ég nota.
+#+ATTR_HTML: :alt Actions-glugginn í Reaper með skipunum til að sýna og fela ferla, takkinn A bundinn við Toggle show all active envelopes for all tracks :style width:100%;max-width:100%
+[[file:actions.png]]
+
+Aðgerðin sem ég vildi heitir /Envelope: Toggle show all active envelopes for all
+tracks/. Ég batt hana við =A=. A fyrir „automation“, það þarf ekkert að leggja á minnið.
+
+Það borgar sig að lesa heitið hægt, því nágrannarnir í listanum eru næstum eins. Á myndinni sjást fjórir, að mínum meðtöldum:
+
+| Aðgerð                                          | Hvaða ferlar | Hvaða rásir |
+|-------------------------------------------------+--------------+-------------|
+| Toggle show all active envelopes for all tracks | Virkir       | Allar       |
+| Toggle show all active envelopes for tracks     | Virkir       | Valdar      |
+| Toggle show all envelopes for all tracks        | Allir        | Allar       |
+| Toggle show all envelopes for tracks            | Allir        | Valdar      |
+
+Í heitunum felast tvenns konar val. Annars vegar /all tracks/ á móti /tracks/: styttri útgáfan
+á við rásirnar sem maður hefur valið. Hins vegar /active/ á móti /all/: virkur ferill er ferill sem kveikt er á og hefur áhrif. „Allir ferlar“ getur dregið fram brautir sem eru til en
+ekki í notkun, og það er meira en ég kæri mig um þegar tilgangurinn er að sjá minna.
+
+=A= sýnir mér sem sagt þá sjálfvirkni sem raunverulega hefur áhrif á lagið, alls
+staðar, og annar smellur gengur frá henni. Ég get farið úr því að skrifa nótur yfir
+í að móta styrkleika og til baka án þess að opna valmynd eða elta litla takka á
+hverri rás.
+
+Þetta er örsmátt, einn takki. Samt breytti hann viðhorfi mínu til brautanna úr
+vægum pirringi í engan. Þær hættu að vera eitthvað sem skjárinn gerði mér og urðu
+eitthvað sem ég bið um.
+
+** Takkarnir sem ég batt ekki
+
+Enn sem komið er er =A= eini takkinn sem ég hef bundið.
+
+Ég hefði getað eytt heilu kvöldi í aðgerðalistanum og gefið öllu flýtilykil. Af
+nógu er að taka. En ég veit ekki enn hvað ég geri nógu oft til að það eigi skilið
+takka, og flýtilykill sem ég úthluta eftir ágiskun verður gleymdur í næstu viku.
+Verra væri ef hann lenti á takka sem gerði þegar eitthvað gagnlegt.
+
+Mér líkar að valið gildir í báðar áttir. Ég ræð hvað fær takka og hvað fær ekki.
+Það sem ég geri einu sinni í mánuði má liggja í listanum, þar sem ég finn það eftir
+nafni. Það sem ég geri á nokkurra mínútna fresti vinnur sér inn takka. Ferlarofinn
+vann sér hann inn nánast strax, því ég fann fyrir kostnaðinum í hvert sinn: annaðhvort voru brautirnar fyrir eða þær vantaði.
+
+Það er líklega ágæt almenn regla: ekki binda það sem þú heldur að þú þurfir. Bittu
+það sem hefur pirrað þig tvisvar.
+
+Þannig fer ég með önnur verkfæri sem mér er annt um. Í Emacs mætti ég ekki með
+fullbúið safn eigin flýtilykla. Þeir söfnuðust upp, hver og einn vegna einhvers sem
+fór í taugarnar á mér, og þess vegna man ég þá.
+
+* Yfirlitið sem ég saknaði
+
+Þá að stærri breytingunni.
+
+Ableton Live er með rönd þvert yfir útsetninguna sem heitir Arrangement Overview.
+Það er allt lagið í smækkaðri mynd: hver klippa sem örmjó litarönd og rammi utan um
+það sem maður er að horfa á. Maður dregur rammann til að færa sig eftir laginu,
+dregur upp eða niður til að þysja og togar í brúnirnar til að sjá meira eða minna.
+Bitwig og FL Studio hafa sínar leiðir til að gefa yfirsýn, en það er útlitið í
+Ableton sem ég er virkilega hrifinn af.
+
+Að hluta er það hagnýtt. Í löngu verki missir maður áttirnar um leið og maður
+þysjar inn til að laga eitthvað. Yfirlitið skilar þeim til baka, stöðugt, án þess
+að maður þurfi að þysja út og finna svo staðinn sinn aftur.
+
+Að hluta er það einfaldlega fegurðin. Svona smátt verður lag að formi. Maður sér að
+byrjunin er gisin, að hlutirnir hrannast upp seinna og að einn kaflinn er allur í
+sama lit. Ég skrifaði síðast að maður horfi á DAW tímunum saman, svo það skiptir máli
+hvað maður sér.
+
+Ég vildi fá þetta í Reaper, svo ég skrifaði það. Skriftan er í Lua, heitir
+*ReaMinimap* og er röndin milli stjórnhnappanna og tímalínunnar:
+
+#+CAPTION: ReaMinimap. Hver mjó lína er rás, litirnir koma úr klippunum sjálfum, blái ramminn er það sem sést á skjánum og hvíta strikið er spilunarstaðan.
+#+ATTR_HTML: :alt Breið og örmjó rönd með lituðum strikum fyrir allt lagið, blár rétthyrningur utan um fyrstu tvo þriðjuna og hvít lóðrétt lína :style width:100%;max-width:100%
+[[file:overview.png]]
+
+Hún er lítil í öllum skilningi: ein skrá, innan við fjögur hundruð línur. Engar
+viðbætur þarf, og hún keyrir sem venjuleg Reaper-aðgerð. Ein keyrsla og röndin
+birtist, önnur og hún lokast.
+
+** Hvað hún gerir
+
+Stjórnunin fylgir því sem hendurnar búast við úr Ableton, með fáeinum viðbótum.
+
+- Dragðu rammann til að skruna.
+- Dragðu rammann upp eða niður til að þysja.
+- Dragðu aðra hvora brúnina til að breyta breidd sýnarinnar.
+- Smelltu annars staðar til að stökkva þangað.
+- Tvísmelltu til að sjá allt verkefnið.
+- Skrunaðu með músarhjólinu, eða haltu Ctrl (Cmd á Mac) til að þysja.
+- Hægrismelltu til að fá valmynd: festa í dokku, sýna kafla, velja meðferð rása eða
+  loka.
+- Ýttu á bilstöngina og spilun fer af stað eða stöðvast eins og venjulega.
+
+Það síðasta virðist of smátt til að nefna, en er það ekki. Gluggi skriftu getur
+tekið við lyklaborðinu, og yfirlit sem gleypir bilstöngina eftir að smellt er á það
+er yfirlit sem maður lærir fljótt að snerta ekki. Þess vegna fylgist skriftan með
+bilstönginni og sendir hana áfram í spilunaraðgerð Reaper.
+
+** Af hverju Reaper leyfir þetta
+
+Skriftukerfið í Reaper heitir ReaScript. Það tekur við Lua, Python og EEL2. ReaMinimap er skrifað í Lua. Lua getur teiknað eigið viðmót, rétt eins og EEL2, en
+Python býður ekki upp á þann möguleika. ReaScript gefur skriftunni tvennt sem
+skiptir hér máli.
+
+Í fyrsta lagi leið til að spyrja um verkefnið: hversu margar rásirnar eru, hvað er
+á hverri, hvar hver klippa byrjar, hve löng hún er, hvernig hún er á litinn og hvaða
+tímabil sést í útsetningunni. Í gegnum sama viðmót má líka breyta þeirri sýn.
+
+Í öðru lagi =gfx=, lítið teiknisafn. Það opnar glugga, teiknar ferhyrninga og línur og
+segir hvar músin er og hvaða hnöppum er haldið niðri. Hér eru engar tilbúnar
+stjórneiningar, hvorki sleði né skrunstika. Vilji maður eitthvað sem hagar sér eins
+og kassi sem má draga, teiknar maður kassa og reiknar dráttinn sjálfur.
+
+Fyrir þetta verkefni er það tilvalið. Smækkað yfirlit er ekkert nema ferhyrningar.
+
+Einn vani í ReaScript krefst smá aðlögunar. Skrifta má ekki sitja í endalausri
+lykkju, því þá frýs Reaper. Í staðinn vinnur aðalfallið eina umferð og biður svo um
+að vera kallað aftur innan skamms:
+
+#+begin_src lua
+local function loop()
+  local ch = gfx.getchar()
+  if ch < 0 then return end          -- glugganum var lokað
+  -- ...skoða verkefnið, teikna, sinna músinni...
+  gfx.update()
+  r.defer(loop)
+end
+#+end_src
+
+=r.defer(loop)= þýðir í raun „kallaðu aftur í mig þegar þú ert búinn að gera þitt“
+(=r= er bara stytting á =reaper=). Þess á milli heldur Reaper áfram að vera Reaper og
+spilunin rúllar á meðan röndin eltir hana.
+
+** Laginu safnað saman
+
+Fyrsta alvöru verkið er að tína til það sem á að teikna. Skriftan gengur í gegnum
+rásirnar og heldur þeim sem eru sýnilegar og hafa að minnsta kosti eina klippu. Hver
+þeirra verður ein röð og hver klippa smækkar niður í fjórar staðreyndir: staðsetningu,
+lengd, lit og hvort hún er þögguð.
+
+#+begin_src lua
+for t = 0, r.CountTracks(0) - 1 do
+  local tr = r.GetTrack(0, t)
+  local n = r.CountTrackMediaItems(tr)
+  if n > 0 and r.IsTrackVisible(tr, false) then
+    local row = { track = t, mute = r.GetMediaTrackInfo_Value(tr, "B_MUTE") > 0 }
+    local tc = r.GetTrackColor(tr)
+    for i = 0, n - 1 do
+      local it = r.GetTrackMediaItem(tr, i)
+      local c = r.GetDisplayedMediaItemColor(it)
+      if c == 0 then c = tc end
+      -- geyma staðsetningu, lengd, lit og þöggun
+    end
+    rows[#rows + 1] = row
+  end
+end
+#+end_src
+
+Skilyrðið um að minnsta kosti eina klippu vinnur hljóðlátt gagn. Möppurásirnar mínar
+tvær eiga engar eigin klippur og fá því enga auða rönd í yfirlitinu.
+
+Liturinn er sá sem Reaper sýnir á klippunni, annars litur rásarinnar. Þess vegna
+líkist röndin verkefninu mínu en ekki einhverju almennu: píanóið er jafn gult og
+strengirnir jafn rauðir. Þaggaðar klippur og rásir eru teiknaðar daufar, þær eru
+þarna en augljóslega hljóðar.
+
+Taktu eftir hverju er /ekki/ safnað. Engar nótur, engar bylgjuformsmyndir, engar
+dofnanir. Í þessari stærð væri það bara suð. Gagnið af yfirliti felst í því sem það
+sleppir.
+
+** Teiknað einu sinni, sýnt oft
+
+Röndin er teiknuð upp á nýtt mörgum sinnum á sekúndu, því spilunarstaðan og músin
+hreyfast. Lagið sjálft breytist sjaldan í samanburði. Að fara yfir hverja klippu í
+hverjum ramma til að teikna nákvæmlega sömu mynd væri sóun sem vex með verkefninu.
+
+Útsetningin er því teiknuð í mynd utan skjás og í hverjum ramma er sú mynd afrituð í
+gluggann í heilu lagi. Ofan á hana fer aðeins það sem hreyfist: skyggingin utan
+sýnarinnar, ramminn, ritbendillinn og spilunarlínan.
+
+Til að vita hvenær myndin er úrelt er búinn til stuttur strengur úr öllu sem gæti
+breytt henni:
+
+#+begin_src lua
+local key = table.concat({
+  r.GetProjectStateChangeCount(0), r.CountTracks(0), r.CountMediaItems(0),
+  w, h, string.format("%.3f", total), tostring((r.EnumProjects(-1)))
+}, "|")
+#+end_src
+
+Reaper heldur utan um teljara sem hækkar þegar verkefnið breytist og hann sér um
+mestallt. Hitt nær yfir stærð gluggans, lengdina sem er sýnd og hvaða verkefni er
+fremst. Sé strengurinn óbreyttur stendur gamla myndin, annars er safnað og teiknað
+aftur.
+
+Mér líkar þetta mynstur af því að það reynir ekki að vera sniðugt um /hvað/ breyttist.
+Það spyr bara hvort eitthvað hafi breyst. Nokkur hundruð ferhyrningar eftir breytingu
+kosta sama og ekkert. Það sem þurfti að forðast var að teikna þá þegar ekkert hafði
+gerst.
+
+** Heilt lag í mjórri rönd
+
+Röndin er afar mjó. Glugginn á skjámyndunum er aðeins fáeinir tugir punkta á hæð og
+verkefni getur hæglega haft fleiri rásir en komast þar fyrir sem stakar línur.
+
+Skriftan reiknar því út hversu margar brautir rúmast, miðað við lágmarksþykkt. Séu
+rásirnar færri fær hver sína. Séu þær fleiri deila grannrásir braut:
+
+#+begin_src lua
+local lanes = math.min(#rows, math.max(1, math.floor(avail / (3 * scale))))
+-- ...
+local lane = math.floor((k - 1) * lanes / #rows)
+#+end_src
+
+Seinni línan dreifir röðunum jafnt á brautirnar. Við samnýtingu tapast upplýsingar,
+en eitt læsilegt strik fyrir tvær rásir er betra en tvö ósýnileg.
+
+Sama umhyggja sést í smáatriðunum. Hver klippa er að minnsta kosti einn punktur á
+breidd, svo stutt klippa hverfi ekki úr löngu lagi. Litirnir eru lýstir aðeins, því
+mjó dökk strik á dökkum grunni sjást ekki. Stærðir eru margfaldaðar með =scale=, sem
+kemur frá punktaþéttleika skjásins, svo línurnar verði ekki að hárum á Retina-skjá.
+
+Efst í röndinni er enn mjórri borði fyrir kaflana, í þeirra eigin litum. Í verki sem
+er skipulagt eins og þetta er það gagnlegasti hlutinn: þegar maður þekkir litinn á
+/The Cello, Pleading/ getur maður miðað á hann án þess að lesa staf.
+
+** Að draga kassann
+
+Það sem gerir þetta að stjórntæki en ekki mynd er aðallega músarkóðinn.
+
+Allt hvílir á einni tölu: hve margir punktar tákna eina sekúndu af tónlist, það er
+breidd randarinnar deilt með lengd verkefnisins. Með henni verða upphaf og endir
+sýnarinnar að vinstri og hægri hlið kassans og músarstaða að tíma.
+
+Þegar hnappnum er ýtt niður spyr skriftan hvar bendillinn sé. Innan nokkurra punkta
+frá vinstri hliðinni þýðir að breyta stærð frá vinstri, og eins hægra megin. Inni í
+kassanum þýðir að færa. Alls staðar annars staðar þýðir stökk: miðja sýnina þar og
+halda svo áfram eins og um færslu væri að ræða, svo hægt sé að smella og draga í
+einni hreyfingu. Bendillinn breytir um lögun þegar maður svífur yfir og segir þannig
+hvað er í vændum.
+
+Eitt atriði vil ég nefna, um það sem gerist þegar þysjað er langt inn. Kassinn verður
+þá svo mjór að brúnasvæðin tvö myndu þekja hann allan og hvergi væri hægt að grípa í
+miðjuna. Þá hættir skriftan að bjóða brúnirnar og lítur á allan kassann sem eitthvað
+til að færa.
+
+Lóðréttur dráttur þysjar:
+
+#+begin_src lua
+local dy = my - drag.my
+if math.abs(dy) > 8 * scale then drag.zoom = true end
+local sp = drag.zoom
+  and clamp(drag.span * math.exp(-dy / (70 * scale)), MIN_SPAN, drag.total)
+  or drag.span
+local mid = (drag.s + drag.e) / 2 + dt
+set_view(mid - sp / 2, sp, drag.total)
+#+end_src
+
+Hér eru tvær ákvarðanir. Sú fyrri er lítið dautt svæði: lóðrétta hreyfingin þarf að
+fara yfir þröskuld áður en þysjun hefst. Enginn dregur fullkomlega beint til hliðar,
+og án þessa myndi hver skrun líka breyta þysjuninni örlítið.
+
+Sú seinni er =math.exp=. Þysjun snýst um hlutföll. Að fara úr fjórum töktum í tvo er
+sama skref í huganum og úr fjörutíu í tuttugu. Veldisvísisfall gefur einmitt það: jafnlangar
+músarhreyfingar margfalda spönnina með sama stuðli. Línulegt fall væri vonlaust gróft
+innþysjað og óþolandi hægt útþysjað.
+
+Og þar sem =mid= fylgir áfram láréttu hreyfingunni er hægt að skruna og þysja í einum
+drætti, sem var einmitt það sem ég vildi fá úr útgáfu Ableton.
+
+Lengd verkefnisins er auk þess fryst á meðan dregið er. Lengdin sem röndin sýnir
+tekur mið af því hvar sýnin endar, svo án þessa gæti mælikvarðinn breyst undir
+bendlinum ef dregið er út fyrir endann.
+
+** Á hvaða rásir er ég að horfa?
+
+Lárétta staðsetningin er auðveld, því Reaper segir skriftu nákvæmlega hvaða tímabil
+er á skjánum. Sú lóðrétta er allt annað mál, og kóðinn fyrir hana er lengsta
+röksemdafærslan í skriftunni.
+
+Ástæðan fyrir því að það skiptir máli er að yfirlitið getur gert meira en að sýna allt
+jafnt. Í hægrismellsvalmyndinni eru þrjár stillingar: auðkenna rásirnar sem maður
+hefur skrunað að, sýna eingöngu þær eða sýna allar eins. Sjálfgefið er að sýna aðeins
+það sem er á skjánum, svo röndin fylgir mér þegar ég skruna frá píanóinu niður í
+strengina.
+
+Reaper segir til um hæð hverrar rásar og hvar efri brún hennar er. Rás sem hefur
+skrunast upp úr glugganum er auðvelt að útiloka, því jafnvel neðri brúnin er ofar en efri brún sýnarinnar. Rás
+fyrir neðan gluggann er snúnari, því þá þarf líka að vita hve hár glugginn er.
+
+Til er valfrjáls viðbót, js_ReaScriptAPI, sem getur einfaldlega gefið hæðina upp.
+Skriftan notar hana ef hún er uppsett. Ég vildi samt ekki gera kröfu um hana, svo til
+er önnur aðferð sem felst í að spyrja: hvað er á skjánum þar sem spjald þessarar
+rásar ætti að vera? Svari Reaper með rásinni er hún sýnileg. Svari það einhverju
+öðru er hún fyrir neðan. Skriftan vinnur sig niður listann og gefst upp eftir þrjár misheppnaðar
+tilraunir í röð.
+
+Svo eru sértilfellin. Rásir inni í lokaðri möppu hafa enga hæð og teljast vera þar
+sem mappan er. Festar rásir sitja kyrrar á meðan hinar skruna. Skjáhnit á macOS vaxa
+upp á við, öfugt við það sem mætti halda, svo prófunin reynir punkta sem virka í
+báðar áttir. Að spyrja um allt þetta í hverjum ramma væri sóun, svo svarið er
+endurnýtt þar til rás hreyfist eða hálf sekúnda líður.
+
+Og ef ekkert af þessu gengur giskar skriftan ekki. Hún sýnir allar rásir og bætir
+grárri línu í valmyndina um að Reaper hafi ekki gefið upp hvaða rásir eru á skjánum.
+Frekar vil ég eiginleika sem viðurkennir að hann sé ekki tiltækur en einn sem
+auðkennir rangar rásir af miklu öryggi.
+
+** Að hegða sér eins og hluti af forritinu
+
+Síðasti kafli skriftunnar snýst um mannasiði.
+
+Hún man hvernig skilið var við hana: stærðina, hvar hún var fest, hvort kaflar sjást
+og hvaða rásastilling var valin. Þegar hún er fest í fyrsta sinn leitar hún að dokku
+efst í glugganum, þar sem yfirlit á heima, en tekur annars einhverja ónotaða. Hún
+lætur Reaper vita að önnur keyrsla eigi að loka henni og merkir sig virka svo takki
+á tækjastiku geti logað.
+
+#+begin_src lua
+r.atexit(function()
+  save()
+  if r.set_action_options then r.set_action_options(8) end
+  gfx.quit()
+end)
+
+if r.set_action_options then r.set_action_options(1 | 4) end
+#+end_src
+
+Ekkert af þessu teiknar neitt. Allt ræður það því hvort skrifta er verkfæri eða
+tilraun sem þarf að setja upp aftur á hverjum morgni.
+
+Litirnir eru stilltir eftir Nordlys, þemanu á skjámyndunum, og það á stóran þátt í að
+röndin virðist eiga þar heima.
+
+** Það sem hún gerir ekki
+
+Þetta er leiðsögutæki, ekki ritill. Ekki er hægt að færa klippu í henni, velja hana
+eða endurnefna kafla. Hún teiknar hvorki nótur né bylgjuform. Þegar rásir deila braut
+sést ekki hvorri strikið tilheyrir.
+
+Ekkert af því angrar mig. Hver viðbót myndi færa hana nær því að vera önnur útsetning,
+og eina slíka hef ég þegar, beint fyrir neðan.
+
+Hún er líka bundin því umhverfi sem hún varð til í. Litirnir eru skrifaðir efst í
+skrána, svo með allt öðru þema gæti hún stungið í stúf þar til þeim er breytt. Það eru
+fáeinar línur.
+
+Skrifin voru líka ágætt svar við minni eigin viðvörun um sérstillingar. Hættan er sú
+að smíði verkfærisins komi í stað notkunar þess. Skrifta með eitt skýrt hlutverk,
+sniðin eftir hegðun sem ég vissi þegar að mér líkaði, er frekar örugg tegund af
+verkefni. Ég vissi hvenær hún var tilbúin: þegar hún gerði það sem sú í Ableton gerir.
+
+* Lykkjur og samnýttar nótur
+
+Síðasta atriðið smíðaði ég ekki. Reaper kann það sjálft og ég er yfir mig hrifinn:
+MIDI-klippur geta farið í lykkju og þær geta deilt innihaldi, það sem heitir á ensku
+/pooling/. Saman minna þær mig bæði á FL Studio og Ableton.
+
+Þetta hljómar svipað en leysir ólík vandamál.
+
+** Lykkja: ein klippa sem endurtekur sig
+
+Lykkjuklippa hefur eitthvert innihald, til dæmis tveggja takta mynstur, og maður togar
+í hægri brúnina til að lengja hana. Í stað þagnar byrjar Reaper innihaldið aftur, eins
+oft og maður vill, og merkir hverja endurtekningu með lítilli skoru. Þetta er ein
+klippa. Breyti maður nótu breytast allar endurtekningar, því nótan var aldrei til
+nema einu sinni.
+
+Hafirðu togað út lykkju í Ableton kanntu handtakið. Þetta er rétta tólið fyrir það
+sem endurtekur sig bak í bak: ostinato, trommumynstur eða vinstri hönd sem heldur sínu
+striki á meðan annað breytist fyrir ofan.
+
+Stillingin sem stjórnar þessu heitir /Loop source/ og er í eiginleikum klippunnar. Ef
+klippa neitar að endurtaka sig og skilar bara tómu plássi er best að líta þangað fyrst.
+
+** Samnýting: margar klippur, sömu nótur
+
+Samnýttar klippur eru aðskildar klippur á ólíkum stöðum sem vísa allar í sömu
+MIDI-gögnin. Ein í fyrsta kafla, önnur tuttugu töktum síðar, sú þriðja í lokin.
+Breyttu nótu í einni og hún breytist í þeim öllum.
+
+FL Studio-maðurinn í mér kannast strax við þetta. Þar skrifar maður mynstur einu sinni,
+setur það þar sem maður vill og breyting á mynstrinu skilar sér alls staðar. Samnýttu
+klippurnar í Reaper gefa mér þennan hugsunarhátt án þess að öll útsetningin þurfi að
+verða að mynstrum. Flestar klippur eru áfram sjálfstæðar og ég tengi bara þær sem eiga
+að vera eitt og hið sama.
+
+Samnýtt afrit fæst með því að halda breytilyklum á meðan klippa er dregin (á Windows
+Ctrl+Alt+Shift; á Mac er best að skoða músarstillingarnar), eða með aðgerðinni sem
+límir klippur sem samnýtt MIDI. Leit að „pool“ í aðgerðalistanum finnur skipanirnar.
+
+Munurinn í reynd er einfaldur. Ég þarf ekki lengur að gera sömu breytinguna á mörgum stöðum. Komi hending þrisvar og ég vil breyta einni nótu, þá breyti ég einni
+nótu. Ég þarf ekki að muna hvar hin afritin eru og get ekki uppfært tvö og gleymt því
+þriðja.
+
+Sú villa er lúmsk, því ekkert virðist að. Einhvers staðar er lagið með örlítið aðra
+nótu og maður getur hlustað fram hjá henni ótal sinnum. Svo þarf að rifja upp hvora
+útgáfuna maður ætlaði að hafa.
+
+** Sömu nótur, annar þungi
+
+Í verkefninu hér að ofan bera nokkrar píanóklippur lítið tákn við hliðina á
+þöggunarhnappnum. Þannig merkir Reaper að þær séu samnýttar. Líttu á laglínuna:
+hendingin úr /The Motif, Sinking/ snýr aftur í /The Machines Keep Counting/, og báðar
+hafa táknið.
+
+En sú seinni er líka merkt =[Vel x1.24]= og ein undirleiksklippan =[Vel x1.30]=. Þetta
+birtir Reaper þegar hljóðstyrkstakka MIDI-klippu er snúið upp: þá skalast velocity,
+sláttarþungi nótnanna, í þeirri klippu. Stillingin tilheyrir klippunni, ekki sameiginlegu
+nótunum. Hendingin getur því komið aftur með sömu tónum og hrynjandi, bara slegin
+fastar.
+
+Þetta finnst mér gagnlegasta samspilið í allri útsetningunni. Hæg tónlist hangir að
+miklu leyti saman á endurtekningum. Maður segir eitthvað og segir það svo aftur, og í
+seinna skiptið á það ekki að vera ljósrit. Samnýtingin heldur nótunum samkvæmum sjálfum
+sér en stillingar hverrar klippu gefa hverri framkomu sinn þunga.
+
+Muna þarf að samnýting er loforð sem maður gæti seinna viljað rjúfa. Þurfi þriðja endurtekningin annan endi breytir bein lagfæring þeim öllum. Taktu þá klippu fyrst úr hópnum, svo
+hún eignist eigið afrit, og breyttu henni svo. Til þess er sérstök aðgerð. Það borgar
+sig líka að skoða stillingu Reaper um hvort líming eða fjölföldun á MIDI samnýti
+sjálfkrafa, svo ekkert komi á óvart í hvora áttina sem er.
+
+Mín þumalputtaregla: ef mér þætti vont að afritin hefðu rekið í sundur, samnýti ég
+þau. Ef ég býst við að þau eigi eftir að þróast hvert í sína átt, afrita ég. Ef eitthvað
+þarf bara að rúlla annan hring á sama stað, set ég það í lykkju.
+
+* Það sem mig vantar enn
+
+Síðast var rekkinn helsta kvörtunin. Ableton og Bitwig sýna tæki rásar sem keðju sem má
+lesa þvert yfir skjáinn, en Reaper geymir þau í lista í glugga sem þarf að opna.
+
+Ég sakna hans enn, en ekki eins mikið.
+
+Á því hef ég enga stórbrotna skýringu. Reaper hefur ekki eignast rekka síðan. Eitthvað
+er eflaust vaninn: þegar maður veit hvar effektarnir eru hættir ferðin þangað að vera
+krókur. Og í verki eins og þessu fer mestur tíminn í nótur og ferla, sameiginlegu
+ómrýmin tvö eru stillt einu sinni og svo bara sent í þau. Ég er ekki sífellt með
+puttana í tækjakeðju.
+
+Löngu valmyndirnar angra mig hins vegar ekki lengur. Sú kvörtun er einfaldlega horfin.
+Ég sagði að þær gætu verið yfirþyrmandi, og þær eru jafn langar og áður. Það sem breyttist
+er hvað ég vil frá þeim. Á meðan ég vissi ekki hvar neitt var þurfti ég að lesa þær ofan
+frá og niður. Nú opna ég þær yfirleitt vitandi hverju ég leita að, og með aðgerðalistann
+og takkann minn eina fer ég sjaldnar í þær.
+
+Það er holl áminning um fyrstu kynni. Tvennt sem fór í taugarnar á mér fyrstu vikuna kenndi ég forritinu um, og að minnsta kosti annað reyndist vera það að ég þekkti það
+ekki. Þá hefði ég ekki getað sagt hvort var hvað.
+
+* Staðan núna
+
+Breytingar vikunnar komast fyrir í fáeinum línum. Rásir sem taka við hverju sem ég set á
+þær. Sjálfvirkni sem birtist þegar ég ýti á =A= og hverfur þegar ég ýti aftur. Mjó rönd
+efst sem sýnir hvar ég er. Klippur sem endurtaka sig og aðrar sem halda takti hver við
+aðra.
+
+Saman skila þær þó nokkru sem ég hafði ekki fyrstu vikuna: tilfinningunni um að
+forritið standi með mér. Þegar eitthvað var fyrir reyndist vera leið til að færa það.
+Þegar eitthvað vantaði gat ég búið það til. Ableton er með yfirlit sem ég elska, og nú er
+Reaper líka með það, af því að ég vildi það.
+
+Það kostar sitt, eins og ég sagði áður. Hverja breytingu þarf ég sjálfur að muna og laga.
+Fari ég yfir á aðra vél þurfa flýtilykillinn og skriftan að koma með. Forrit með öllu
+innbyggðu biður ekki um neitt slíkt. En enn er listinn stuttur, hvert atriði sprottið af
+raunverulegum pirringi, og ég skil þau öll, því annaðhvort valdi ég þau eða skrifaði.
+
+Ert þú á fyrstu vikunum með Reaper? Þá legg ég þetta til, ofan á það sem ég sagði síðast:
+
+1. Notaðu forritið í alvöru vinnu áður en þú breytir neinu. Það sem pirrar þig er besti
+   verkefnalistinn.
+2. Breyttu einu í einu. Einn vel valinn takki er meira virði en fimmtíu sem þú manst
+   ekki.
+3. Saknirðu einhvers úr öðru DAW, orðaðu það nákvæmlega. „Yfirlitsröndin“ er verkefni
+   sem hægt er að klára. „Láta þetta virka eins og Ableton“ er það ekki.
+4. Athugaðu hvort það sé þegar til sem aðgerð áður en þú skrifar það.
+5. Prófaðu samnýttar klippur á hverja hendingu sem snýr aftur.
+
+Ég er enn ekki að velja sigurvegara. Mér líkar Ableton Live, Bitwig og FL Studio, og
+margt af því sem gladdi mig í vikunni var Reaper að minna mig á eitthvert þeirra. Það sem
+Reaper býður er að safna þessum áminningum á einn stað, einni í einu, í þeirri röð sem mín
+eigin tónsmíð kallar á.
+
+Næsta atriðið verður líklega það sem pirrar mig tvisvar.
