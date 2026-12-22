@@ -1016,6 +1016,22 @@ because the build copies every asset there."
                       (format "<html lang=\"%s\"" (blog-lang-prop lang :locale))
                       output t t))
         (setq output (blog-fix-images output))
+        ;; A translated post linking to another post keeps the reader in the
+        ;; same language.  If that post has no translation (or it is a draft),
+        ;; point at the default-language version instead of a dead page.
+        (when (and (not (blog-default-p lang))
+                   (string-match-p "^posts/" rel))
+          (setq output
+                (replace-regexp-in-string
+                 "href=\"\\.\\./\\([^/\"#?]+\\)/index\\.html\\(#[^\"]*\\)?\""
+                 (lambda (m)
+                   (let* ((slug (match-string 1 m))
+                          (frag (or (match-string 2 m) ""))
+                          (tfile (blog-source-file lang (concat "posts/" slug ".org"))))
+                     (if (and (file-exists-p tfile) (blog-file-published-p tfile))
+                         m
+                       (concat "href=\"../../../posts/" slug "/index.html" frag "\""))))
+                 output t t)))
         ;; The generator tag has no use on a published site.
         (when (string-match "<meta name=\"generator\"[^>]*>\n?" output)
           (setq output (replace-match "" t t output)))
