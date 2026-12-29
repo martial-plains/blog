@@ -6,6 +6,9 @@
 #+begin_export html
 <header class="list-head"><h1 class="title">Archive</h1><p class="lede">Every post, newest first.</p></header>
 <section><h2 id="2026">2026</h2><ul class="archive-list">
+<li><a href="/posts/2026-12-29-at-least-i-started/"><span class="t">At least I started</span><time>29 December 2026 &middot; 2 min read</time></a></li>
+<li><a href="/posts/2026-12-22-making-reaper-fit-how-i-write/"><span class="t">Making Reaper fit the way I write</span><time>22 December 2026 &middot; 26 min read</time></a></li>
+<li><a href="/posts/2026-12-15-swedish-icelandic-german-side-by-side/"><span class="t">Swedish, Icelandic and German side by side</span><time>15 December 2026 &middot; 23 min read</time></a></li>
 <li><a href="/posts/2026-12-08-first-week-with-reaper/"><span class="t">Trying Reaper for the first time</span><time>8 December 2026 &middot; 12 min read</time></a></li>
 <li><a href="/posts/2026-12-01-forgot-password-switched-to-proxmox/"><span class="t">I forgot my Windows password and ended up on Proxmox</span><time>1 December 2026 &middot; 16 min read</time></a></li>
 <li><a href="/posts/2026-11-24-everything-i-watch-read-and-play/"><span class="t">Everything I watch, read and play, in Org</span><time>24 November 2026 &middot; 14 min read</time></a></li>

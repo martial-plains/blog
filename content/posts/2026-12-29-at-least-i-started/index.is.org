@@ -1,0 +1,51 @@
+#+TITLE: Ég byrjaði þó
+#+SUBTITLE: Litið yfir árið og horft fram á það næsta
+#+DATE: <2026-12-29 09:00>
+#+TIMEZONE: America/Port_of_Spain
+#+LANGUAGE: is
+#+OPTIONS: toc:nil num:nil
+#+FILETAGS: :blogging:planning:music:gamedev:
+#+DESCRIPTION: Síðasta færsla ársins: loksins byrjaður að blogga, og það sem mig langar að gera á næsta ári með öpp, tónlist, YouTube og leiki.
+
+Þetta er síðasta færsla ársins, svo mig langar að nota tækifærið til að líta um
+öxl og horfa svo fram á við.
+
+* Ég byrjaði
+
+Í byrjun ársins langaði mig að stofna blogg. Ég stofnaði það ekki í byrjun
+ársins.
+
+[[file:../2026-09-30-from-icelandic-notes-to-a-published-book/index.org][Fyrsta færslan mín]] birtist í lok september. Það er miklu seinna en ég hafði
+ætlað mér, en ég byrjaði þó einhvern tímann á árinu, og það er nú alltaf
+eitthvað.
+
+Ég er líka ánægður með að ég sé að reyna að sinna því aðeins reglulegar. Að
+þessari meðtalinni eru færslurnar orðnar þrettán frá þeirri fyrstu. Ég er sáttur
+við það.
+
+* Það sem mig langar að gera á næsta ári
+
+** Fleiri öpp
+
+Ég ætla að gefa út fleiri öpp í Google Play Store.
+
+** Meiri tónlist
+
+Eitt veit ég fyrir víst: mig langar að setja meira inn á tónlistarrásina mína svo
+ég geti komið tónlistinni minni á framfæri.
+
+** Kannski YouTube-rás
+
+Ég er líka að velta fyrir mér að stofna kannski YouTube-rás. Ein hugmyndin er að
+gera myndbandsútgáfur af bloggfærslunum mínum og nota þær til að búa til
+fræðsluefni. Ég er ekki búinn að ákveða mig, svo þetta er bara „kannski“ í bili.
+
+** Leikjagerð
+
+Ég hef verið að hugsa um að læra meira um tölvuleikjagerð svo ég geti búið til
+mína eigin leiki. Ég er að skoða bæði [[https://bevy.org/][Bevy]] og [[https://godotengine.org/][Godot]], og mér líst mjög vel á hvort
+tveggja. Ég hef ekki valið á milli þeirra og hlakka til að kynnast báðum betur.
+
+* Sjáumst á næsta ári
+
+Takk fyrir lesturinn og gleðilegt nýtt ár! 🎉

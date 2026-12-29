@@ -1,0 +1,50 @@
+#+TITLE: At least I started
+#+SUBTITLE: Looking back on this year and ahead to the next
+#+DATE: <2026-12-29 09:00>
+#+TIMEZONE: America/Port_of_Spain
+#+LANGUAGE: en-GB
+#+OPTIONS: toc:nil num:nil
+#+FILETAGS: :blogging:planning:music:gamedev:
+#+DESCRIPTION: My last post of the year: finally starting this blog, and what I want to do next year with apps, music, YouTube and games.
+
+This is my last post of the year, so I want to take a moment to look back, and
+then look ahead.
+
+* I started
+
+At the beginning of the year, I wanted to start a blog. I did not start it at
+the beginning of the year.
+
+My [[file:../2026-09-30-from-icelandic-notes-to-a-published-book/index.org][first post]] went up at the end of September. That is a lot later than I had
+planned, but I did start at some point this year, and that's still something.
+
+I'm also glad that I'm trying to be a little more consistent with it. Counting
+this one, that's thirteen posts since that first one. I'm happy with that.
+
+* What I want to do next year
+
+** More apps
+
+I'm planning on publishing more apps to the Google Play Store.
+
+** More music
+
+One thing I know for sure is that I want to post more on my music channel, so
+that I can showcase my music.
+
+** Maybe a YouTube channel
+
+I'm also thinking about maybe starting a YouTube channel. One idea I've had is
+to make video versions of my blog posts, and use them to make educational
+content. I haven't decided yet, so this one stays a 'maybe' for now.
+
+** Making games
+
+I've been thinking about learning more about video game development so that I
+can make my own games. I'm looking into both [[https://bevy.org/][Bevy]] and [[https://godotengine.org/][Godot]], and both of them seem
+really nice. I haven't picked one, and I'm looking forward to finding out more
+about each.
+
+* See you next year
+
+Thank you for reading, and happy new year. 🎉

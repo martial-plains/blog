@@ -1,0 +1,51 @@
+#+TITLE: Jag kom i alla fall igång
+#+SUBTITLE: En tillbakablick på året och en blick mot nästa
+#+DATE: <2026-12-29 09:00>
+#+TIMEZONE: America/Port_of_Spain
+#+LANGUAGE: sv
+#+OPTIONS: toc:nil num:nil
+#+FILETAGS: :blogging:planning:music:gamedev:
+#+DESCRIPTION: Årets sista inlägg: att äntligen ha börjat blogga, och vad jag vill göra nästa år med appar, musik, YouTube och spel.
+
+Det här är årets sista inlägg, så jag vill passa på att blicka tillbaka och sedan
+framåt.
+
+* Jag kom igång
+
+I början av året ville jag starta en blogg. Jag startade den inte i början av
+året.
+
+Mitt [[file:../2026-09-30-from-icelandic-notes-to-a-published-book/index.org][första inlägg]] kom i slutet av september. Det är mycket senare än jag
+hade tänkt, men jag kom i alla fall igång någon gång i år, och det är ju
+något.
+
+Jag är också glad att jag försöker vara lite mer regelbunden med den. Med det
+här inlägget blir det tretton sedan det första. Det är jag nöjd med.
+
+* Det här vill jag göra nästa år
+
+** Fler appar
+
+Jag planerar att publicera fler appar i Google Play Butik.
+
+** Mer musik
+
+En sak jag vet säkert är att jag vill lägga upp mer på min musikkanal, så att
+jag kan visa upp min musik.
+
+** Kanske en YouTube-kanal
+
+Jag funderar också på att kanske starta en YouTube-kanal. En idé jag har haft är
+att göra videoversioner av mina blogginlägg och använda dem till lärorikt
+innehåll. Jag har inte bestämt mig än, så den här får förbli ett ”kanske” tills
+vidare.
+
+** Göra spel
+
+Jag har funderat på att lära mig mer om spelutveckling så att jag kan göra egna
+spel. Jag kikar på både [[https://bevy.org/][Bevy]] och [[https://godotengine.org/][Godot]], och båda verkar riktigt trevliga. Jag har
+inte valt någon av dem, och jag ser fram emot att ta reda på mer om båda.
+
+* Vi ses nästa år
+
+Tack för att du har läst, och gott nytt år! 🎉

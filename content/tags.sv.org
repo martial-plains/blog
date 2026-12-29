@@ -5,6 +5,12 @@
 
 #+begin_export html
 <header class="list-head"><h1 class="title">Ämnen</h1><p class="lede">Bläddra bland inlägg efter ämne.</p></header>
+<section><h2 id="language-learning" data-count="4">language-learning</h2><ul class="archive-list">
+<li><a href="/sv/posts/2026-12-15-swedish-icelandic-german-side-by-side/"><span class="t">Svenska, isländska och tyska sida vid sida</span><time>15 december 2026 &middot; 25 min läsning</time></a></li>
+<li><a href="/sv/posts/2026-11-03-why-org-is-where-all-my-notes-live/"><span class="t">Därför bor alla mina anteckningar i Org</span><time>3 november 2026 &middot; 16 min läsning</time></a></li>
+<li><a href="/sv/posts/2026-10-20-flashcards-and-quizzes/"><span class="t">Flashcards, quiz och varför jag slutade välja mellan dem</span><time>20 oktober 2026 &middot; 16 min läsning</time></a></li>
+<li><a href="/sv/posts/2026-09-30-from-icelandic-notes-to-a-published-book/"><span class="t">Från isländska anteckningar till en utgiven bok: Icelandic Vocabulary 🇮🇸📚</span><time>30 september 2026 &middot; 10 min läsning</time></a></li>
+</ul></section>
 <section><h2 id="org-mode" data-count="4">org-mode</h2><ul class="archive-list">
 <li><a href="/sv/posts/2026-11-24-everything-i-watch-read-and-play/"><span class="t">Allt jag tittar på, läser och spelar, i Org</span><time>24 november 2026 &middot; 17 min läsning</time></a></li>
 <li><a href="/sv/posts/2026-11-10-how-this-blog-is-built/"><span class="t">Så byggs den här bloggen</span><time>10 november 2026 &middot; 10 min läsning</time></a></li>
@@ -17,9 +23,30 @@
 <li><a href="/sv/posts/2026-11-03-why-org-is-where-all-my-notes-live/"><span class="t">Därför bor alla mina anteckningar i Org</span><time>3 november 2026 &middot; 16 min läsning</time></a></li>
 <li><a href="/sv/posts/2026-09-30-from-icelandic-notes-to-a-published-book/"><span class="t">Från isländska anteckningar till en utgiven bok: Icelandic Vocabulary 🇮🇸📚</span><time>30 september 2026 &middot; 10 min läsning</time></a></li>
 </ul></section>
-<section><h2 id="language-learning" data-count="3">language-learning</h2><ul class="archive-list">
+<section><h2 id="music" data-count="3">music</h2><ul class="archive-list">
+<li><a href="/sv/posts/2026-12-29-at-least-i-started/"><span class="t">Jag kom i alla fall igång</span><time>29 december 2026 &middot; 2 min läsning</time></a></li>
+<li><a href="/sv/posts/2026-12-22-making-reaper-fit-how-i-write/"><span class="t">Att få Reaper att passa mitt sätt att skriva musik</span><time>22 december 2026 &middot; 30 min läsning</time></a></li>
+<li><a href="/sv/posts/2026-10-13-teaching-a-piano-to-ring/"><span class="t">Att lära ett piano att klinga utan samplingar</span><time>13 oktober 2026 &middot; 18 min läsning</time></a></li>
+</ul></section>
+<section><h2 id="gamedev" data-count="3">gamedev</h2><ul class="archive-list">
+<li><a href="/sv/posts/2026-12-29-at-least-i-started/"><span class="t">Jag kom i alla fall igång</span><time>29 december 2026 &middot; 2 min läsning</time></a></li>
+<li><a href="/sv/posts/2026-11-17-sudoku-variants-part-two/"><span class="t">Sudoku är inte ett enda spel, del två</span><time>17 november 2026 &middot; 24 min läsning</time></a></li>
+<li><a href="/sv/posts/2026-10-27-sudoku-variants/"><span class="t">Sudoku är inte ett enda spel</span><time>27 oktober 2026 &middot; 8 min läsning</time></a></li>
+</ul></section>
+<section><h2 id="blogging" data-count="2">blogging</h2><ul class="archive-list">
+<li><a href="/sv/posts/2026-12-29-at-least-i-started/"><span class="t">Jag kom i alla fall igång</span><time>29 december 2026 &middot; 2 min läsning</time></a></li>
+<li><a href="/sv/posts/2026-11-10-how-this-blog-is-built/"><span class="t">Så byggs den här bloggen</span><time>10 november 2026 &middot; 10 min läsning</time></a></li>
+</ul></section>
+<section><h2 id="planning" data-count="2">planning</h2><ul class="archive-list">
+<li><a href="/sv/posts/2026-12-29-at-least-i-started/"><span class="t">Jag kom i alla fall igång</span><time>29 december 2026 &middot; 2 min läsning</time></a></li>
 <li><a href="/sv/posts/2026-11-03-why-org-is-where-all-my-notes-live/"><span class="t">Därför bor alla mina anteckningar i Org</span><time>3 november 2026 &middot; 16 min läsning</time></a></li>
-<li><a href="/sv/posts/2026-10-20-flashcards-and-quizzes/"><span class="t">Flashcards, quiz och varför jag slutade välja mellan dem</span><time>20 oktober 2026 &middot; 16 min läsning</time></a></li>
+</ul></section>
+<section><h2 id="audio" data-count="2">audio</h2><ul class="archive-list">
+<li><a href="/sv/posts/2026-12-22-making-reaper-fit-how-i-write/"><span class="t">Att få Reaper att passa mitt sätt att skriva musik</span><time>22 december 2026 &middot; 30 min läsning</time></a></li>
+<li><a href="/sv/posts/2026-10-13-teaching-a-piano-to-ring/"><span class="t">Att lära ett piano att klinga utan samplingar</span><time>13 oktober 2026 &middot; 18 min läsning</time></a></li>
+</ul></section>
+<section><h2 id="icelandic" data-count="2">icelandic</h2><ul class="archive-list">
+<li><a href="/sv/posts/2026-12-15-swedish-icelandic-german-side-by-side/"><span class="t">Svenska, isländska och tyska sida vid sida</span><time>15 december 2026 &middot; 25 min läsning</time></a></li>
 <li><a href="/sv/posts/2026-09-30-from-icelandic-notes-to-a-published-book/"><span class="t">Från isländska anteckningar till en utgiven bok: Icelandic Vocabulary 🇮🇸📚</span><time>30 september 2026 &middot; 10 min läsning</time></a></li>
 </ul></section>
 <section><h2 id="notes" data-count="2">notes</h2><ul class="archive-list">
@@ -34,9 +61,20 @@
 <li><a href="/sv/posts/2026-11-17-sudoku-variants-part-two/"><span class="t">Sudoku är inte ett enda spel, del två</span><time>17 november 2026 &middot; 24 min läsning</time></a></li>
 <li><a href="/sv/posts/2026-10-27-sudoku-variants/"><span class="t">Sudoku är inte ett enda spel</span><time>27 oktober 2026 &middot; 8 min läsning</time></a></li>
 </ul></section>
-<section><h2 id="gamedev" data-count="2">gamedev</h2><ul class="archive-list">
-<li><a href="/sv/posts/2026-11-17-sudoku-variants-part-two/"><span class="t">Sudoku är inte ett enda spel, del två</span><time>17 november 2026 &middot; 24 min läsning</time></a></li>
-<li><a href="/sv/posts/2026-10-27-sudoku-variants/"><span class="t">Sudoku är inte ett enda spel</span><time>27 oktober 2026 &middot; 8 min läsning</time></a></li>
+<section><h2 id="reaper" data-count="1">reaper</h2><ul class="archive-list">
+<li><a href="/sv/posts/2026-12-22-making-reaper-fit-how-i-write/"><span class="t">Att få Reaper att passa mitt sätt att skriva musik</span><time>22 december 2026 &middot; 30 min läsning</time></a></li>
+</ul></section>
+<section><h2 id="daw" data-count="1">daw</h2><ul class="archive-list">
+<li><a href="/sv/posts/2026-12-22-making-reaper-fit-how-i-write/"><span class="t">Att få Reaper att passa mitt sätt att skriva musik</span><time>22 december 2026 &middot; 30 min läsning</time></a></li>
+</ul></section>
+<section><h2 id="lua" data-count="1">lua</h2><ul class="archive-list">
+<li><a href="/sv/posts/2026-12-22-making-reaper-fit-how-i-write/"><span class="t">Att få Reaper att passa mitt sätt att skriva musik</span><time>22 december 2026 &middot; 30 min läsning</time></a></li>
+</ul></section>
+<section><h2 id="swedish" data-count="1">swedish</h2><ul class="archive-list">
+<li><a href="/sv/posts/2026-12-15-swedish-icelandic-german-side-by-side/"><span class="t">Svenska, isländska och tyska sida vid sida</span><time>15 december 2026 &middot; 25 min läsning</time></a></li>
+</ul></section>
+<section><h2 id="german" data-count="1">german</h2><ul class="archive-list">
+<li><a href="/sv/posts/2026-12-15-swedish-icelandic-german-side-by-side/"><span class="t">Svenska, isländska och tyska sida vid sida</span><time>15 december 2026 &middot; 25 min läsning</time></a></li>
 </ul></section>
 <section><h2 id="homelab" data-count="1">homelab</h2><ul class="archive-list">
 <li><a href="/sv/posts/2026-12-01-forgot-password-switched-to-proxmox/"><span class="t">Jag glömde mitt Windows-lösenord och hamnade på Proxmox</span><time>1 december 2026 &middot; 17 min läsning</time></a></li>
@@ -53,14 +91,8 @@
 <section><h2 id="rust" data-count="1">rust</h2><ul class="archive-list">
 <li><a href="/sv/posts/2026-11-17-sudoku-variants-part-two/"><span class="t">Sudoku är inte ett enda spel, del två</span><time>17 november 2026 &middot; 24 min läsning</time></a></li>
 </ul></section>
-<section><h2 id="blogging" data-count="1">blogging</h2><ul class="archive-list">
-<li><a href="/sv/posts/2026-11-10-how-this-blog-is-built/"><span class="t">Så byggs den här bloggen</span><time>10 november 2026 &middot; 10 min läsning</time></a></li>
-</ul></section>
 <section><h2 id="web" data-count="1">web</h2><ul class="archive-list">
 <li><a href="/sv/posts/2026-11-10-how-this-blog-is-built/"><span class="t">Så byggs den här bloggen</span><time>10 november 2026 &middot; 10 min läsning</time></a></li>
-</ul></section>
-<section><h2 id="planning" data-count="1">planning</h2><ul class="archive-list">
-<li><a href="/sv/posts/2026-11-03-why-org-is-where-all-my-notes-live/"><span class="t">Därför bor alla mina anteckningar i Org</span><time>3 november 2026 &middot; 16 min läsning</time></a></li>
 </ul></section>
 <section><h2 id="flashcards" data-count="1">flashcards</h2><ul class="archive-list">
 <li><a href="/sv/posts/2026-10-20-flashcards-and-quizzes/"><span class="t">Flashcards, quiz och varför jag slutade välja mellan dem</span><time>20 oktober 2026 &middot; 16 min läsning</time></a></li>
@@ -71,20 +103,11 @@
 <section><h2 id="quizzes" data-count="1">quizzes</h2><ul class="archive-list">
 <li><a href="/sv/posts/2026-10-20-flashcards-and-quizzes/"><span class="t">Flashcards, quiz och varför jag slutade välja mellan dem</span><time>20 oktober 2026 &middot; 16 min läsning</time></a></li>
 </ul></section>
-<section><h2 id="music" data-count="1">music</h2><ul class="archive-list">
-<li><a href="/sv/posts/2026-10-13-teaching-a-piano-to-ring/"><span class="t">Att lära ett piano att klinga utan samplingar</span><time>13 oktober 2026 &middot; 18 min läsning</time></a></li>
-</ul></section>
-<section><h2 id="audio" data-count="1">audio</h2><ul class="archive-list">
-<li><a href="/sv/posts/2026-10-13-teaching-a-piano-to-ring/"><span class="t">Att lära ett piano att klinga utan samplingar</span><time>13 oktober 2026 &middot; 18 min läsning</time></a></li>
-</ul></section>
 <section><h2 id="dsp" data-count="1">dsp</h2><ul class="archive-list">
 <li><a href="/sv/posts/2026-10-13-teaching-a-piano-to-ring/"><span class="t">Att lära ett piano att klinga utan samplingar</span><time>13 oktober 2026 &middot; 18 min läsning</time></a></li>
 </ul></section>
 <section><h2 id="piano" data-count="1">piano</h2><ul class="archive-list">
 <li><a href="/sv/posts/2026-10-13-teaching-a-piano-to-ring/"><span class="t">Att lära ett piano att klinga utan samplingar</span><time>13 oktober 2026 &middot; 18 min läsning</time></a></li>
-</ul></section>
-<section><h2 id="icelandic" data-count="1">icelandic</h2><ul class="archive-list">
-<li><a href="/sv/posts/2026-09-30-from-icelandic-notes-to-a-published-book/"><span class="t">Från isländska anteckningar till en utgiven bok: Icelandic Vocabulary 🇮🇸📚</span><time>30 september 2026 &middot; 10 min läsning</time></a></li>
 </ul></section>
 <section><h2 id="publishing" data-count="1">publishing</h2><ul class="archive-list">
 <li><a href="/sv/posts/2026-09-30-from-icelandic-notes-to-a-published-book/"><span class="t">Från isländska anteckningar till en utgiven bok: Icelandic Vocabulary 🇮🇸📚</span><time>30 september 2026 &middot; 10 min läsning</time></a></li>

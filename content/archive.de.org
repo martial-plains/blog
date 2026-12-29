@@ -6,6 +6,9 @@
 #+begin_export html
 <header class="list-head"><h1 class="title">Archiv</h1><p class="lede">Alle Beiträge, neueste zuerst.</p></header>
 <section><h2 id="2026">2026</h2><ul class="archive-list">
+<li><a href="/de/posts/2026-12-29-at-least-i-started/"><span class="t">Immerhin habe ich angefangen</span><time>29. Dezember 2026 &middot; 2 Min. Lesezeit</time></a></li>
+<li><a href="/de/posts/2026-12-22-making-reaper-fit-how-i-write/"><span class="t">Reaper so zurechtbiegen, wie ich Musik schreibe</span><time>22. Dezember 2026 &middot; 24 Min. Lesezeit</time></a></li>
+<li><a href="/de/posts/2026-12-15-swedish-icelandic-german-side-by-side/"><span class="t">Schwedisch, Isländisch und Deutsch im Vergleich</span><time>15. Dezember 2026 &middot; 22 Min. Lesezeit</time></a></li>
 <li><a href="/de/posts/2026-12-01-forgot-password-switched-to-proxmox/"><span class="t">Ich habe mein Windows-Passwort vergessen und bin bei Proxmox gelandet</span><time>1. Dezember 2026 &middot; 15 Min. Lesezeit</time></a></li>
 <li><a href="/de/posts/2026-11-24-everything-i-watch-read-and-play/"><span class="t">Alles, was ich schaue, lese und spiele, in Org</span><time>24. November 2026 &middot; 15 Min. Lesezeit</time></a></li>
 <li><a href="/de/posts/2026-11-17-sudoku-variants-part-two/"><span class="t">Sudoku ist nicht gleich Sudoku, Teil zwei</span><time>17. November 2026 &middot; 22 Min. Lesezeit</time></a></li>

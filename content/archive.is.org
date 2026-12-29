@@ -6,6 +6,9 @@
 #+begin_export html
 <header class="list-head"><h1 class="title">Safn</h1><p class="lede">Allar færslur, nýjustu fyrst.</p></header>
 <section><h2 id="2026">2026</h2><ul class="archive-list">
+<li><a href="/is/posts/2026-12-29-at-least-i-started/"><span class="t">Ég byrjaði þó</span><time>29. desember 2026 &middot; 2 mín. lestur</time></a></li>
+<li><a href="/is/posts/2026-12-22-making-reaper-fit-how-i-write/"><span class="t">Reaper sniðið að því hvernig ég sem</span><time>22. desember 2026 &middot; 33 mín. lestur</time></a></li>
+<li><a href="/is/posts/2026-12-15-swedish-icelandic-german-side-by-side/"><span class="t">Sænska, íslenska og þýska hlið við hlið</span><time>15. desember 2026 &middot; 27 mín. lestur</time></a></li>
 <li><a href="/is/posts/2026-12-01-forgot-password-switched-to-proxmox/"><span class="t">Ég gleymdi Windows-lykilorðinu og endaði á Proxmox</span><time>1. desember 2026 &middot; 19 mín. lestur</time></a></li>
 <li><a href="/is/posts/2026-11-24-everything-i-watch-read-and-play/"><span class="t">Allt sem ég horfi á, les og spila, í Org</span><time>24. nóvember 2026 &middot; 19 mín. lestur</time></a></li>
 <li><a href="/is/posts/2026-11-17-sudoku-variants-part-two/"><span class="t">Sudoku er ekki einn leikur, annar hluti</span><time>17. nóvember 2026 &middot; 27 mín. lestur</time></a></li>

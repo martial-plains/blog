@@ -5,6 +5,12 @@
 
 #+begin_export html
 <header class="list-head"><h1 class="title">タグ</h1><p class="lede">トピック別に記事を見る。</p></header>
+<section><h2 id="language-learning" data-count="4">language-learning</h2><ul class="archive-list">
+<li><a href="/ja/posts/2026-12-15-swedish-icelandic-german-side-by-side/"><span class="t">スウェーデン語・アイスランド語・ドイツ語を並べてみる</span><time>2026年12月15日 &middot; 読了目安 27分</time></a></li>
+<li><a href="/ja/posts/2026-11-03-why-org-is-where-all-my-notes-live/"><span class="t">ノートがすべてOrgにある理由</span><time>2026年11月3日 &middot; 読了目安 14分</time></a></li>
+<li><a href="/ja/posts/2026-10-20-flashcards-and-quizzes/"><span class="t">フラッシュカードとクイズ、そして両者から選ぶのをやめた理由</span><time>2026年10月20日 &middot; 読了目安 14分</time></a></li>
+<li><a href="/ja/posts/2026-09-30-from-icelandic-notes-to-a-published-book/"><span class="t">アイスランド語のノートから出版された1冊の本へ: Icelandic Vocabulary 🇮🇸📚</span><time>2026年9月30日 &middot; 読了目安 9分</time></a></li>
+</ul></section>
 <section><h2 id="org-mode" data-count="4">org-mode</h2><ul class="archive-list">
 <li><a href="/ja/posts/2026-11-24-everything-i-watch-read-and-play/"><span class="t">観た映画も、読んだ本も、遊んだゲームも、全部Orgで管理している話</span><time>2026年11月24日 &middot; 読了目安 17分</time></a></li>
 <li><a href="/ja/posts/2026-11-10-how-this-blog-is-built/"><span class="t">このブログの作り方</span><time>2026年11月10日 &middot; 読了目安 10分</time></a></li>
@@ -17,9 +23,30 @@
 <li><a href="/ja/posts/2026-11-03-why-org-is-where-all-my-notes-live/"><span class="t">ノートがすべてOrgにある理由</span><time>2026年11月3日 &middot; 読了目安 14分</time></a></li>
 <li><a href="/ja/posts/2026-09-30-from-icelandic-notes-to-a-published-book/"><span class="t">アイスランド語のノートから出版された1冊の本へ: Icelandic Vocabulary 🇮🇸📚</span><time>2026年9月30日 &middot; 読了目安 9分</time></a></li>
 </ul></section>
-<section><h2 id="language-learning" data-count="3">language-learning</h2><ul class="archive-list">
+<section><h2 id="music" data-count="3">music</h2><ul class="archive-list">
+<li><a href="/ja/posts/2026-12-29-at-least-i-started/"><span class="t">始められただけでも、よし</span><time>2026年12月29日 &middot; 読了目安 2分</time></a></li>
+<li><a href="/ja/posts/2026-12-22-making-reaper-fit-how-i-write/"><span class="t">Reaperを自分の曲作りに合わせる</span><time>2026年12月22日 &middot; 読了目安 27分</time></a></li>
+<li><a href="/ja/posts/2026-10-13-teaching-a-piano-to-ring/"><span class="t">サンプルを使わずにピアノを鳴らす</span><time>2026年10月13日 &middot; 読了目安 17分</time></a></li>
+</ul></section>
+<section><h2 id="gamedev" data-count="3">gamedev</h2><ul class="archive-list">
+<li><a href="/ja/posts/2026-12-29-at-least-i-started/"><span class="t">始められただけでも、よし</span><time>2026年12月29日 &middot; 読了目安 2分</time></a></li>
+<li><a href="/ja/posts/2026-11-17-sudoku-variants-part-two/"><span class="t">数独は一つのゲームではない、パート2</span><time>2026年11月17日 &middot; 読了目安 23分</time></a></li>
+<li><a href="/ja/posts/2026-10-27-sudoku-variants/"><span class="t">数独はひとつのゲームではない</span><time>2026年10月27日 &middot; 読了目安 8分</time></a></li>
+</ul></section>
+<section><h2 id="blogging" data-count="2">blogging</h2><ul class="archive-list">
+<li><a href="/ja/posts/2026-12-29-at-least-i-started/"><span class="t">始められただけでも、よし</span><time>2026年12月29日 &middot; 読了目安 2分</time></a></li>
+<li><a href="/ja/posts/2026-11-10-how-this-blog-is-built/"><span class="t">このブログの作り方</span><time>2026年11月10日 &middot; 読了目安 10分</time></a></li>
+</ul></section>
+<section><h2 id="planning" data-count="2">planning</h2><ul class="archive-list">
+<li><a href="/ja/posts/2026-12-29-at-least-i-started/"><span class="t">始められただけでも、よし</span><time>2026年12月29日 &middot; 読了目安 2分</time></a></li>
 <li><a href="/ja/posts/2026-11-03-why-org-is-where-all-my-notes-live/"><span class="t">ノートがすべてOrgにある理由</span><time>2026年11月3日 &middot; 読了目安 14分</time></a></li>
-<li><a href="/ja/posts/2026-10-20-flashcards-and-quizzes/"><span class="t">フラッシュカードとクイズ、そして両者から選ぶのをやめた理由</span><time>2026年10月20日 &middot; 読了目安 14分</time></a></li>
+</ul></section>
+<section><h2 id="audio" data-count="2">audio</h2><ul class="archive-list">
+<li><a href="/ja/posts/2026-12-22-making-reaper-fit-how-i-write/"><span class="t">Reaperを自分の曲作りに合わせる</span><time>2026年12月22日 &middot; 読了目安 27分</time></a></li>
+<li><a href="/ja/posts/2026-10-13-teaching-a-piano-to-ring/"><span class="t">サンプルを使わずにピアノを鳴らす</span><time>2026年10月13日 &middot; 読了目安 17分</time></a></li>
+</ul></section>
+<section><h2 id="icelandic" data-count="2">icelandic</h2><ul class="archive-list">
+<li><a href="/ja/posts/2026-12-15-swedish-icelandic-german-side-by-side/"><span class="t">スウェーデン語・アイスランド語・ドイツ語を並べてみる</span><time>2026年12月15日 &middot; 読了目安 27分</time></a></li>
 <li><a href="/ja/posts/2026-09-30-from-icelandic-notes-to-a-published-book/"><span class="t">アイスランド語のノートから出版された1冊の本へ: Icelandic Vocabulary 🇮🇸📚</span><time>2026年9月30日 &middot; 読了目安 9分</time></a></li>
 </ul></section>
 <section><h2 id="notes" data-count="2">notes</h2><ul class="archive-list">
@@ -34,9 +61,20 @@
 <li><a href="/ja/posts/2026-11-17-sudoku-variants-part-two/"><span class="t">数独は一つのゲームではない、パート2</span><time>2026年11月17日 &middot; 読了目安 23分</time></a></li>
 <li><a href="/ja/posts/2026-10-27-sudoku-variants/"><span class="t">数独はひとつのゲームではない</span><time>2026年10月27日 &middot; 読了目安 8分</time></a></li>
 </ul></section>
-<section><h2 id="gamedev" data-count="2">gamedev</h2><ul class="archive-list">
-<li><a href="/ja/posts/2026-11-17-sudoku-variants-part-two/"><span class="t">数独は一つのゲームではない、パート2</span><time>2026年11月17日 &middot; 読了目安 23分</time></a></li>
-<li><a href="/ja/posts/2026-10-27-sudoku-variants/"><span class="t">数独はひとつのゲームではない</span><time>2026年10月27日 &middot; 読了目安 8分</time></a></li>
+<section><h2 id="reaper" data-count="1">reaper</h2><ul class="archive-list">
+<li><a href="/ja/posts/2026-12-22-making-reaper-fit-how-i-write/"><span class="t">Reaperを自分の曲作りに合わせる</span><time>2026年12月22日 &middot; 読了目安 27分</time></a></li>
+</ul></section>
+<section><h2 id="daw" data-count="1">daw</h2><ul class="archive-list">
+<li><a href="/ja/posts/2026-12-22-making-reaper-fit-how-i-write/"><span class="t">Reaperを自分の曲作りに合わせる</span><time>2026年12月22日 &middot; 読了目安 27分</time></a></li>
+</ul></section>
+<section><h2 id="lua" data-count="1">lua</h2><ul class="archive-list">
+<li><a href="/ja/posts/2026-12-22-making-reaper-fit-how-i-write/"><span class="t">Reaperを自分の曲作りに合わせる</span><time>2026年12月22日 &middot; 読了目安 27分</time></a></li>
+</ul></section>
+<section><h2 id="swedish" data-count="1">swedish</h2><ul class="archive-list">
+<li><a href="/ja/posts/2026-12-15-swedish-icelandic-german-side-by-side/"><span class="t">スウェーデン語・アイスランド語・ドイツ語を並べてみる</span><time>2026年12月15日 &middot; 読了目安 27分</time></a></li>
+</ul></section>
+<section><h2 id="german" data-count="1">german</h2><ul class="archive-list">
+<li><a href="/ja/posts/2026-12-15-swedish-icelandic-german-side-by-side/"><span class="t">スウェーデン語・アイスランド語・ドイツ語を並べてみる</span><time>2026年12月15日 &middot; 読了目安 27分</time></a></li>
 </ul></section>
 <section><h2 id="homelab" data-count="1">homelab</h2><ul class="archive-list">
 <li><a href="/ja/posts/2026-12-01-forgot-password-switched-to-proxmox/"><span class="t">Windowsのパスワードを忘れたら、Proxmoxにたどり着いた</span><time>2026年12月1日 &middot; 読了目安 17分</time></a></li>
@@ -53,14 +91,8 @@
 <section><h2 id="rust" data-count="1">rust</h2><ul class="archive-list">
 <li><a href="/ja/posts/2026-11-17-sudoku-variants-part-two/"><span class="t">数独は一つのゲームではない、パート2</span><time>2026年11月17日 &middot; 読了目安 23分</time></a></li>
 </ul></section>
-<section><h2 id="blogging" data-count="1">blogging</h2><ul class="archive-list">
-<li><a href="/ja/posts/2026-11-10-how-this-blog-is-built/"><span class="t">このブログの作り方</span><time>2026年11月10日 &middot; 読了目安 10分</time></a></li>
-</ul></section>
 <section><h2 id="web" data-count="1">web</h2><ul class="archive-list">
 <li><a href="/ja/posts/2026-11-10-how-this-blog-is-built/"><span class="t">このブログの作り方</span><time>2026年11月10日 &middot; 読了目安 10分</time></a></li>
-</ul></section>
-<section><h2 id="planning" data-count="1">planning</h2><ul class="archive-list">
-<li><a href="/ja/posts/2026-11-03-why-org-is-where-all-my-notes-live/"><span class="t">ノートがすべてOrgにある理由</span><time>2026年11月3日 &middot; 読了目安 14分</time></a></li>
 </ul></section>
 <section><h2 id="flashcards" data-count="1">flashcards</h2><ul class="archive-list">
 <li><a href="/ja/posts/2026-10-20-flashcards-and-quizzes/"><span class="t">フラッシュカードとクイズ、そして両者から選ぶのをやめた理由</span><time>2026年10月20日 &middot; 読了目安 14分</time></a></li>
@@ -71,20 +103,11 @@
 <section><h2 id="quizzes" data-count="1">quizzes</h2><ul class="archive-list">
 <li><a href="/ja/posts/2026-10-20-flashcards-and-quizzes/"><span class="t">フラッシュカードとクイズ、そして両者から選ぶのをやめた理由</span><time>2026年10月20日 &middot; 読了目安 14分</time></a></li>
 </ul></section>
-<section><h2 id="music" data-count="1">music</h2><ul class="archive-list">
-<li><a href="/ja/posts/2026-10-13-teaching-a-piano-to-ring/"><span class="t">サンプルを使わずにピアノを鳴らす</span><time>2026年10月13日 &middot; 読了目安 17分</time></a></li>
-</ul></section>
-<section><h2 id="audio" data-count="1">audio</h2><ul class="archive-list">
-<li><a href="/ja/posts/2026-10-13-teaching-a-piano-to-ring/"><span class="t">サンプルを使わずにピアノを鳴らす</span><time>2026年10月13日 &middot; 読了目安 17分</time></a></li>
-</ul></section>
 <section><h2 id="dsp" data-count="1">dsp</h2><ul class="archive-list">
 <li><a href="/ja/posts/2026-10-13-teaching-a-piano-to-ring/"><span class="t">サンプルを使わずにピアノを鳴らす</span><time>2026年10月13日 &middot; 読了目安 17分</time></a></li>
 </ul></section>
 <section><h2 id="piano" data-count="1">piano</h2><ul class="archive-list">
 <li><a href="/ja/posts/2026-10-13-teaching-a-piano-to-ring/"><span class="t">サンプルを使わずにピアノを鳴らす</span><time>2026年10月13日 &middot; 読了目安 17分</time></a></li>
-</ul></section>
-<section><h2 id="icelandic" data-count="1">icelandic</h2><ul class="archive-list">
-<li><a href="/ja/posts/2026-09-30-from-icelandic-notes-to-a-published-book/"><span class="t">アイスランド語のノートから出版された1冊の本へ: Icelandic Vocabulary 🇮🇸📚</span><time>2026年9月30日 &middot; 読了目安 9分</time></a></li>
 </ul></section>
 <section><h2 id="publishing" data-count="1">publishing</h2><ul class="archive-list">
 <li><a href="/ja/posts/2026-09-30-from-icelandic-notes-to-a-published-book/"><span class="t">アイスランド語のノートから出版された1冊の本へ: Icelandic Vocabulary 🇮🇸📚</span><time>2026年9月30日 &middot; 読了目安 9分</time></a></li>

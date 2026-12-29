@@ -6,6 +6,9 @@
 #+begin_export html
 <header class="list-head"><h1 class="title">Arkiv</h1><p class="lede">Alla inlägg, nyaste först.</p></header>
 <section><h2 id="2026">2026</h2><ul class="archive-list">
+<li><a href="/sv/posts/2026-12-29-at-least-i-started/"><span class="t">Jag kom i alla fall igång</span><time>29 december 2026 &middot; 2 min läsning</time></a></li>
+<li><a href="/sv/posts/2026-12-22-making-reaper-fit-how-i-write/"><span class="t">Att få Reaper att passa mitt sätt att skriva musik</span><time>22 december 2026 &middot; 30 min läsning</time></a></li>
+<li><a href="/sv/posts/2026-12-15-swedish-icelandic-german-side-by-side/"><span class="t">Svenska, isländska och tyska sida vid sida</span><time>15 december 2026 &middot; 25 min läsning</time></a></li>
 <li><a href="/sv/posts/2026-12-01-forgot-password-switched-to-proxmox/"><span class="t">Jag glömde mitt Windows-lösenord och hamnade på Proxmox</span><time>1 december 2026 &middot; 17 min läsning</time></a></li>
 <li><a href="/sv/posts/2026-11-24-everything-i-watch-read-and-play/"><span class="t">Allt jag tittar på, läser och spelar, i Org</span><time>24 november 2026 &middot; 17 min läsning</time></a></li>
 <li><a href="/sv/posts/2026-11-17-sudoku-variants-part-two/"><span class="t">Sudoku är inte ett enda spel, del två</span><time>17 november 2026 &middot; 24 min läsning</time></a></li>

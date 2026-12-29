@@ -1,0 +1,52 @@
+#+TITLE: Immerhin habe ich angefangen
+#+SUBTITLE: Ein Rückblick auf dieses Jahr und ein Ausblick auf das nächste
+#+DATE: <2026-12-29 09:00>
+#+TIMEZONE: America/Port_of_Spain
+#+LANGUAGE: de
+#+OPTIONS: toc:nil num:nil
+#+FILETAGS: :blogging:planning:music:gamedev:
+#+DESCRIPTION: Mein letzter Beitrag des Jahres: endlich mit dem Blog angefangen, und was ich nächstes Jahr mit Apps, Musik, YouTube und Spielen vorhabe.
+
+Das ist mein letzter Beitrag in diesem Jahr, deshalb möchte ich kurz
+zurückblicken und dann nach vorn schauen.
+
+* Ich habe angefangen
+
+Anfang des Jahres wollte ich einen Blog starten. Anfang des Jahres habe ich ihn
+nicht gestartet.
+
+Mein [[file:../2026-09-30-from-icelandic-notes-to-a-published-book/index.org][erster Beitrag]] ging Ende September online. Das ist viel später als
+geplant, aber immerhin habe ich irgendwann in diesem Jahr angefangen, und das ist
+doch auch was.
+
+Ich freue mich außerdem, dass ich versuche, etwas regelmäßiger dranzubleiben. Mit
+diesem hier sind es seit dem ersten dreizehn Beiträge. Damit bin ich zufrieden.
+
+* Was ich nächstes Jahr vorhabe
+
+** Mehr Apps
+
+Ich habe vor, weitere Apps im Google Play Store zu veröffentlichen.
+
+** Mehr Musik
+
+Eins weiß ich sicher: Ich möchte mehr auf meinem Musikkanal hochladen, um meine
+Musik zu zeigen.
+
+** Vielleicht ein YouTube-Kanal
+
+Außerdem überlege ich, vielleicht einen YouTube-Kanal zu starten. Eine Idee ist,
+Videoversionen meiner Blogbeiträge zu machen und damit Lerninhalte zu erstellen.
+Entschieden habe ich das noch nicht, also bleibt es vorerst bei einem
+„vielleicht“.
+
+** Spiele entwickeln
+
+Ich habe mir überlegt, mehr über Spieleentwicklung zu lernen, damit ich eigene
+Spiele machen kann. Ich schaue mir sowohl [[https://bevy.org/][Bevy]] als auch [[https://godotengine.org/][Godot]] an, und beide wirken
+richtig gut. Für eins habe ich mich noch nicht entschieden, und ich bin gespannt
+darauf, beide besser kennenzulernen.
+
+* Bis nächstes Jahr
+
+Danke fürs Lesen und ein frohes neues Jahr! 🎉
